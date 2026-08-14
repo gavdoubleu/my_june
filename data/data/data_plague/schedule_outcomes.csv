@@ -1,0 +1,4 @@
+geo_level,geo_unit,filter.age,filter.sex,schedule.worker,schedule.student,schedule.retired                                                        
+  County,DURHAM,18-65,male,0.7,0.1,0.2                                            
+  County,DURHAM,65+,,0.0,0.0,1.0          
+  ,,,,,0.5,0.3,0.2

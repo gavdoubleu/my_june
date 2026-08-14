@@ -1,0 +1,113 @@
+# Repository tracks run configs, docs and small reference data.
+# Large binary artefacts (world states, graphs, checkpoints) stay local.
+
+# --- Large binary data formats ---
+*.h5
+*.hdf5
+*.he5
+*.nc
+*.nc4
+*.parquet
+*.feather
+*.arrow
+*.orc
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.mat
+*.db
+*.sqlite
+*.sqlite3
+*.bin
+*.dat
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# --- Archives ---
+*.zip
+*.tar
+*.tar.*
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.zst
+*.7z
+*.rar
+
+# --- Geospatial binaries ---
+*.shp
+*.shx
+*.dbf
+*.sbn
+*.sbx
+*.gpkg
+*.gdb/
+*.tif
+*.tiff
+*.img
+
+# --- Media ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# --- Simulation outputs / run artefacts ---
+results/
+output/
+outputs/
+runs/
+logs/
+checkpoints/
+*.log
+*.out
+*.err
+
+# --- Scratch ---
+tmp/
+temp/
+scratch/
+*~
+*.bak
+*.swp
+*.swo
+.#*
+\#*\#
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Secrets ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json

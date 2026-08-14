@@ -1,0 +1,106 @@
+# Contact matrices for the 2021 COVID-19 simulation.
+#
+# This file is read directly by the simulator. Edit it by hand to change
+# contact rates or transmission probabilities.
+#
+# ---------------------------------------------------------------------------
+# What each venue declares
+# ---------------------------------------------------------------------------
+# Each venue has two transmission modes:
+#   respiratory      : non-physical (airborne / droplet) contact
+#   physical_contact : physical (touching) contact
+#
+# Each mode has three fields:
+#   beta     - per-mode transmission rate at this venue.
+#   bins     - subset names within the venue (e.g. resident vs worker).
+#              Both modes must use the same bins.
+#   contacts - matrix of contacts per person per day, indexed
+#              [observer_bin][other_bin]. Same units as the original
+#              experimental contact-survey data (e.g. POLYMOD-style).
+#
+# At config-load time the parser multiplies them together:
+#   effective_C[s,i] = beta * contacts[s][i]
+#
+# So:
+#   - To change "how often people meet at this venue", edit contacts.
+#   - To tune the transmission probability of the venue, edit beta.
+#
+# ---------------------------------------------------------------------------
+# YAML anchors (&idXXX) and aliases (*idXXX)
+# ---------------------------------------------------------------------------
+# These are standard YAML for "define a value once, reference it elsewhere":
+#
+#     bins: &id001 [resident, worker]   # define anchor id001
+#     bins: *id001                       # alias - resolves to [resident, worker]
+#
+# This file uses them where respiratory and physical_contact share the same
+# bins or contacts, just to avoid repetition. They are a serialization
+# convenience, not semantic. If you want the two modes to diverge, replace
+# the *idXXX alias with an inline value.
+#
+# ---------------------------------------------------------------------------
+# Note on the four "non-uniform p" venues
+# ---------------------------------------------------------------------------
+# For care_home, classroom, household, and hospital, the share of contacts
+# that are physical (rather than respiratory) varies per bin pair. For these
+# venues the contacts matrix has been split per mode at file-write time:
+#   respiratory      contacts = C * (1 - p)
+#   physical_contact contacts = C * p
+# The two matrices sum back to the original raw contact counts. For every
+# other venue the contacts matrix is the raw count and is identical between
+# the two modes (which is why those venues use *idXXX aliases).
+#
+# ---------------------------------------------------------------------------
+# Disease-config dependency
+# ---------------------------------------------------------------------------
+# disease.yaml's mode_transmissibility_multipliers must be [1.0, 1.0]. The
+# physical-contact infectiousness multiplier (historically called alpha) has
+# been folded into physical_contact.beta at this file's values, so doubling
+# it again in disease.yaml would double-count.
+#
+default_contacts_matrix:
+  modes:
+    respiratory:
+      beta: 0.0375
+      bins: [all]
+      contacts:
+      - [20]
+    physical_contact:
+      beta: 0.0083333333
+      bins: [all]
+      contacts:
+      - [20]
+contact_matrices:
+  train_line:
+    modes:
+      respiratory:
+        beta: 0.04
+        bins: &id033 [rider]
+        contacts: &id034
+        - [8]
+      physical_contact:
+        beta: 0.0
+        bins: *id033
+        contacts: *id034
+  tube_line:
+    modes:
+      respiratory:
+        beta: 0.06
+        bins: &id035 [rider]
+        contacts: &id036
+        - [12]
+      physical_contact:
+        beta: 0.0
+        bins: *id035
+        contacts: *id036
+  bus_line:
+    modes:
+      respiratory:
+        beta: 0.05
+        bins: &id037 [rider]
+        contacts: &id038
+        - [10]
+      physical_contact:
+        beta: 0.0
+        bins: *id037
+        contacts: *id038
