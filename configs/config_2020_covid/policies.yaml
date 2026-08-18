@@ -1,0 +1,652 @@
+# =============================================================================
+# UK COVID-19 policy timeline, 1 February - 31 July 2020
+# =============================================================================
+#
+# Encodes the actual UK government interventions of the first wave, as
+# documented in docs/covid_uk_policy_timeline.txt. Terminology (Nation,
+# Measure, Policy, Shielded, Expressible) is defined in CONTEXT.md; the
+# structural decision behind the nation handling is docs/adr/0001.
+#
+# Target world:
+#   /home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5
+#   65,038,316 people; 11 XLGUs (9 English regions + Wales + Scotland).
+#
+# Run window is set in simulation.yaml: 2020-02-01 to 2020-07-31. Policy dates
+# below are absolute and are resolved against that start date. If the window is
+# changed and these dates fall outside it, every policy silently never fires -
+# nothing errors. Keep the two in step.
+#
+# -----------------------------------------------------------------------------
+# NOT YET RUNNABLE - two engine features are prerequisites
+# -----------------------------------------------------------------------------
+# 1. `geo_unit.<LEVEL>` selection criteria, used throughout for nation scoping.
+#    SelectionCriterion currently only compares a person's own SGU-level
+#    geo_unit_id and cannot address an ancestor unit.
+#    Briefed in: /tmp/mission_geo_level_selection_criterion.md
+#
+# 2. Date ranges on symptom policies, used for the 12 March isolation start.
+#    SymptomPolicy has no start/end; only TemporalPolicy does.
+#    Briefed in: /tmp/mission_symptom_policy_date_ranges.md
+#
+# If either implementation settles on a different spelling than assumed here,
+# this file needs a mechanical rename pass - the modelling content is
+# unaffected.
+# -----------------------------------------------------------------------------
+#
+# -----------------------------------------------------------------------------
+# MEASURES DELIBERATELY ABSENT
+# -----------------------------------------------------------------------------
+# The engine's only verb is activity replacement, gated by venue type and
+# selection criteria. Measures that scale contact intensity rather than
+# removing contact cannot be expressed at all, and are omitted rather than
+# faked. Their absence is deliberate, not an oversight:
+#
+#   - Face coverings (transport 15 Jun England / 22 Jun Scotland; shops
+#     24 Jul England / 10 Jul Scotland) - needs a transmission multiplier.
+#   - The 2m rule and its 23 Jun relaxation to "1m+" - needs contact scaling.
+#   - Rule of 6 and gathering-size limits - needs a group-size cap.
+#   - NHS Test & Trace contact isolation (from 28 May) - needs contact tracing.
+#   - Household support bubbles - needs a household-pairing concept.
+#
+# Most of these fall after this window's end, which is why the window stops at
+# 31 July. See CONTEXT.md, "Expressible".
+# -----------------------------------------------------------------------------
+#
+# -----------------------------------------------------------------------------
+# HOW TO READ THE COMPLIANCE RATES
+# -----------------------------------------------------------------------------
+# compliance_rate is drawn once per person per policy and latched for that
+# policy's whole lifetime, then cleared when the policy goes inactive. So
+# splitting a measure into phases makes people redraw at each boundary.
+#
+# Rates marked [ONS] are derived from measured behaviour cited in the timeline
+# document. Rates marked [LEGAL] are near-1.0 because the venue was closed by
+# law rather than by choice. Rates marked [GUESS] are unanchored estimates and
+# are the first things to revisit in any calibration.
+# -----------------------------------------------------------------------------
+#
+# -----------------------------------------------------------------------------
+# ORDERING AND CAPACITY - both are load-bearing
+# -----------------------------------------------------------------------------
+# Temporal policies are evaluated in file order and the FIRST active, applying,
+# participated-in policy wins. Two policies targeting the same activity AND the
+# same venue types means the later one is dead code. Shielding is deliberately
+# first: it overrides all activities, so anything placed above it would shadow
+# it for shielded people.
+#
+# The engine caps both lists at 32 (uint32_t masks, `1u << i`, no guard). This
+# file uses 3 symptom policies and 22 temporal policies. Adding a nation
+# variant costs a slot; check the count before extending.
+# -----------------------------------------------------------------------------
+
+policies:
+
+  # ===========================================================================
+  # SYMPTOM-BASED POLICIES
+  # ===========================================================================
+  # Evaluated before temporal policies, so a sick person stays home (or goes to
+  # hospital) regardless of which restrictions are in force.
+
+  symptom_policies:
+
+    # -------------------------------------------------------------------------
+    # 12 Mar 2020 - UK moves from "contain" to "delay". For the first time,
+    # anyone with a new continuous cough or fever is told to self-isolate for
+    # 7 days.
+    #
+    # Before this date there was no such instruction and symptomatic people
+    # behaved normally - hence the start_date. This depends on prerequisite (2)
+    # above; without it these policies are in force from 1 February, six weeks
+    # early, acting on the large day-0 seed (see infection_seeds.yaml).
+    # -------------------------------------------------------------------------
+    - name: "isolate_when_mild"
+
+      start_date: "2020-03-12"
+
+      symptoms: ["mild"]
+      override_activities: ["primary_activity", "commute", "leisure"]
+      replacement: "residence"
+
+      # [ONS] 41.2% of adults reported self-isolating, 27 Mar - 6 Apr 2020.
+      compliance_rate: 0.4
+
+      # Someone who complied while mildly ill is assumed to keep complying as
+      # they worsen; someone who refused gets to reconsider.
+      follow_up_policy: "isolate_when_severe"
+      inherit_compliance: true
+      inherit_refusal: false
+
+    - name: "isolate_when_severe"
+
+      start_date: "2020-03-12"
+
+      symptoms: ["severe"]
+      override_activities: ["primary_activity", "commute", "leisure"]
+      replacement: "residence"
+
+      # [GUESS] No direct measurement. Set above the mild rate on the
+      # assumption that severe illness is itself strongly self-limiting.
+      compliance_rate: 0.8
+
+    # -------------------------------------------------------------------------
+    # Hospitalisation - not a government policy, and therefore undated: it
+    # applies for the whole run.
+    # -------------------------------------------------------------------------
+    - name: "hospitalise_severe_cases"
+
+      symptoms: ["hospitalised", "intensive_care"]
+      override_activities: "*"
+      replacement: "medical_facility"
+      compliance_rate: 1.0
+
+  # ===========================================================================
+  # TEMPORAL POLICIES
+  # ===========================================================================
+
+  temporal_policies:
+
+    # =========================================================================
+    # SHIELDING - 22 Mar 2020 onward
+    # =========================================================================
+    # ~1.5m clinically extremely vulnerable people in England (~2.2% of the GB
+    # population) told to stay home entirely for ~12 weeks: no work, no
+    # shopping, no leisure, deliveries left at the door.
+    #
+    # The world carries no CEV flag, so the group is approximated as anyone
+    # with cancer or immunosuppression among their comorbidities - about 2.0%
+    # of the population, chosen to match both the size and the clinical
+    # character of the real shielding list. See CONTEXT.md, "Shielded".
+    #
+    # Two policies because applies_to criteria are ANDed and there is no OR.
+    #
+    # Shielding was UK-wide in substance - each nation ran its own equivalent
+    # programme from the same date - so it is not nation-scoped.
+    #
+    # England paused shielding on 1 Aug, after this window closes, so these run
+    # to the end of the run.
+    # -------------------------------------------------------------------------
+    - name: "shielding_cancer"
+
+      start_date: "2020-03-22"
+      end_date: "2020-07-31"
+
+      override_activities: "*"
+      replacement: "residence"
+
+      # [GUESS] Shielding compliance was high but not total; some shielded
+      # people continued to work or shop.
+      compliance_rate: 0.85
+
+      applies_to:
+        - property: "properties.comorbidities"
+          operator: "contains"
+          value: "cancer"
+
+    - name: "shielding_immunosuppression"
+
+      start_date: "2020-03-22"
+      end_date: "2020-07-31"
+
+      override_activities: "*"
+      replacement: "residence"
+      compliance_rate: 0.85
+
+      applies_to:
+        - property: "properties.comorbidities"
+          operator: "contains"
+          value: "immunosuppression"
+
+    # =========================================================================
+    # 16 - 20 MAR 2020 - VOLUNTARY PHASE, UK-WIDE
+    # =========================================================================
+    # "Avoid non-essential travel and contact; work from home if possible;
+    # avoid pubs, clubs and theatres." Advice only - nothing was closed and
+    # nothing was enforced, which is why compliance is low and the phase short.
+    #
+    # Not nation-scoped: this predates devolved divergence, which begins in
+    # earnest on 10 May. See docs/adr/0001.
+    # -------------------------------------------------------------------------
+    - name: "wfh_advisory_uk"
+
+      start_date: "2020-03-16"
+      end_date: "2020-03-23"
+
+      # commute is overridden alongside primary_activity so that people sent
+      # home do not still board a train to a workplace they never reach.
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+
+      # [GUESS] Homeworking rose sharply but incompletely in the week before
+      # lockdown; set well below the measured lockdown figure of 0.43 below.
+      compliance_rate: 0.25
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+
+    - name: "leisure_advisory_uk"
+
+      start_date: "2020-03-16"
+      end_date: "2020-03-20"
+
+      override_activities: ["leisure"]
+      # Pubs, gyms and cinemas only. Grocery trips were never discouraged, so
+      # grocery is outside the gate throughout this file.
+      override_venue_types: ["pub", "gym", "cinema"]
+      replacement: "residence"
+
+      # [GUESS] Advice was widely but not universally followed; hospitality
+      # trade fell sharply in this week without closing.
+      compliance_rate: 0.5
+
+    # =========================================================================
+    # 20 MAR 2020 - ENFORCED CLOSURES, UK-WIDE START
+    # =========================================================================
+    # Pubs, restaurants, cafes, cinemas and gyms closed; schools closed to all
+    # but key workers' and vulnerable children. These began UK-wide but ENDED
+    # on different dates in each nation, which is where the divergence enters.
+    #
+    # Compliance is ~1.0 because the venues were shut: this is not a
+    # behavioural choice.
+    # -------------------------------------------------------------------------
+
+    # --- Hospitality and entertainment closure, by nation ---------------------
+    # England reopened pubs, restaurants and cinemas on 4 Jul.
+    - name: "hospitality_closure_england"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-04"
+
+      override_activities: ["leisure"]
+      override_venue_types: ["pub", "gym", "cinema"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    # Wales allowed outdoor hospitality only from 13 Jul; indoor hospitality
+    # did not return until 3 Aug, after this window. The engine has no
+    # indoor/outdoor distinction, so Welsh pubs stay closed throughout.
+    - name: "hospitality_closure_wales"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-31"
+
+      override_activities: ["leisure"]
+      override_venue_types: ["pub", "gym", "cinema"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    # Scotland Phase 3: indoor hospitality from 15 Jul, eleven days after
+    # England.
+    - name: "hospitality_closure_scotland"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-15"
+
+      override_activities: ["leisure"]
+      override_venue_types: ["pub", "gym", "cinema"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    # --- School closure, by nation -------------------------------------------
+    # Schools and classrooms are both gated: a pupil's primary_activity may
+    # resolve to either. Universities are handled separately below.
+    #
+    # England: closed 20 Mar; phased partial return from 1 Jun (Reception,
+    # Year 1 and Year 6 only, with low take-up).
+    - name: "school_closure_england"
+
+      start_date: "2020-03-20"
+      end_date: "2020-06-01"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["school", "classroom"]
+      replacement: "residence"
+
+      # [LEGAL] Closed to all but key workers' and vulnerable children, who
+      # were a small single-digit percentage of pupils.
+      compliance_rate: 0.97
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    - name: "school_partial_england"
+
+      start_date: "2020-06-01"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["school", "classroom"]
+      replacement: "residence"
+
+      # [GUESS] Only three year groups were invited back and attendance among
+      # those was well under half, so most pupils remained at home.
+      compliance_rate: 0.80
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    # Wales: limited return from 29 Jun ("check in, catch up, prepare"),
+    # smaller in scope than England's.
+    - name: "school_closure_wales"
+
+      start_date: "2020-03-20"
+      end_date: "2020-06-29"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["school", "classroom"]
+      replacement: "residence"
+      compliance_rate: 0.97  # [LEGAL] key-worker provision only
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    - name: "school_partial_wales"
+
+      start_date: "2020-06-29"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["school", "classroom"]
+      replacement: "residence"
+
+      # [GUESS] Pupils attended on a rota for part of a week only, and term
+      # ended in mid-July.
+      compliance_rate: 0.85
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    # Scotland: schools did not reopen until 11 Aug, after this window, so
+    # there is no partial-return phase.
+    - name: "school_closure_scotland"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["school", "classroom"]
+      replacement: "residence"
+      compliance_rate: 0.97  # [LEGAL] key-worker provision only
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    # --- University closure, UK-wide -----------------------------------------
+    # Universities moved to remote teaching in March and did not return to
+    # in-person teaching in any nation before the autumn, so this needs no
+    # nation scoping and no end date within the window.
+    - name: "university_closure_uk"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["university", "uni_groups_by_year"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] campuses closed
+
+    # =========================================================================
+    # 23 MAR 2020 - NATIONAL LOCKDOWN
+    # =========================================================================
+    # "Stay at home." Permitted reasons: essential shopping, one form of
+    # exercise, medical need, caring, and work that could not be done from
+    # home. Announced UK-wide; unwound on three different timetables.
+    # -------------------------------------------------------------------------
+
+    # --- Homeworking ---------------------------------------------------------
+    # NOTE ON CALIBRATION. schedules.yaml already routes people by
+    # properties.work_mode, so the world starts with homeworkers in it:
+    #
+    #   Normal      25,673,635   93.56% of workers
+    #   From_Home    1,371,711    5.00%   (already home; no policy needed)
+    #   Hybrid         269,356    0.98%
+    #   Other          124,805    0.45%
+    #                ----------
+    #   workers     27,439,507
+    #
+    # The 5.00% From_Home baseline matches pre-pandemic UK homeworking, so the
+    # ONS lockdown figure can be used as a target rather than as a rate.
+    #
+    # [ONS] 45.8% of employed adults worked from home, 27 Mar - 6 Apr 2020.
+    #   target at home  = 0.458 x 27,439,507 = 12,567,000
+    #   already home    =  1,371,711 (From_Home) + 269,356 (Hybrid) = 1,641,067
+    #   to move         = 10,925,900 of 25,673,635 Normal workers
+    #   compliance_rate = 0.43
+    #
+    # This is less than half the ~0.9 an intuition would reach for. Work
+    # contacts are a large share of transmission, so the difference matters.
+    # If the Normal/Hybrid split in the world changes, redo this arithmetic.
+
+    # Hybrid workers are sent fully home for the duration, UK-wide. They are
+    # under 1% of workers, so this costs one policy slot rather than three.
+    - name: "wfh_hybrid_uk"
+
+      start_date: "2020-03-16"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [GUESS] already part-remote; assumed fully remote
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Hybrid"
+
+    # England: from 13 May ("Stay Alert"), those who could not work from home
+    # were actively encouraged back to work, so homeworking fell.
+    - name: "wfh_lockdown_england"
+
+      start_date: "2020-03-23"
+      end_date: "2020-05-13"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+      compliance_rate: 0.43  # [ONS] see derivation above
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    - name: "wfh_relaxed_england"
+
+      start_date: "2020-05-13"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+
+      # [ONS] Interpolated between the 45.8% at lockdown and the 21%
+      # exclusively-homeworking figure of mid-September: a target of ~38% of
+      # workers at home gives (0.38 x 27,439,507 - 1,641,067) / 25,673,635.
+      compliance_rate: 0.34
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    # Wales explicitly declined to follow England's 10 May timetable and
+    # retained "stay home, stay local" until 6 Jul. Homeworking guidance was
+    # not relaxed within this window.
+    - name: "wfh_lockdown_wales"
+
+      start_date: "2020-03-23"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+      compliance_rate: 0.43  # [ONS] see derivation above
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    # Scotland held the lockdown position until Phase 3 on 10 Jul.
+    - name: "wfh_lockdown_scotland"
+
+      start_date: "2020-03-23"
+      end_date: "2020-07-10"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+      compliance_rate: 0.43  # [ONS] see derivation above
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    - name: "wfh_relaxed_scotland"
+
+      start_date: "2020-07-10"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      override_venue_types: ["company", "office"]
+      replacement: "residence"
+
+      # [GUESS] Phase 3 relaxed less than England's 13 May step, and Scottish
+      # compliance ran consistently higher than England's on every measured
+      # behaviour, so this sits above the English figure of 0.34.
+      compliance_rate: 0.38
+
+      applies_to:
+        - property: "properties.work_mode"
+          operator: "=="
+          value: "Normal"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    # --- Stay-at-home order, by nation ---------------------------------------
+    # Broader than the hospitality closure above: it suppresses ALL leisure
+    # except essential shopping, which is what "stay at home" actually meant.
+    # exempt_venue_types is the inverse gate - override everywhere EXCEPT
+    # grocery.
+    #
+    # These overlap the hospitality closures in time. That is harmless: both
+    # replace with residence, so whichever matches first gives the same result.
+    # After a nation's stay-at-home order lifts, its hospitality closure is
+    # still in force, which is exactly right - people could go out again, but
+    # not to the pub.
+    #
+    # [ONS] 96.8% of adults reported avoiding physical contact, 27 Mar - 6 Apr.
+    # -------------------------------------------------------------------------
+    - name: "stay_at_home_england"
+
+      start_date: "2020-03-23"
+      end_date: "2020-05-13"
+
+      override_activities: ["leisure"]
+      exempt_venue_types: ["grocery"]
+      replacement: "residence"
+      compliance_rate: 0.95  # [ONS] contact avoidance
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    # Wales retained stay-local until 6 Jul - nearly two months longer than
+    # England. This is the single largest divergence in the window and the main
+    # reason Wales is modelled as its own nation rather than with England.
+    # See docs/adr/0001.
+    - name: "stay_at_home_wales"
+
+      start_date: "2020-03-23"
+      end_date: "2020-07-06"
+
+      override_activities: ["leisure"]
+      exempt_venue_types: ["grocery"]
+      replacement: "residence"
+      compliance_rate: 0.95  # [ONS] contact avoidance
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    # Scotland Phase 1 from 29 May permitted outdoor recreation and limited
+    # local travel - sixteen days after England's Step 1.
+    - name: "stay_at_home_scotland"
+
+      start_date: "2020-03-23"
+      end_date: "2020-05-29"
+
+      override_activities: ["leisure"]
+      exempt_venue_types: ["grocery"]
+      replacement: "residence"
+      compliance_rate: 0.95  # [ONS] contact avoidance
+
+      applies_to:
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+# =============================================================================
+# POLICY COUNT
+# =============================================================================
+# Symptom policies:   3 of a maximum 32
+# Temporal policies: 22 of a maximum 32
+#
+# The engine does not check these limits; exceeding 32 in either list is
+# silently wrong. Recount before adding.

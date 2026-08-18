@@ -1,0 +1,157 @@
+## UK COVID-19 cases/deaths — pre-March 2020
+
+**Important caveat:** the early data are much less granular than later data. Before March, surveillance was primarily **UK/nation-level**; England's region/LTLA daily series only began being published **6 March**. The historical UKHSA archive is now the best machine-readable source for reconstructing the series. ([GOV.UK][1])
+
+| Date       |                 England | Scotland |   Wales | N. Ireland | UK picture                                                                                                                |
+| ---------- | ----------------------: | -------: | ------: | ---------: | ------------------------------------------------------------------------------------------------------------------------- |
+| **31 Jan** |             **2 cases** |  0 known | 0 known |    0 known | **2 confirmed cases** — first UK cases, both in England. ([GOV.UK][2])                                                    |
+| **Feb**    | Cases remained very low |        — |       — |          — | Mostly imported/linked cases; containment + contact tracing.                                                              |
+| **24 Feb** |                       — |        — |       — |          — | **9 positive UK tests**, + **4 Diamond Princess cases**; 6,536 people tested. ([GOV.UK][3])                               |
+| **27 Feb** |           **~14 cases** |        0 |       0 |      **1** | **15 UK cases**. NI's first case; UK cases still overwhelmingly England. ([GOV.UK][4])                                    |
+| **28 Feb** |            **18 cases** |        0 |   **1** |      **1** | **20 UK cases**. First Welsh case; first UK community-transmission case identified in England. ([GOV.UK][5])              |
+| **29 Feb** |                       — |        0 |       1 |          1 | **23 UK cases** reported nationally *(historical PHE series)*.                                                            |
+| **1 Mar**  |            **33 cases** |    **1** |       1 |          1 | **35 UK cases**. Scotland's first confirmed case; 12 new English cases, including UK-acquired transmission. ([GOV.UK][6]) |
+
+### Deaths
+
+The picture is particularly interesting because **the first deaths were not recognised contemporaneously as COVID deaths**.
+
+* **28 Feb:** first UK COVID death was reported later as having occurred in **England**. Contemporary reporting therefore commonly describes 28 February as the UK's first COVID death.
+* **13 Mar:** Scotland's first confirmed COVID death. ([Scottish Government][7])
+* **19 Mar:** Northern Ireland's first reported COVID death. ([Department of Health][8])
+* **Wales:** first deaths followed in March.
+* **Retrospective ONS analysis later identified an earlier death:** a man whose death occurred in the **week ending 31 Jan 2020** and was only identified/registered as involving COVID later in 2020. ONS calls this the **earliest known UK COVID death**. ([Office for National Statistics][9])
+
+So, **contemporaneous reported deaths ≠ later reconstructed deaths**. This matters if you're plotting the epidemic's early trajectory.
+
+### Geographic development
+
+**31 Jan → 27 Feb:** essentially an **England-led outbreak**, with cases mostly imported from China/Asia and later Italy/Iran.
+
+**28 Feb:** Wales + Northern Ireland enter the confirmed-case dataset.
+
+**1 Mar:** Scotland enters; UK total = **35**.
+
+**11 Mar:** Scotland had **36 cases**, including its first identified community-transmission case. At the same point the UK total had reached **373 cases and 6 deaths** by 10 March. ([Scottish Government][10])
+
+That is the point where the epidemic clearly shifts from a handful of imported/traceable cases towards **community transmission across multiple UK regions**.
+
+### What data I'd use for your project
+
+The **UKHSA archive is exactly the source you were remembering**:
+
+[UKHSA — COVID-19 Archive data download](https://ukhsa-dashboard.data.gov.uk/covid-19-archive-data-download?utm_source=chatgpt.com)
+
+It contains the historical data from the old UK coronavirus dashboard, including **cases by specimen date, deaths, England regions and lower-tier local authorities**. UKHSA specifically recommends using specimen/death dates rather than publication dates for analysing trends. ([UKHSA Dashboard][11])
+
+The original PHE dashboard description is also useful because it documents what was available at the time: **four-nation totals + England region/UTLA cases + daily England specimen-date series**. ([GOV.UK][1])
+
+For deaths, I'd pair it with the ONS historical series:
+
+[ONS — Deaths involving COVID-19, UK, 1 March–30 April 2020](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19uk/latest?utm_source=chatgpt.com)
+
+ONS ultimately reconstructed **38,156 UK deaths involving COVID-19 in March–April**, with age-standardised rates of **363.8/100k England, 319.5 Scotland, 289.3 Wales, 185.9 Northern Ireland**. ([Office for National Statistics][12])
+
+**One useful finding for your timeline:** the early epidemic was already spreading before the first confirmed cases suggested. Scottish modelling, for example, estimated infections beginning around **16 February**, with ~**890 infections (400–1,650)** already present by the time Scotland detected its first case on 1 March. ([Scottish Government][13])
+
+If you want, I can next turn this into a **single combined Feb–Sep timeline with (1) cases/deaths, (2) government interventions, and (3) behavioural response**, with one row per major date and separate England/Scotland/Wales/NI columns.
+
+[1]: https://www.gov.uk/government/publications/covid-19-track-coronavirus-cases?utm_source=chatgpt.com "COVID-19: track coronavirus cases - GOV.UK"
+[2]: https://www.gov.uk/government/news/cmo-confirms-cases-of-coronavirus-in-england?utm_source=chatgpt.com "CMO confirms cases of coronavirus in England - GOV.UK"
+[3]: https://www.gov.uk/government/publications/health-protection-report-volume-14-2020/hpr-volume-14-issue-4-news-25-and-26-february?utm_source=chatgpt.com "HPR volume 14 issue 4: news (25 and 26 February) - GOV.UK"
+[4]: https://www.gov.uk/government/news/cmo-for-england-announces-2-new-cases-of-novel-coronavirus?utm_source=chatgpt.com "CMO for England announces 2 new cases of novel coronavirus - GOV.UK"
+[5]: https://www.gov.uk/government/news/cmo-for-england-announces-a-new-case-of-novel-coronavirus-28-february-2020?utm_source=chatgpt.com "CMO for England announces a new case of novel coronavirus: 28 February 2020 - GOV.UK"
+[6]: https://www.gov.uk/government/news/cmo-for-england-announces-12-new-cases-of-novel-coronavirus-01-march-2020?utm_source=chatgpt.com "CMO for England announces 12 new cases of novel coronavirus: 01 March 2020 - GOV.UK"
+[7]: https://www.gov.scot/publications/community-resilience-scotlands-islands-during-coronavirus-covid-19-pandemic/pages/2/?utm_source=chatgpt.com "Introduction - Coronavirus (COVID-19) community resilience in Scotland's islands: research - gov.scot"
+[8]: https://www.health-ni.gov.uk/publications/clinical-analysis-discharge-patterns-hsc-hospitals-northern-ireland?utm_source=chatgpt.com "Clinical Analysis of Discharge Patterns from HSC Hospitals in Northern Ireland | Department of Health"
+[9]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregisteredweeklyinenglandandwalesprovisional/weekending4december2020?utm_source=chatgpt.com "Deaths registered weekly in England and Wales, provisional - Office for National Statistics"
+[10]: https://www.gov.scot/news/covid-19-first-case-of-community-transmission-in-scotland/?utm_source=chatgpt.com "COVID-19: First case of community transmission in Scotland - gov.scot"
+[11]: https://ukhsa-dashboard.data.gov.uk/covid-19-archive-data-download?utm_source=chatgpt.com "COVID-19 Archive data download"
+[12]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19uk/latest?utm_source=chatgpt.com "Deaths involving COVID-19, UK - Office for National Statistics"
+[13]: https://www.gov.scot/publications/coronavirus-covid-19-modelling-epidemic-scotland-issue-no-10/?utm_source=chatgpt.com "Coronavirus (COVID-19): modelling the epidemic (issue no. 10) - gov.scot"
+
+
+## March 2020 — cases/deaths by UK nation
+
+*Extending the previous timeline. “Confirmed cases” = tests reported at the time, **not estimated infections**. Early testing was limited, so confirmed cases substantially understated prevalence; SAGE estimated **5,000–10,000 actual UK infections by 12 March**. ([Covid-19 Public Inquiry][1])*
+
+| Date       |    England |  Scotland |     Wales | N. Ireland |    UK total | Deaths, UK |
+| ---------- | ---------: | --------: | --------: | ---------: | ----------: | ---------: |
+| **1 Mar**  |         33 |         1 |         1 |          1 |      **35** |          0 |
+| **5 Mar**  |        105 |         6 |         1 |          3 |     **115** |      **1** |
+| **10 Mar** |          — |         — |         — |         16 |     **373** |      **6** |
+| **12 Mar** |          — |         — |         — |          — |     **590** |     **10** |
+| **17 Mar** |      1,557 |       195 |       136 |         62 |   **1,950** |     **74** |
+| **18 Mar** |      2,182 |       227 |       149 |         68 |   **2,626** |    **103** |
+| **19 Mar** |      2,756 |       266 |       170 |         77 |   **3,269** |    **144** |
+| **20 Mar** |      3,384 |       322 |       191 |         86 |   **3,983** |    **177** |
+| **22 Mar** |      4,792 |       416 |       347 |        128 |   **5,683** |    **281** |
+| **23 Mar** |      5,585 |       499 |       418 |        148 |   **6,650** |    **335** |
+| **25 Mar** |          — |         — |       628 |        172 |  **~9,962** |   **~477** |
+| **27 Mar** |          — |         — |       921 |        241 | **~14,543** |    **759** |
+| **30 Mar** |    ~18,500 |         — |     1,451 |        533 | **~22,141** |  **1,408** |
+| **31 Mar** | **21,008** | **1,993** | **1,563** |    **586** |  **25,150** |  **1,789** |
+
+The particularly reliable **17–23 March national breakdown** comes from the UK COVID Inquiry's reconstruction of the contemporaneous UKHSA/PHE dashboard. ([Covid-19 Public Inquiry][1]) The 31 March figures are the contemporaneous government totals: 25,150 positive tests and 1,789 hospital deaths; regional totals were England 21,008, Scotland 1,993, Wales 1,563 and NI 586. ([GOV.UK][2])
+
+### The acceleration is the important story
+
+**1–10 March: containment still plausible**
+
+* 1 Mar: **35 cases**
+* 5 Mar: **115**
+* 10 Mar: **373**
+* First UK death reported **5 Mar**.
+* But surveillance was already finding community transmission; by ~8 Mar SAGE estimated **5,000–10,000 actual infections**, versus only 319 confirmed cases. ([Covid-19 Public Inquiry][1])
+
+**10–20 March: exponential growth**
+
+* Confirmed cases: **373 → 3,983** (~10.7× in 10 days).
+* 20 Mar: 3,384 England / 322 Scotland / 191 Wales / 86 NI.
+* Deaths: **6 → 177**.
+* Scotland, Wales and NI were all clearly experiencing sustained transmission, not just imported cases. ([Scottish Government][3])
+
+**20–23 March: sharp acceleration + lockdown**
+
+* 20 Mar: **3,983 cases / 177 deaths**
+* 22 Mar: **5,683 / 281**
+* 23 Mar: **6,650 / 335**
+* The lockdown was announced **23 March**; legally effective **26 March in England, Wales and Scotland**, **28 March in NI**. ([Covid-19 Public Inquiry][1])
+
+**23–31 March: cases continue rising despite lockdown**
+
+* Confirmed cases: **6,650 → 25,150**
+* Deaths: **335 → 1,789**
+* On 31 March alone: **3,009 new positive tests** and **381 newly reported deaths**. ([GOV.UK][2])
+* England accounted for ~**84%** of confirmed UK cases on 31 March; Scotland ~8%, Wales ~6%, NI ~2%.
+
+### Deaths: an important measurement warning
+
+The **1,789** figure is *not* “all COVID deaths occurring by 31 March”. It was the contemporaneous count of **hospitalised patients who had tested positive**, reported through the UK system. NHS England explicitly excluded deaths outside hospital. ([NHS England][4])
+
+ONS subsequently reconstructed deaths using death certificates. For **England + Wales alone**, **3,912 deaths involving COVID-19 actually occurred during March**, including deaths outside hospital; 3,372 had COVID-19 as the underlying cause. ([Office for National Statistics][5])
+
+So for a historical graph, I'd recommend **two death series**:
+
+1. **Contemporaneous reported deaths** — captures what policymakers knew at the time.
+2. **Retrospective deaths by date of occurrence** — better measure of the epidemic itself.
+
+The distinction is substantial and especially important from late March onward. ONS's eventual UK analysis also shows that England ultimately had the highest March–April mortality rate, followed by Scotland, Wales and NI. ([Office for National Statistics][6])
+
+### Data source
+
+The **UKHSA archive** is the right raw-data source for this. The original PHE dashboard contained four-nation totals, England regions/UTLAs, specimen-date time series and deaths, with downloadable CSV data. ([GOV.UK][7])
+
+[UKHSA COVID-19 archive data download](https://ukhsa-dashboard.data.gov.uk/covid-19-archive-data-download?utm_source=chatgpt.com)
+
+For the **pre-lockdown story**, the UK COVID Inquiry is unusually useful because it has reproduced the historical UKHSA dashboard data and breaks the national figures down by all four nations. ([Covid-19 Public Inquiry][1])
+
+[UK COVID-19 Inquiry — Module 2 report](https://covid19.public-inquiry.uk/documents/reports/modules-2-2a-2b-2c-core-decision-making-and-political-governance-volume-i/?utm_source=chatgpt.com)
+
+[1]: https://covid19.public-inquiry.uk/documents/reports/modules-2-2a-2b-2c-core-decision-making-and-political-governance-volume-i?utm_source=chatgpt.com "Modules 2, 2A, 2B, 2C - Core decision-making and political governance - Volume I - UK Covid-19 Inquiry"
+[2]: https://www.gov.uk/government/speeches/chancellor-of-the-duchy-of-lancaster-opens-the-coronavirus-press-conference-31-march-2020?utm_source=chatgpt.com "Chancellor of the Duchy of Lancaster's statement on coronavirus (COVID-19): 31 March 2020 - GOV.UK"
+[3]: https://www.gov.scot/publications/first-minister-covid-19-update/?utm_source=chatgpt.com "Coronavirus (COVID-19) update: First Minister's speech 20 March 2020 - gov.scot"
+[4]: https://www.england.nhs.uk/2020/04/total-number-of-covid-19-deaths-in-england-by-date-of-death/?utm_source=chatgpt.com "NHS England » Total number of COVID-19 deaths in England by date of death"
+[5]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19englandandwales/deathsoccurringinmarch2020?utm_source=chatgpt.com "Deaths involving COVID-19, England and Wales - Office for National Statistics"
+[6]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19uk/latest?utm_source=chatgpt.com "Deaths involving COVID-19, UK - Office for National Statistics"
+[7]: https://www.gov.uk/government/publications/covid-19-track-coronavirus-cases?utm_source=chatgpt.com "COVID-19: track coronavirus cases - GOV.UK"

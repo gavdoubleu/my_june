@@ -1,0 +1,84 @@
+# Context
+
+Run configurations, reference data and documentation for JUNE++ simulations.
+The engine itself lives in `../JUNE2`; this repository holds only the inputs
+that drive it and the source material those inputs are derived from.
+
+## Glossary
+
+### Nation
+
+One of **England**, **Wales**, or **Scotland** — the unit at which COVID-19
+public-health policy was actually set, because health policy is devolved.
+
+A Nation is *not* a level of the world's geography tree. The tree's top level
+is the **XLGU**, of which there are eleven: the nine English regions plus
+Wales and Scotland. England is therefore a *set* of XLGUs, while Wales and
+Scotland are each a single XLGU.
+
+Wales is a Nation in its own right, never bundled with England. Through
+May–July 2020 Welsh policy tracked Scotland far more closely than England:
+Wales retained "stay home / stay local" when England moved to "Stay Alert",
+and lifted stay-local only on 6 July.
+
+Contrast with **Region**, which we do not use as a policy term — the nine
+English regions are geography, not policy-setting bodies, in the period
+modelled.
+
+### Measure
+
+A single real-world intervention that the timeline records — closing pubs,
+closing schools, advising working from home, shielding. A Measure is a
+statement about the world, drawn from [the policy
+timeline](docs/covid_uk_policy_timeline.txt).
+
+Distinct from a **Policy**, which is the encoding of one Measure for one
+period, in the form the engine can execute. One Measure spanning three
+Nations on different timetables becomes several Policies.
+
+### Policy
+
+One entry in a `policies.yaml` file: an instruction of the form "replace
+activity X with activity Y, optionally only at venue types Z, for people
+matching criteria C, at compliance rate R", scoped either to a symptom
+(**symptom policy**) or to a date range (**temporal policy**).
+
+A Policy is the engine's vocabulary, not the government's. Several
+government announcements may collapse into one Policy, and one announcement
+may need several.
+
+### Wave window
+
+**2020-02-01 to 2020-07-31** — the period these configurations model. Chosen
+to cover seeding, the first wave, the 23 March lockdown, and the initial
+divergent reopening, while stopping before the autumn measures (Rule of 6,
+face coverings, the "1m+" rule) that the engine has no vocabulary to express.
+
+### Shielded
+
+A person told, from 22 March 2020, to remain at home entirely for roughly
+twelve weeks — no work, no shopping, no leisure — because they were
+clinically extremely vulnerable.
+
+The world carries no clinically-extremely-vulnerable flag, so we approximate
+the group as anyone whose `comorbidities` include **cancer** or
+**immunosuppression**: about 2.0% of the population, against a real shielding
+list of about 2.2%. The approximation is chosen to match both the size and the
+clinical character of the real list, and is deliberately not "anyone with a
+comorbidity" (~20%, far too many) nor immunosuppression alone (~0.35%, far
+too few).
+
+Distinct from the **over-70s stringency advice** of 16 March, which asked a
+much larger and differently-defined group to be "particularly stringent"
+rather than to stay at home outright. The two were separate interventions with
+separate compliance, and are never merged.
+
+### Expressible
+
+A Measure is Expressible when it can be stated as a Policy. The engine's only
+verb is activity replacement, gated by venue type and selection criteria — so
+closures and stay-at-home orders are Expressible, while anything that scales
+contact intensity rather than removing it (face coverings, distancing rules,
+gathering-size caps) is not. Inexpressible Measures are recorded as such in
+the config rather than approximated, so that a reader can tell absence from
+oversight.
