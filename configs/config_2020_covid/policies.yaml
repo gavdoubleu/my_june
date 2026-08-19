@@ -148,14 +148,17 @@ policies:
     # =========================================================================
     # SHIELDING - 22 Mar 2020 onward
     # =========================================================================
-    # ~1.5m clinically extremely vulnerable people in England (~2.2% of the GB
-    # population) told to stay home entirely for ~12 weeks: no work, no
-    # shopping, no leisure, deliveries left at the door.
+    # Clinically extremely vulnerable people told to stay home entirely: no
+    # work, no shopping, no leisure, deliveries left at the door. Announced
+    # 22 Mar for ~12 weeks, but the Shielded Patient List kept growing - 1.5m
+    # at announcement, 2,233,288 by 18 Jun. See CONTEXT.md, "Shielded".
     #
-    # The world carries no CEV flag, so the group is approximated as anyone
-    # with cancer or immunosuppression among their comorbidities - about 2.0%
-    # of the population, chosen to match both the size and the clinical
-    # character of the real shielding list. See CONTEXT.md, "Shielded".
+    # The world carries no clinically-extremely-vulnerable flag, so the group
+    # is approximated as anyone with cancer or immunosuppression among their
+    # comorbidities. That criterion is chosen for DEMOGRAPHIC fidelity, not
+    # clinical naming - see the rate derivation below for why, and for why
+    # `crd` is deliberately absent despite severe respiratory disease being a
+    # real list category.
     #
     # Two policies because applies_to criteria are ANDed and there is no OR.
     #
@@ -176,33 +179,75 @@ policies:
       # [DERIVED] NOT a pure compliance figure. It carries two factors at once,
       # because there is no way to select a subset of a criterion directly:
       #
-      #   P(on the CEV list | has cancer)  x  P(complies | on the list)
+      #   P(on the list | has cancer)  x  P(complies | on the list)
       #
-      # Measured in world_state_gb_2021.h5 (3m-person sample):
-      #   cancer             5.686% of the population
-      #   immunosuppression  0.564%
-      #   union              6.199%  = 4.03m people
+      # WHY THAT IS SAFE. Compliance is drawn from a hash of person id and
+      # policy index (JUNE2 policy.cpp:18) - uniform, and independent of every
+      # person attribute. So the shielded set is a uniform random thin of the
+      # criterion group, which preserves the group's distribution over age,
+      # sex, household, geography and venue membership exactly. Membership is
+      # arbitrary between individuals but not distorted in aggregate, and
+      # aggregate is all the engine can see: disease.yaml keys outcome rates on
+      # age, sex and care-home residence alone, with no comorbidity term.
       #
-      # The real shielding list was ~2.2% / 1.5m. Selecting the whole union at
-      # 0.85 would confine ~3.4m people - 2.8x too many - for four months
-      # spanning the peak. That is not a rounding error; it is the largest
-      # single distortion this file could contain.
+      # The criterion is therefore chosen to match the real list's DEMOGRAPHY.
+      # Measured against the real list (data/shielded_patient_list_england_
+      # 2020-06-18.csv, NHS Digital):
       #
-      # Target effective shielders = 0.022 x 0.85 = 1.87% of population.
-      #   immunosuppression contributes 0.564% x 0.85       = 0.479%
-      #   cancer must supply             1.87% - 0.479%     = 1.39%
-      #   cancer-only share              6.199% - 0.564%    = 5.635%
-      #   rate                           1.39 / 5.635       = 0.247
+      #                          0-18    19-69     70+   female
+      #   real Shielded list     4.21%   52.60%  43.19%  52.85%
+      #   cancer + immunosupp.   1.03%   55.67%  43.30%  54.33%
       #
-      # This is defensible on its own terms, not just arithmetically: the CEV
-      # list included patients on active chemotherapy and similar, NOT everyone
-      # with a cancer history, so roughly a quarter is nearer the truth than
-      # all of them. Age-gating was rejected as the alternative - it would have
-      # excluded young patients on chemotherapy, who were the clinical core of
-      # the real list.
+      # That match is close on both outcome keys the engine reads. Widening the
+      # criterion to name more real list categories makes it WORSE, because the
+      # world's tokens are far coarser than the real clinical criteria:
+      #
+      #   + crd         8.28%   67.38%  24.34%   <- halves the 70+ share
+      #   + crd + ckd   7.43%   64.06%  28.51%
+      #   + ckd         0.84%   49.65%  49.51%
+      #
+      # `crd` is 13.85% of the population - all chronic respiratory disease,
+      # where the real list took only severe asthma, severe COPD and cystic
+      # fibrosis. Thinned uniformly it selects mild asthmatics as readily as
+      # severe COPD patients, and drags the shielded group eleven years
+      # younger. Omitted deliberately, not overlooked. Same for `ckd`, `neuro`,
+      # `cvd`, `cld` and `severe_obesity` (the last two were not 2020 list
+      # categories at all - obesity was added Feb 2021, outside this window).
+      #
+      # SIZE. Real list 2,233,288 in England at 18 Jun 2020, against an ONS
+      # mid-2020 England population of 56.55m = 3.949%. [ASSUMED] that rate
+      # holds GB-wide, consistent with shielding not being nation-scoped here.
+      #
+      # Prevalences measured in world_state_gb_2021.h5, 10m people sampled as
+      # 200 random 50k chunks (the file is geo-ordered, so a head slice is a
+      # regional sample, not a random one):
+      #   cancer             5.4966% +- 0.0141
+      #   immunosuppression  0.5530%
+      #   union              5.9982%
+      #
+      # Cancer sits first, so first-match-wins gives it everyone with cancer,
+      # and leaves immunosuppression-without-cancer to the policy below.
+      #
+      # Target effective shielders = 0.03949 x 0.85 = 3.357% of population.
+      #   immunosupp.-only contributes  0.5017% x 0.85    = 0.426%
+      #   cancer must supply            3.357% - 0.426%   = 2.930%
+      #   cancer share                                      5.4966%
+      #   rate                          2.930 / 5.4966    = 0.533
+      #
+      # Age-gating the cancer criterion was rejected as the alternative - it
+      # would have excluded young patients on chemotherapy, who were the
+      # clinical core of the real list. It is also unnecessary: cancer is
+      # already 44% aged 70+ without any age term.
+      #
+      # KNOWN GAP. The criterion under-represents shielded children, 1.03%
+      # against the real list's 4.21% - roughly 82,000 children GB-wide. Left
+      # as is: schools close on 20 Mar, one day before shielding starts, and
+      # stay closed at 0.97 then 0.80 through the window, so a shielded child
+      # and an unshielded one differ only in residual leisure that the
+      # lockdown policies already suppress. Small, not zero.
       #
       # If the world's comorbidity prevalences change, redo this arithmetic.
-      compliance_rate: 0.25
+      compliance_rate: 0.533
 
       applies_to:
         - property: "properties.comorbidities"
@@ -218,7 +263,7 @@ policies:
       replacement: "residence"
 
       # [GUESS] A true compliance figure, unlike the cancer rate above:
-      # essentially all immunosuppressed people were on the CEV list, so no
+      # essentially all immunosuppressed people were on the real list, so no
       # subset factor is needed. Shielding compliance was high but not total.
       compliance_rate: 0.85
 
@@ -227,12 +272,14 @@ policies:
           operator: "contains"
           value: "immunosuppression"
 
-      # NOTE: people with BOTH cancer and immunosuppression (0.05% of the
-      # population) match both policies. The first match wins, so they draw
-      # against 0.25, not 0.85 - slightly under-shielding a small group that
-      # was certainly on the real list. Left as is: correcting it needs a third
-      # policy for a group of ~33,000, and the error runs the safe way given
-      # the file's overall tendency to over-shield.
+      # NOTE: people with BOTH cancer and immunosuppression (0.0514% of the
+      # population, ~33,000) match both policies. The first match wins, so they
+      # draw against 0.533, not 0.85 - slightly under-shielding a small group
+      # that was certainly on the real list. Left as is: correcting it needs a
+      # third policy, and the gap is now 0.32 rather than the 0.60 it was when
+      # the cancer rate stood at 0.25. The derivation above already routes this
+      # group through the cancer policy, so the headcount stays right either
+      # way; only its composition shifts.
 
     # =========================================================================
     # CARE-HOME VISITING BAN - 20 Mar 2020 onward

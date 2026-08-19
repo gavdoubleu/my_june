@@ -77,26 +77,55 @@ face coverings, the "1m+" rule) that the engine has no vocabulary to express.
 
 A person told, from 22 March 2020, to remain at home entirely for roughly
 twelve weeks — no work, no shopping, no leisure — because they were
-clinically extremely vulnerable.
+**clinically extremely vulnerable**: on the NHS **Shielded Patient List**,
+assembled from clinical criteria (solid-organ transplant, active chemotherapy
+or radical radiotherapy, blood cancers, severe respiratory disease,
+immunosuppressive therapy) plus GP clinical judgement.
+
+Membership of the list, not compliance with it. Whether a Shielded person
+actually stayed home is a separate factor, and the two are multiplied
+together in `policies.yaml` rather than confused.
+
+The list was not fixed: 1.5m at announcement, growing to **2,233,288** in
+England by 18 June 2020 — 3.949% of the ONS mid-2020 England population.
+The extract is committed at
+`data/shielded_patient_list_england_2020-06-18.csv`. Its demography:
+
+| | 0–18 | 19–69 | 70+ | female |
+| --- | --- | --- | --- | --- |
+| Shielded Patient List | 4.21% | 52.60% | 43.19% | 52.85% |
 
 The world carries no clinically-extremely-vulnerable flag, so the group is
-approximated from `comorbidities`. Measured prevalences in the GB world:
+approximated from `comorbidities`. Measured prevalences in the GB world
+(10m people, 200 random chunks):
 
 | | share | people |
 | --- | --- | --- |
-| cancer | 5.686% | 3.70m |
-| immunosuppression | 0.564% | 0.37m |
-| either | 6.199% | 4.03m |
-| any comorbidity | 29.956% | 19.5m |
+| cancer | 5.497% | 3.57m |
+| immunosuppression | 0.553% | 0.36m |
+| either | 5.998% | 3.90m |
+| any comorbidity | 29.496% | 19.2m |
 
-The real shielding list was about **2.2%**, or 1.5m. So the criterion alone
-selects nearly three times too many, and the size match is made by the
-policy's compliance rate rather than by the criterion — see
+The criterion is **cancer ∪ immunosuppression**, chosen because that union's
+demography matches the list's — 43.30% aged 70+ against 43.19%, 54.33%
+female against 52.85% — not because it names the list's clinical categories.
+It does not: the world's `crd` token covers all chronic respiratory disease
+where the list took only the severe forms, so including it would name a real
+category while halving the 70+ share. The engine sees only demography, since
+outcome rates key on age, sex and care-home residence alone.
+
+The criterion still selects more people than the list, and the size match is
+made by the policy's compliance rate rather than by the criterion — see
 `shielding_cancer` in `policies.yaml`, where the rate carries both
-"is genuinely on the list" and "complies with it".
+"is genuinely on the list" and "complies with it". Because that rate is drawn
+from a person-id hash, independent of every attribute, the thinning is uniform
+and preserves the union's demography exactly. Who shields is arbitrary between
+individuals; the shielded population is not.
 
 Earlier versions of this entry claimed the union was ~2.0% and any-comorbidity
-~20%. Both were wrong; the figures above are measured.
+~20%; later ones gave 6.199% and 29.956%. All were drawn from the head of a
+geographically ordered world file, which is a regional slice rather than a
+random sample. The figures above replace them.
 
 Distinct from the **over-70s stringency advice** of 16 March, which asked a
 much larger and differently-defined group to be "particularly stringent"
