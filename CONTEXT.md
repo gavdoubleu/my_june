@@ -47,6 +47,25 @@ A Policy is the engine's vocabulary, not the government's. Several
 government announcements may collapse into one Policy, and one announcement
 may need several.
 
+### Leisure
+
+The activity a person performs at a **pub**, **cinema**, **gym**, **grocery**
+or **care home** — those five, and no others, in the GB world.
+
+The last is the trap. A leisure trip to a `care_home` is a **visit to a
+resident**, not the resident's own life there, so the venue is simultaneously
+someone's residence and someone else's destination. It carries no weight in
+the activity-preference profiles, which makes it invisible to a reader of the
+configs alone; it was found only by inspecting the world file.
+
+Consequences: closing "leisure" without qualification closes care-home
+visiting, and any policy meaning "close hospitality" must name its venues
+rather than gating on the activity.
+
+Contrast with **retail**, which does not exist here. `grocery` is the only
+shop, and it never closed — so the reopening of non-essential retail is
+invisible in this world.
+
 ### Wave window
 
 **2020-02-01 to 2020-07-31** — the period these configurations model. Chosen
@@ -60,13 +79,24 @@ A person told, from 22 March 2020, to remain at home entirely for roughly
 twelve weeks — no work, no shopping, no leisure — because they were
 clinically extremely vulnerable.
 
-The world carries no clinically-extremely-vulnerable flag, so we approximate
-the group as anyone whose `comorbidities` include **cancer** or
-**immunosuppression**: about 2.0% of the population, against a real shielding
-list of about 2.2%. The approximation is chosen to match both the size and the
-clinical character of the real list, and is deliberately not "anyone with a
-comorbidity" (~20%, far too many) nor immunosuppression alone (~0.35%, far
-too few).
+The world carries no clinically-extremely-vulnerable flag, so the group is
+approximated from `comorbidities`. Measured prevalences in the GB world:
+
+| | share | people |
+| --- | --- | --- |
+| cancer | 5.686% | 3.70m |
+| immunosuppression | 0.564% | 0.37m |
+| either | 6.199% | 4.03m |
+| any comorbidity | 29.956% | 19.5m |
+
+The real shielding list was about **2.2%**, or 1.5m. So the criterion alone
+selects nearly three times too many, and the size match is made by the
+policy's compliance rate rather than by the criterion — see
+`shielding_cancer` in `policies.yaml`, where the rate carries both
+"is genuinely on the list" and "complies with it".
+
+Earlier versions of this entry claimed the union was ~2.0% and any-comorbidity
+~20%. Both were wrong; the figures above are measured.
 
 Distinct from the **over-70s stringency advice** of 16 March, which asked a
 much larger and differently-defined group to be "particularly stringent"
@@ -79,6 +109,14 @@ A Measure is Expressible when it can be stated as a Policy. The engine's only
 verb is activity replacement, gated by venue type and selection criteria — so
 closures and stay-at-home orders are Expressible, while anything that scales
 contact intensity rather than removing it (face coverings, distancing rules,
-gathering-size caps) is not. Inexpressible Measures are recorded as such in
-the config rather than approximated, so that a reader can tell absence from
-oversight.
+gathering-size caps, indoor-versus-outdoor operation) is not.
+
+Two further limits bite. Selection criteria are **precomputed once**, so a
+Measure conditioned on another person's changing state — whole-household
+isolation, contact tracing, support bubbles — is Inexpressible however it is
+phrased. And a symptom policy holds only while the symptom lasts, so a Measure
+with a **fixed duration from onset** (isolate 7 days) cannot be stated either.
+
+Inexpressible Measures are recorded rather than approximated, so that a reader
+can tell absence from oversight. The full list, with mechanism and
+consequence, is [docs/inexpressible_measures.md](docs/inexpressible_measures.md).

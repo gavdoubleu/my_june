@@ -173,9 +173,36 @@ policies:
       override_activities: "*"
       replacement: "residence"
 
-      # [GUESS] Shielding compliance was high but not total; some shielded
-      # people continued to work or shop.
-      compliance_rate: 0.85
+      # [DERIVED] NOT a pure compliance figure. It carries two factors at once,
+      # because there is no way to select a subset of a criterion directly:
+      #
+      #   P(on the CEV list | has cancer)  x  P(complies | on the list)
+      #
+      # Measured in world_state_gb_2021.h5 (3m-person sample):
+      #   cancer             5.686% of the population
+      #   immunosuppression  0.564%
+      #   union              6.199%  = 4.03m people
+      #
+      # The real shielding list was ~2.2% / 1.5m. Selecting the whole union at
+      # 0.85 would confine ~3.4m people - 2.8x too many - for four months
+      # spanning the peak. That is not a rounding error; it is the largest
+      # single distortion this file could contain.
+      #
+      # Target effective shielders = 0.022 x 0.85 = 1.87% of population.
+      #   immunosuppression contributes 0.564% x 0.85       = 0.479%
+      #   cancer must supply             1.87% - 0.479%     = 1.39%
+      #   cancer-only share              6.199% - 0.564%    = 5.635%
+      #   rate                           1.39 / 5.635       = 0.247
+      #
+      # This is defensible on its own terms, not just arithmetically: the CEV
+      # list included patients on active chemotherapy and similar, NOT everyone
+      # with a cancer history, so roughly a quarter is nearer the truth than
+      # all of them. Age-gating was rejected as the alternative - it would have
+      # excluded young patients on chemotherapy, who were the clinical core of
+      # the real list.
+      #
+      # If the world's comorbidity prevalences change, redo this arithmetic.
+      compliance_rate: 0.25
 
       applies_to:
         - property: "properties.comorbidities"
@@ -189,12 +216,23 @@ policies:
 
       override_activities: "*"
       replacement: "residence"
+
+      # [GUESS] A true compliance figure, unlike the cancer rate above:
+      # essentially all immunosuppressed people were on the CEV list, so no
+      # subset factor is needed. Shielding compliance was high but not total.
       compliance_rate: 0.85
 
       applies_to:
         - property: "properties.comorbidities"
           operator: "contains"
           value: "immunosuppression"
+
+      # NOTE: people with BOTH cancer and immunosuppression (0.05% of the
+      # population) match both policies. The first match wins, so they draw
+      # against 0.25, not 0.85 - slightly under-shielding a small group that
+      # was certainly on the real list. Left as is: correcting it needs a third
+      # policy for a group of ~33,000, and the error runs the safe way given
+      # the file's overall tendency to over-shield.
 
     # =========================================================================
     # CARE-HOME VISITING BAN - 20 Mar 2020 onward
@@ -214,14 +252,32 @@ policies:
     # Placed before every other leisure policy so it wins the first-match race
     # and the lever is legible in one place.
     #
-    # Not nation-scoped: all three nations closed care homes to visitors in
-    # March and none permitted general indoor visiting before this window ends.
+    # NEVER A LEGAL BAN. Sourced in docs/covid_uk_policy_timeline.txt,
+    # "Care-home visiting restrictions". No GB regulation before 28 Aug 2020
+    # restricted care-home visiting; England's SI 2020/350 reg 6(2)(d)
+    # expressly made leaving home to care for a vulnerable person a reasonable
+    # excuse. The binding instrument was guidance to PROVIDERS, who as private
+    # duty-holders controlled access to their premises. Compliance was
+    # near-universal, so the practical effect was closure - which is why this
+    # is modelled as one, at a rate just short of total.
     #
-    # [UNSOURCED] The 20 Mar start aligns with the other closures for
-    # tidiness. The real sequence was advisory restriction of visiting from
-    # mid-March, formalised in early April, and it is NOT in
-    # docs/covid_uk_policy_timeline.txt - which carries no care-home entry at
-    # all. This date deserves the same citation pass the venue dates got.
+    # START - 20 Mar, UK-wide. Sourced dates are England 19 Mar (PHE, "stop
+    # all visits"), Scotland c. 20 Mar rolling to "essential only" 26 Mar,
+    # Wales 23 Mar. All within four days of each other, and many homes closed
+    # ahead of advice, so a single UK-wide date costs nothing and saves two
+    # policy slots. Only England has a crisp date; the other two rolled in.
+    #
+    # END - 31 Jul, UK-wide, i.e. no reopening within the window. Wales gave
+    # national permission for OUTDOOR visits on 25 Jun and Scotland on 3 Jul;
+    # England gave none before 31 Jul, devolving the decision to local
+    # Directors of Public Health on 22 Jul while keeping policy restricted.
+    #
+    # The Welsh and Scottish outdoor phases are modelled as closed, on exactly
+    # the same reasoning as the outdoor-only pub phases above: the engine has
+    # no indoor/outdoor distinction, and these were one named visitor, outdoors,
+    # screened, booked, and gated on the home meeting 28-day/testing criteria.
+    # Admitting them as ordinary care_home leisure visits would overstate
+    # contact by far more than excluding them understates it.
     # -------------------------------------------------------------------------
     - name: "care_home_visiting_ban_uk"
 
@@ -232,9 +288,18 @@ policies:
       override_venue_types: ["care_home"]
       replacement: "residence"
 
-      # [GUESS] Visiting was barred by the home, not chosen by the visitor, so
-      # this behaves like a legal closure. Held below 1.0 for end-of-life and
-      # other compassionate exceptions, which were never fully withdrawn.
+      # [DERIVED] Visiting was barred by the home, not chosen by the visitor,
+      # so this behaves like a closure despite being advisory. Held below 1.0
+      # for the exceptions that were never withdrawn: end-of-life and
+      # next-of-kin visiting throughout GB, explicitly endorsed by DHSC, plus
+      # distressed dementia residents in Scotland.
+      #
+      # 2% residual visiting is at the generous end but defensible: care-home
+      # residents die at roughly 2-3% per month, and permitted visits were
+      # largely confined to a resident's final days. The 2% also absorbs
+      # provider-level non-compliance, which existed because nothing here was
+      # legally binding. Do not raise above 0.99 - end-of-life visiting was
+      # deliberately protected and never meant to stop.
       compliance_rate: 0.98
 
     # =========================================================================

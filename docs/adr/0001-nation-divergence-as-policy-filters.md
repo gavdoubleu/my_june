@@ -53,8 +53,8 @@ misrepresenting May–July, which is the majority of the post-peak window.
 
 This depends on a filter that can address a person's ancestor geographical
 unit. No such filter exists yet: `SelectionCriterion` only compares a person's
-own SGU-level `geo_unit_id`. Adding a `geo.<LEVEL>` property path to JUNE2 is
-a prerequisite, briefed in `/tmp/mission_geo_level_selection_criterion.md`.
+own SGU-level `geo_unit_id`. Adding a `geo_unit.<LEVEL>` property path to JUNE2 is
+a prerequisite, briefed in `docs/missions/mission_geo_level_selection_criterion.md`.
 
 The rejected per-nation-block alternative was not merely more verbose — it
 would have tripled the pre-divergence period for no modelling benefit and
