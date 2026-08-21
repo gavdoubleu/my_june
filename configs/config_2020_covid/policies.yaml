@@ -95,9 +95,12 @@ policies:
     # 7 days.
     #
     # Before this date there was no such instruction and symptomatic people
-    # behaved normally - hence the start_date. This depends on prerequisite (2)
-    # above; without it these policies are in force from 1 February, six weeks
-    # early, acting on the large day-0 seed (see infection_seeds.yaml).
+    # behaved normally - hence the start_date. This depends on start_date being
+    # honoured on symptom policies (verified above, shared ActiveWindow);
+    # without it these policies are in force from 1 February, six weeks early
+    # and a week before the earliest Ignition of 2020-02-08, so every seeded
+    # case would isolate from the moment it turned symptomatic and the epidemic
+    # would never leave the eleven seeded households. See infection_seeds.yaml.
     # -------------------------------------------------------------------------
     - name: "isolate_when_mild"
 
