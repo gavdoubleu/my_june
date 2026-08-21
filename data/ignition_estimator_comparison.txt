@@ -1,0 +1,29 @@
+# Arrival-date estimator comparison for the February-2020 Ignitions.
+# Regenerate with: python3 scripts/build_ignition_schedule.py compare
+# E1 first death by occurrence - 16d; E2 first 7-day death total >= 7 - 16d;
+# E3 back-extrapolation of the fitted infection curve to a common threshold.
+# E3 is the estimator used; the reasoning is in the script's docstring.
+
+Threshold calibrated on Scotland's 2020-02-16 arrival: 52.4 infections (committed as 52.4)
+
+XLGU                                E1          E2          E3  cases      r  double    R2
+South East                  2020-01-14  2020-02-28  2020-02-08     50  0.181    3.8d  0.93
+London                      2020-02-17  2020-02-25  2020-02-09     48  0.232    3.0d  0.95
+East of England             2020-01-17  2020-02-29  2020-02-13     53  0.186    3.7d  0.84
+North West                  2020-02-21  2020-02-27  2020-02-13     48  0.205    3.4d  0.97
+West Midlands               2020-02-21  2020-02-25  2020-02-14     51  0.223    3.1d  0.97
+East Midlands               2020-02-24  2020-02-29  2020-02-16     49  0.201    3.4d  0.92
+Scotland                    2020-02-25  2020-02-29  2020-02-16     52  0.204    3.4d  0.94
+South West                  2020-02-24  2020-03-01  2020-02-17     50  0.193    3.6d  0.94
+Wales                       2020-02-28  2020-03-02  2020-02-17     49  0.195    3.6d  0.88
+North East                  2020-02-28  2020-03-05  2020-02-20     49  0.205    3.4d  0.82
+Yorkshire and The Humber    2020-02-28  2020-03-02  2020-02-21     48  0.234    3.0d  0.87
+
+Outside the February seeding window:
+  E1: East of England 2020-01-17, South East 2020-01-14
+  E2: Yorkshire and The Humber 2020-03-02, North East 2020-03-05, South West 2020-03-01, Wales 2020-03-02
+  E3: none
+
+Scotland, infections present on 1 March: fitted 905, Scottish Government 890 (400-1650) — inside the published range. Independent of the threshold above.
+England-led vs Wales: 2020-02-08 < 2020-02-17 — yes
+England-led vs Scotland: 2020-02-08 < 2020-02-16 — yes
