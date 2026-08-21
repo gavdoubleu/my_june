@@ -1,19 +1,19 @@
 time:
     start_date : "2020-02-01"
-    end_date : "2020-07-31"
+    end_date : "2020-08-01"
 
 config_paths:
 # Configuration paths
-  disease_file: "configs/sweep_transmissibility_2020/m0.1/disease.yaml"
-  contact_matrices_file: "configs/config_2020_covid/contact_matrices.yaml"
-  schedules_file: "configs/config_2020_covid/schedules.yaml"
-  vaccines_file: "configs/config_2020_covid/vaccines.yaml"
-  activity_preferences_file: "configs/config_2020_covid/activity_preferences.yaml"
-  coordinated_encounters_file: "configs/config_2020_covid/coordinated_encounters.yaml"
-  performance_file: "configs/config_2020_covid/performance.yaml"
-  parallel_file: "configs/config_2020_covid/parallel.yaml"
-  policies_file: "configs/config_2020_covid/policies.yaml"
-  infection_seeds_file: "configs/config_2020_covid/infection_seeds.yaml"
+  disease_file: "../my_june/my_june/configs/sweep_transmissibility_2020/m0.1/disease.yaml"
+  contact_matrices_file: "../my_june/my_june/configs/config_2020_covid/contact_matrices.yaml"
+  schedules_file: "../my_june/my_june/configs/config_2020_covid/schedules.yaml"
+  vaccines_file: "../my_june/my_june/configs/config_2020_covid/vaccines.yaml"
+  activity_preferences_file: "../my_june/my_june/configs/config_2020_covid/activity_preferences.yaml"
+  coordinated_encounters_file: "../my_june/my_june/configs/config_2020_covid/coordinated_encounters.yaml"
+  performance_file: "../my_june/my_june/configs/config_2020_covid/performance.yaml"
+  parallel_file: "../my_june/my_june/configs/config_2020_covid/parallel.yaml"
+  policies_file: "../my_june/my_june/configs/config_2020_covid/policies.yaml"
+  infection_seeds_file: "../my_june/my_june/configs/config_2020_covid/infection_seeds.yaml"
   # Optional: calendar event CSVs produced by the MAY world-builder.
   # Leave absent or empty to run without calendar events.
   # calendar_events_file: "data/calendar_events.csv"
