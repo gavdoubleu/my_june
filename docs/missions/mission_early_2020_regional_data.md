@@ -204,4 +204,11 @@ belongs next to the seed arithmetic that shares it. This mission commits no
 `arrival_date` column; it commits the series at a resolution that supports
 any of them.
 
+**Closed 2026-08-21**, next to that arithmetic as intended: log-linear
+back-extrapolation of the fitted infection curve to a common threshold, the
+threshold calibrated on Scotland's modelled arrival. Both alternatives were
+computed for all eleven XLGUs and rejected on the evidence — the comparison is
+committed at `data/ignition_estimator_comparison.txt` and the reasoning is in
+the docstring of `scripts/build_ignition_schedule.py`.
+
 Lower-tier local authority data, and Northern Ireland.

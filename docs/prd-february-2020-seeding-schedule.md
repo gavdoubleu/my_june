@@ -177,16 +177,20 @@ present by 1 March. Confirmation dates therefore lag arrival by roughly two
 weeks and cannot be used directly. Each XLGU's date must be offset backwards,
 and the offset stated.
 
-**Eleven dates, one per XLGU.** This is a deliberate choice against the
-evidence currently in the repository: `docs/covid_uk_case_numbers_timeline.txt`
-records national first-cases only, and notes that England's regional series
-did not begin publication until 6 March. Nine distinct English ignition dates
-therefore cannot be anchored to anything committed here today. Obtaining that
-evidence is a precondition of this work, and is the subject of
-[mission_early_2020_regional_data.md](missions/mission_early_2020_regional_data.md).
-If it proves unobtainable, the fallback is a shared England-wide date across
-the nine English XLGUs with the regional differentiation carried by size
-alone — but the fallback is not the plan.
+**Eleven dates, one per XLGU.** When this was chosen, the only evidence in the
+repository was `docs/covid_uk_case_numbers_timeline.txt`, which records
+national first-cases only and notes that England's regional series began
+publication on 6 March — so nine distinct English dates looked unanchorable,
+and the choice was made against the evidence rather than from it.
+
+[mission_early_2020_regional_data.md](missions/mission_early_2020_regional_data.md)
+has since established that the 6 March limit applies to *cases*, not deaths,
+and that ONS publishes deaths by month of occurrence for all nine English
+regions and Wales. Eleven dates are therefore anchorable after all, derived
+from each XLGU's first sustained deaths minus the lag, with independent
+arrival evidence used to corroborate rather than to set them. The fallback of
+one shared England-wide date stands only for an XLGU whose death series turns
+out too sparse to date.
 
 **Great Britain only.** The world has eleven XLGUs and no Northern Ireland.
 Every UK-level figure in the timeline document includes NI and must have it
@@ -219,13 +223,17 @@ Fitting transmissibility. Seeds set the initial condition; closing the
 remaining gap to observed deaths is a `contact_matrices.yaml` exercise and a
 separate piece of work.
 
-Repairing `data/data/infection_outcome_rates_covid19.csv`, and resolving what
-its columns mean. Tracked separately; this PRD consumes the table as it is.
+Repairing `data/data/infection_outcome_rates_covid19.csv`. Diagnosed in
+[negative_severe_outcome_rates.md](negative_severe_outcome_rates.md), which
+owns the fix; this PRD consumes the table as it is and accepts the rework
+described above.
 
 Care-home mortality. `disease.yaml` declares a `gp`/`ch` population split that
-the loader never reads, and the CSV has no care-home columns, so care-home
-residents draw general-population rates. This materially understates a large
-share of real March-2020 deaths, and is noted in the outcome-rates mission.
+the loader never reads, and the CSV has no care-home columns, so a 90-year-old
+care-home resident draws the same row as one in a private household. Care homes
+drove a large share of the deaths this scenario calibrates against, so the
+effective IFRs here understate the oldest bands' real mortality. Same document,
+same fix.
 
 Northern Ireland, and any period outside the Wave window.
 

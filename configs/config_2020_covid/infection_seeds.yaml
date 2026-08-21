@@ -1,46 +1,87 @@
 # Infection Seeding Configuration
-# Eleven Ignitions, one per XLGU, all in February 2020. Nothing is seeded
-# after them: everything from 1 March on is the model's own transmission.
 #
-# Specified by docs/prd-february-2020-seeding-schedule.md.
-# Derived by scripts/build_ignition_schedule.py from two committed tables —
+# ---------------------------------------------------------------------------
+# WHAT AN IGNITION IS
+# ---------------------------------------------------------------------------
+# The single seeding event that starts the epidemic in one XLGU: a date and a
+# number of cases, placed clustered into households. There are eleven, one per
+# XLGU, all within February 2020, and nothing is seeded after them — everything
+# from 1 March on is the model's own transmission.
+#
+# An Ignition is an INITIAL CONDITION, NOT A TARGET. It is sized from the deaths
+# that followed it, but it is not expected to reproduce them on its own: every
+# seeded person also transmits, so a schedule sized to trace the implied
+# infection curve would overshoot without bound. What closes the gap between
+# these counts and the observed epidemic is transmissibility. See CONTEXT.md.
+#
+# Specified by docs/prd-february-2020-seeding-schedule.md. Derived by
+# scripts/build_ignition_schedule.py from two committed tables —
 # data/infection_seeds_evidence/deaths_by_xlgu.csv (deaths by date of
 # occurrence, involving COVID-19, primary series) and
-# data/infection_fatality_by_xlgu.csv (infections_per_death). Do not hand-edit
-# a date or a count: rerun the script.
+# data/infection_fatality_by_xlgu.csv (infections_per_death). Do not hand-edit a
+# date or a count: rerun `build`. `check` fails if you do, and the full working
+# is in data/ignition_schedule.csv.
 #
 # ---------------------------------------------------------------------------
 # HOW EACH IGNITION IS SIZED
 # ---------------------------------------------------------------------------
-# Each XLGU's March daily deaths are fitted log-linearly, converted to
+# Each XLGU's March 2020 daily deaths are fitted log-linearly, converted to
 # infections by that XLGU's own infections_per_death, and shifted back by a
-# 16-day infection-to-death lag (fatal trajectory means in disease.yaml:
-# 15.8 home, 15.5 hospital, 23.5 ICU; one lag, the long ICU route carrying the
-# smallest share). The infections *present* on a day are then
+# 16-day infection-to-death lag. The lag is one number, not a route-weighted
+# mixture: the fatal trajectory stage means in disease.yaml are 15.8 days at
+# home, 15.5 in hospital and 23.5 through ICU, and the long ICU route carries
+# the smallest share, so 16 days stands for all three.
+#
+# March is the anchor month because that same lag makes March deaths the last
+# ones driven wholly by pre-lockdown infection; April deaths cannot separate
+# seeding from policy. The infections present on a day are then
 #
 #     fitted_deaths(day + 16) * infections_per_death / growth_rate
 #
-# and that is the ignition count. The ignition date is where that curve
-# reaches a common threshold of 52.4 infections. The threshold is TUNED, not
-# derived: it is set so Scotland ignites on 16 February, the Scottish
-# Government's back-calculated date for the first Scottish infections, and the
-# only independent per-XLGU arrival estimate that exists. The fit itself is
+# the division by growth_rate being the cumulative total under an exponential,
+# and that is the ignition count.
+#
+# ---------------------------------------------------------------------------
+# HOW EACH IGNITION IS DATED, AND WHY THAT WAY
+# ---------------------------------------------------------------------------
+# The ignition date is where the curve above reaches a common threshold of 52.4
+# infections. Two alternatives were computed for all eleven XLGUs and rejected
+# on the evidence, not on taste; the comparison is committed at
+# data/ignition_estimator_comparison.txt:
+#
+#   first death by occurrence, minus the lag — puts the South East on 14 January
+#   and the East of England on 17 January, outside the Wave window entirely, on
+#   the strength of the isolated imported deaths arrival_evidence.md warns
+#   against reading as established transmission.
+#
+#   first seven-day death total of seven, minus the lag — puts four XLGUs in
+#   March, breaching "seeding stops at the end of February", and dates Scotland
+#   13 days later than the Scottish Government does.
+#
+# The threshold is TUNED, not derived: it is set so Scotland ignites on 16
+# February, the Scottish Government's back-calculated date for the first
+# Scottish infections, and the only independent per-XLGU arrival estimate that
+# exists. It is the one tuned number in this file. The fit itself is
 # corroborated separately — it puts 905 infections in Scotland on 1 March
 # against that modelling's 890 (400-1,650), a check the threshold cannot move.
 #
 # Because the threshold is common, the eleven counts come out close together
-# (48-53). The regional differentiation is carried by the DATES: London and the
-# South East ignite some twelve days before Yorkshire and the North East, which
-# at a three-day doubling time is a factor of ten. Do not read the counts as the
-# regional weighting. By 1 March the same fits put 36% of the country's
-# infections in London and 2% in the North East, which is the weighting the
-# phylogenetic evidence for heaviest London seeding asks for.
+# (48-53). Date and size are one degree of freedom on an exponential, not two,
+# so the regional differentiation is carried by the DATES: London and the South
+# East ignite some twelve days before Yorkshire and the North East, which at a
+# three-day doubling time is a factor of ten. By 1 March the same fits put 36%
+# of the country's infections in London and 2% in the North East, which is the
+# weighting the phylogenetic evidence for heaviest London seeding asks for. Do
+# not read the counts as the regional weighting, and do not rework them into a
+# deaths-proportional split.
 #
+# ---------------------------------------------------------------------------
+# WHAT WILL NEED REDOING
+# ---------------------------------------------------------------------------
 # The IFRs behind infections_per_death are the engine's realised ones, and
 # docs/negative_severe_outcome_rates.md establishes that the underlying outcome
-# rates table is malformed. These counts will need regenerating — one script
+# rates table is malformed. These counts will need regenerating — one `build`
 # rerun — when it is re-sourced. Nothing downstream has been tuned against them.
-#
 # ---------------------------------------------------------------------------
 
 global_parameters:
@@ -49,11 +90,13 @@ global_parameters:
 # >>> generated by scripts/build_ignition_schedule.py
 # Rerun `build` rather than editing a date or a count.
 infection_seeds:
-  # South East. March deaths 596; infections_per_death 59.34; implied March
-  # infections 35,367. Growth rate 0.1807/day (doubling 3.84 d, R2 0.93,
-  # 21 days fitted). Fitted deaths on 2020-02-24 = 0.1516/day, so infections
+  # South East. March deaths 596 by occurrence, involving COVID-19;
+  # infections_per_death 59.34; implied March infections 35,367. Fitted
+  # growth 0.1807/day (doubling 3.84 d, R2 0.93, 21 days fitted).
+  # Lag 16 d: fitted deaths on 2020-02-24 are 0.1516/day, so infections
   # present on 2020-02-08 = 0.1516 * 59.34 / 0.1807 = 50.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_south_east"
     type: "clustered"
     date: "2020-02-08 08:00"
@@ -62,11 +105,13 @@ infection_seeds:
       units:
         "South East": 50
 
-  # London. March deaths 1,667; infections_per_death 94.52; implied March
-  # infections 157,565. Growth rate 0.2322/day (doubling 2.99 d, R2 0.95,
-  # 25 days fitted). Fitted deaths on 2020-02-25 = 0.1177/day, so infections
+  # London. March deaths 1,667 by occurrence, involving COVID-19;
+  # infections_per_death 94.52; implied March infections 157,565. Fitted
+  # growth 0.2322/day (doubling 2.99 d, R2 0.95, 25 days fitted).
+  # Lag 16 d: fitted deaths on 2020-02-25 are 0.1177/day, so infections
   # present on 2020-02-09 = 0.1177 * 94.52 / 0.2322 = 48.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_london"
     type: "clustered"
     date: "2020-02-09 08:00"
@@ -75,11 +120,13 @@ infection_seeds:
       units:
         "London": 48
 
-  # East of England. March deaths 403; infections_per_death 59.20; implied March
-  # infections 23,858. Growth rate 0.1864/day (doubling 3.72 d, R2 0.84,
-  # 23 days fitted). Fitted deaths on 2020-02-29 = 0.1667/day, so infections
+  # East of England. March deaths 403 by occurrence, involving COVID-19;
+  # infections_per_death 59.20; implied March infections 23,858. Fitted
+  # growth 0.1864/day (doubling 3.72 d, R2 0.84, 23 days fitted).
+  # Lag 16 d: fitted deaths on 2020-02-29 are 0.1667/day, so infections
   # present on 2020-02-13 = 0.1667 * 59.20 / 0.1864 = 53.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_east_of_england"
     type: "clustered"
     date: "2020-02-13 08:00"
@@ -88,11 +135,13 @@ infection_seeds:
       units:
         "East of England": 53
 
-  # North West. March deaths 480; infections_per_death 63.38; implied March
-  # infections 30,422. Growth rate 0.2050/day (doubling 3.38 d, R2 0.97,
-  # 21 days fitted). Fitted deaths on 2020-02-29 = 0.1566/day, so infections
+  # North West. March deaths 480 by occurrence, involving COVID-19;
+  # infections_per_death 63.38; implied March infections 30,422. Fitted
+  # growth 0.2050/day (doubling 3.38 d, R2 0.97, 21 days fitted).
+  # Lag 16 d: fitted deaths on 2020-02-29 are 0.1566/day, so infections
   # present on 2020-02-13 = 0.1566 * 63.38 / 0.2050 = 48.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_north_west"
     type: "clustered"
     date: "2020-02-13 08:00"
@@ -101,11 +150,13 @@ infection_seeds:
       units:
         "North West": 48
 
-  # West Midlands. March deaths 681; infections_per_death 62.12; implied March
-  # infections 42,304. Growth rate 0.2226/day (doubling 3.11 d, R2 0.97,
-  # 24 days fitted). Fitted deaths on 2020-03-01 = 0.1828/day, so infections
+  # West Midlands. March deaths 681 by occurrence, involving COVID-19;
+  # infections_per_death 62.12; implied March infections 42,304. Fitted
+  # growth 0.2226/day (doubling 3.11 d, R2 0.97, 24 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-01 are 0.1828/day, so infections
   # present on 2020-02-14 = 0.1828 * 62.12 / 0.2226 = 51.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_west_midlands"
     type: "clustered"
     date: "2020-02-14 08:00"
@@ -114,11 +165,13 @@ infection_seeds:
       units:
         "West Midlands": 51
 
-  # East Midlands. March deaths 245; infections_per_death 60.65; implied March
-  # infections 14,859. Growth rate 0.2013/day (doubling 3.44 d, R2 0.92,
-  # 19 days fitted). Fitted deaths on 2020-03-03 = 0.1627/day, so infections
+  # East Midlands. March deaths 245 by occurrence, involving COVID-19;
+  # infections_per_death 60.65; implied March infections 14,859. Fitted
+  # growth 0.2013/day (doubling 3.44 d, R2 0.92, 19 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-03 are 0.1627/day, so infections
   # present on 2020-02-16 = 0.1627 * 60.65 / 0.2013 = 49.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_east_midlands"
     type: "clustered"
     date: "2020-02-16 08:00"
@@ -127,11 +180,13 @@ infection_seeds:
       units:
         "East Midlands": 49
 
-  # Scotland. March deaths 297; infections_per_death 60.04; implied March
-  # infections 17,832. Growth rate 0.2035/day (doubling 3.41 d, R2 0.94,
-  # 19 days fitted). Fitted deaths on 2020-03-03 = 0.1775/day, so infections
+  # Scotland. March deaths 297 by occurrence, involving COVID-19;
+  # infections_per_death 60.04; implied March infections 17,832. Fitted
+  # growth 0.2035/day (doubling 3.41 d, R2 0.94, 19 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-03 are 0.1775/day, so infections
   # present on 2020-02-16 = 0.1775 * 60.04 / 0.2035 = 52.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_scotland"
     type: "clustered"
     date: "2020-02-16 08:00"
@@ -140,11 +195,13 @@ infection_seeds:
       units:
         "Scotland": 52
 
-  # South West. March deaths 194; infections_per_death 52.40; implied March
-  # infections 10,166. Growth rate 0.1930/day (doubling 3.59 d, R2 0.94,
-  # 19 days fitted). Fitted deaths on 2020-03-04 = 0.1848/day, so infections
+  # South West. March deaths 194 by occurrence, involving COVID-19;
+  # infections_per_death 52.40; implied March infections 10,166. Fitted
+  # growth 0.1930/day (doubling 3.59 d, R2 0.94, 19 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-04 are 0.1848/day, so infections
   # present on 2020-02-17 = 0.1848 * 52.40 / 0.1930 = 50.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_south_west"
     type: "clustered"
     date: "2020-02-17 08:00"
@@ -153,11 +210,13 @@ infection_seeds:
       units:
         "South West": 50
 
-  # Wales. March deaths 174; infections_per_death 56.14; implied March
-  # infections 9,768. Growth rate 0.1947/day (doubling 3.56 d, R2 0.88,
-  # 17 days fitted). Fitted deaths on 2020-03-04 = 0.1685/day, so infections
+  # Wales. March deaths 174 by occurrence, involving COVID-19;
+  # infections_per_death 56.14; implied March infections 9,768. Fitted
+  # growth 0.1947/day (doubling 3.56 d, R2 0.88, 17 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-04 are 0.1685/day, so infections
   # present on 2020-02-17 = 0.1685 * 56.14 / 0.1947 = 49.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_wales"
     type: "clustered"
     date: "2020-02-17 08:00"
@@ -166,11 +225,13 @@ infection_seeds:
       units:
         "Wales": 49
 
-  # North East. March deaths 132; infections_per_death 58.76; implied March
-  # infections 7,756. Growth rate 0.2051/day (doubling 3.38 d, R2 0.82,
-  # 13 days fitted). Fitted deaths on 2020-03-07 = 0.1693/day, so infections
+  # North East. March deaths 132 by occurrence, involving COVID-19;
+  # infections_per_death 58.76; implied March infections 7,756. Fitted
+  # growth 0.2051/day (doubling 3.38 d, R2 0.82, 13 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-07 are 0.1693/day, so infections
   # present on 2020-02-20 = 0.1693 * 58.76 / 0.2051 = 49.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_north_east"
     type: "clustered"
     date: "2020-02-20 08:00"
@@ -179,11 +240,13 @@ infection_seeds:
       units:
         "North East": 49
 
-  # Yorkshire and The Humber. March deaths 203; infections_per_death 62.20; implied March
-  # infections 12,627. Growth rate 0.2335/day (doubling 2.97 d, R2 0.87,
-  # 17 days fitted). Fitted deaths on 2020-03-08 = 0.1793/day, so infections
+  # Yorkshire and The Humber. March deaths 203 by occurrence, involving COVID-19;
+  # infections_per_death 62.20; implied March infections 12,627. Fitted
+  # growth 0.2335/day (doubling 2.97 d, R2 0.87, 17 days fitted).
+  # Lag 16 d: fitted deaths on 2020-03-08 are 0.1793/day, so infections
   # present on 2020-02-21 = 0.1793 * 62.20 / 0.2335 = 48.
-  # Basis: derived. Clustered, so the cases land in households.
+  # Count derived; date set by the TUNED 52.4 threshold. Clustered: cases land in
+  # households.
   - name: "ignition_yorkshire_and_the_humber"
     type: "clustered"
     date: "2020-02-21 08:00"

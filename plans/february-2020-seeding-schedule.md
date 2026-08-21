@@ -1,7 +1,7 @@
 # Plan: February 2020 seeding schedule
 
 > Source PRD: `docs/prd-february-2020-seeding-schedule.md`
-> Approved 2026-08-21. Phases 1-2 complete.
+> Approved 2026-08-21. All five phases complete.
 
 ## Context
 
@@ -162,12 +162,18 @@ one-line derivation (`deaths × infections_per_death × discount`).
 
 ### Acceptance criteria
 
-- [ ] `--check` passes on the committed state and fails if any single case count
-      or date in the YAML is edited by hand.
-- [ ] England-led assertion is executed, not asserted in prose.
-- [ ] The old "NOTE ON REALISM" placeholder block is gone.
-- [ ] Every Ignition comment names its death figure, its `infections_per_death`
-      and its lag; anything tuned rather than derived says so.
+- [x] `--check` passes on the committed state and fails if any single case count
+      or date in the YAML is edited by hand. Exercised against six hand-edits —
+      count, date into March, added `age_groups`, renamed seed, renamed XLGU,
+      edited `basis` in the table — all exit 1 with a truncated diff.
+- [x] England-led assertion is executed, not asserted in prose: `check` reads
+      the earliest English date off the committed config and compares it with
+      Wales's and Scotland's.
+- [x] The old "NOTE ON REALISM" placeholder block is gone (went with the uniform
+      seed in Phase 1).
+- [x] Every Ignition comment names its death figure and its basis, its
+      `infections_per_death` and its 16-day lag, and says the date comes from the
+      tuned threshold while the count is derived.
 
 ---
 
@@ -192,11 +198,13 @@ Include the per-XLGU expected-death table so the comparison needs no re-derivati
 
 ### Acceptance criteria
 
-- [ ] Mission names its target series by `source_id`, not by description.
-- [ ] Ranking test is specified as the primary regional test; magnitude framed
+- [x] Mission names its target series by `source_id`, not by description.
+- [x] Ranking test is specified as the primary regional test; magnitude framed
       as transmissibility-bound and explicitly out of scope for this work.
-- [ ] Shortfall check specified as a gate ahead of any output analysis.
-- [ ] Expected-deaths table committed with it.
+- [x] Shortfall check specified as a gate ahead of any output analysis.
+- [x] Expected-deaths table committed with it — in the mission, in rank order,
+      and stated to be a transcription of `data/ignition_schedule.csv`'s
+      `march_deaths` column, which stays authoritative. Not a second table.
 
 ---
 
@@ -216,11 +224,25 @@ resolved estimator question against `mission_early_2020_regional_data.md`.
 
 ### Acceptance criteria
 
-- [ ] Handoff is a mission statement: points at files, does not copy them, does
+- [x] Handoff is a mission statement: points at files, does not copy them, does
       not prescribe the arithmetic.
-- [ ] Regeneration reduced to two script runs and a check.
-- [ ] `CONTEXT.md` Ignition entry names `data/ignition_schedule.csv`.
-- [ ] Estimator question recorded as closed, with the chosen rule named.
+- [x] Regeneration reduced to two script runs and a check —
+      `build_seeding_reference.py`, then `build_ignition_schedule.py`, then
+      `check`, with the threshold question settled inside the second.
+- [x] `CONTEXT.md` Ignition entry names `data/ignition_schedule.csv`.
+- [x] Estimator question recorded as closed against
+      `mission_early_2020_regional_data.md`'s own out-of-scope note, naming
+      back-extrapolation to a common threshold calibrated on Scotland.
+- [!] **This phase's "nothing has been tuned against the interim IFR" is not
+      true as written and the mission says so instead.** Nothing *downstream*
+      has been — transmissibility is untouched, no parameter was fitted to
+      these seeds. But `INITIAL_INFECTIONS_THRESHOLD` is expressed in
+      infections, and infections are deaths x `infections_per_death`, so the
+      one tuned number in the schedule is numerically conditioned on the IFR
+      table the regeneration trigger replaces. Worse, `check` cannot see it:
+      it re-derives from the committed constant, so a stale threshold passes
+      cleanly and only `compare` prints the drift. That is the mission's
+      central warning.
 
 ---
 

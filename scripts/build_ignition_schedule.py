@@ -80,12 +80,15 @@ decision to take then, with the sparse series in hand.
 Usage:  python3 scripts/build_ignition_schedule.py compare
         python3 scripts/build_ignition_schedule.py schedule
         python3 scripts/build_ignition_schedule.py build
+        python3 scripts/build_ignition_schedule.py check
 """
 
 import argparse
 import csv
 import datetime as dt
+import difflib
 import math
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -126,6 +129,8 @@ INITIAL_INFECTIONS_THRESHOLD = 52.4
 SCOTLAND_MODELLED_ARRIVAL = dt.date(2020, 2, 16)
 # Same source: infections already present at Scotland's first confirmed case.
 SCOTLAND_MODELLED_INFECTIONS_BY_1_MARCH = (890, 400, 1650)
+
+EXPECTED_IGNITIONS = 11
 
 ENGLISH_REGIONS = {
     "London", "North West", "North East", "Yorkshire and The Humber",
@@ -325,17 +330,21 @@ def render_seeds_block(rows):
         if index:
             lines.append("")
         lines += [
-            f"  # {row['xlgu']}. March deaths {row['march_deaths']:,}; "
-            f"infections_per_death {row['infections_per_death']}; implied March",
-            f"  # infections {row['implied_infections']:,}. Growth rate "
-            f"{row['growth_rate_per_day']}/day (doubling "
-            f"{row['doubling_time_days']} d, R2 {row['fit_r_squared']},",
-            f"  # {row['fit_non_zero_days']} days fitted). Fitted deaths on "
-            f"{death_day} = {fitted:.4f}/day, so infections",
+            f"  # {row['xlgu']}. March deaths {row['march_deaths']:,} by occurrence, "
+            f"involving COVID-19;",
+            f"  # infections_per_death {row['infections_per_death']}; implied March "
+            f"infections {row['implied_infections']:,}. Fitted",
+            f"  # growth {row['growth_rate_per_day']}/day (doubling "
+            f"{row['doubling_time_days']} d, R2 {row['fit_r_squared']}, "
+            f"{row['fit_non_zero_days']} days fitted).",
+            f"  # Lag {INFECTION_TO_DEATH_LAG_DAYS} d: fitted deaths on {death_day} "
+            f"are {fitted:.4f}/day, so infections",
             f"  # present on {ignition_day} = {fitted:.4f} * "
             f"{row['infections_per_death']} / {row['growth_rate_per_day']} = "
             f"{row['ignition_cases']}.",
-            f"  # Basis: {row['basis']}. Clustered, so the cases land in households.",
+            f"  # Count {row['basis']}; date set by the TUNED "
+            f"{INITIAL_INFECTIONS_THRESHOLD} threshold. Clustered: cases land in",
+            "  # households.",
             f'  - name: "{seed_name(row["xlgu"])}"',
             '    type: "clustered"',
             f'    date: "{ignition_day} 08:00"',
@@ -437,6 +446,147 @@ def command_schedule(_args):
     return 0
 
 
+SEED_ENTRY_PATTERN = re.compile(
+    r'^  - name: "(?P<name>[^"]+)"\n'
+    r'    type: "(?P<type>[^"]+)"\n'
+    r'    date: "(?P<date>[^"]+)"\n'
+    r'    geo_level: "(?P<geo_level>[^"]+)"\n'
+    r"    parameters:\n"
+    r"      units:\n"
+    r'        "(?P<unit>[^"]+)": (?P<cases>\d+)$',
+    re.MULTILINE)
+
+
+def extract_seeds_block(text):
+    """The generated region of SEEDS_YAML, markers included."""
+    _, marker, rest = text.partition(GENERATED_BEGIN)
+    if not marker:
+        raise ValueError(f"{SEEDS_YAML}: no {GENERATED_BEGIN!r} marker")
+    body, marker, _ = rest.partition(GENERATED_END)
+    if not marker:
+        raise ValueError(f"{SEEDS_YAML}: no {GENERATED_END!r} marker")
+    return GENERATED_BEGIN + body + GENERATED_END + "\n"
+
+
+def parse_seeds_block(block):
+    """Read the committed block back as dicts, without a YAML dependency.
+
+    Deliberately strict: it matches the shape `build` writes and nothing else,
+    so a structural hand-edit shows up as a missing entry rather than being
+    quietly tolerated.
+    """
+    entries = [match.groupdict() for match in SEED_ENTRY_PATTERN.finditer(block)]
+    declared = block.count("  - name:")
+    if len(entries) != declared:
+        raise ValueError(
+            f"{SEEDS_YAML}: {declared} seed entries declared but only "
+            f"{len(entries)} match the generated shape")
+    for entry in entries:
+        entry["cases"] = int(entry["cases"])
+        entry["day"] = dt.date.fromisoformat(entry["date"].split()[0])
+    return entries
+
+
+MAX_DIFF_LINES = 14
+
+
+def diff_lines(committed, derived):
+    """A short unified diff; long ones are truncated rather than dumped."""
+    lines = list(difflib.unified_diff(
+        committed.splitlines(), derived.splitlines(), "committed", "derived",
+        lineterm="", n=0))
+    shown = lines[:MAX_DIFF_LINES]
+    if len(lines) > MAX_DIFF_LINES:
+        shown.append(f"... {len(lines) - MAX_DIFF_LINES} further diff lines")
+    return ["    " + line for line in shown]
+
+
+def report(failures, condition, message):
+    if not condition:
+        failures.append(message)
+    return condition
+
+
+def command_check(_args):
+    """Re-derive, diff against what is committed, and assert the invariants."""
+    failures = []
+    rows = schedule_rows()
+
+    committed_csv = SCHEDULE_CSV.read_text() if SCHEDULE_CSV.exists() else ""
+    if not report(failures, committed_csv == render_schedule_csv(rows),
+                  f"{SCHEDULE_CSV.relative_to(REPO)} differs from the derivation; "
+                  "rerun `build`"):
+        failures.extend(diff_lines(committed_csv, render_schedule_csv(rows)))
+
+    config = SEEDS_YAML.read_text()
+    committed_block = extract_seeds_block(config)
+    if not report(failures, committed_block == render_seeds_block(rows),
+                  f"{SEEDS_YAML.relative_to(REPO)} differs from the derivation; "
+                  "rerun `build` rather than hand-editing"):
+        failures.extend(diff_lines(committed_block, render_seeds_block(rows)))
+
+    # The invariants, read off the committed config rather than the derivation,
+    # so they hold for whatever is actually loaded.
+    known_units = set(load_infections_per_death())
+    try:
+        entries = parse_seeds_block(committed_block)
+    except ValueError as error:
+        # An entry the strict reader cannot parse is itself the breach; report
+        # it and run only the checks that do not need the parse.
+        failures.append(str(error))
+        entries = []
+    report(failures, len(entries) == len(known_units) == EXPECTED_IGNITIONS,
+           f"expected {EXPECTED_IGNITIONS} Ignitions, parsed {len(entries)}")
+    units = [entry["unit"] for entry in entries] if entries else sorted(known_units)
+    report(failures, len(set(units)) == len(units),
+           "duplicate XLGU: " + ", ".join(sorted(
+               unit for unit in set(units) if units.count(unit) > 1)))
+    report(failures, not set(units) - known_units,
+           "XLGU not in infection_fatality_by_xlgu.csv: "
+           + ", ".join(sorted(set(units) - known_units)))
+    report(failures, not known_units - set(units),
+           "XLGU with no Ignition: " + ", ".join(sorted(known_units - set(units))))
+    report(failures, len(set(entry["name"] for entry in entries)) == len(entries),
+           "duplicate seed name")
+
+    outside = [f"{entry['unit']} {entry['day']}" for entry in entries
+               if not SEEDING_FIRST_DAY <= entry["day"] <= SEEDING_LAST_DAY]
+    report(failures, not outside,
+           f"Ignition outside {SEEDING_FIRST_DAY}..{SEEDING_LAST_DAY}: "
+           + ", ".join(outside))
+    report(failures, "age_groups" not in committed_block,
+           "an Ignition carries age_groups; see the plan's shortfall decision")
+    wrong_type = [entry["unit"] for entry in entries
+                  if entry["type"] != "clustered" or entry["geo_level"] != "XLGU"]
+    report(failures, not wrong_type,
+           "not clustered at XLGU: " + ", ".join(wrong_type))
+    report(failures, "uniform" not in committed_block,
+           "a uniform seed survives in the generated block")
+
+    if entries:
+        english = [entry["day"] for entry in entries
+                   if entry["unit"] in ENGLISH_REGIONS]
+        earliest_english = min(english, default=None)
+        for nation in ("Wales", "Scotland"):
+            day = next((entry["day"] for entry in entries
+                        if entry["unit"] == nation), None)
+            report(failures, earliest_english is not None and day is not None
+                   and earliest_english < day,
+                   f"England does not lead {nation}: {earliest_english} vs {day}")
+
+    if failures:
+        print("FAIL")
+        for failure in failures:
+            print("  " + failure)
+        return 1
+    print(f"OK: {len(entries)} Ignitions, "
+          f"{sum(entry['cases'] for entry in entries)} cases, "
+          f"{min(entry['day'] for entry in entries)} to "
+          f"{max(entry['day'] for entry in entries)}; table and config match the "
+          "derivation; England leads both Wales and Scotland.")
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -445,9 +595,14 @@ def main(argv=None):
     subparsers.add_parser("schedule", help="the derived eleven Ignitions")
     subparsers.add_parser(
         "build", help="write data/ignition_schedule.csv and the config's seeds block")
+    subparsers.add_parser(
+        "check", help="re-derive and diff against the committed table and config")
+    # The plan names this `--check`; accept the flag spelling as the subcommand.
+    argv = ["check" if argument == "--check" else argument
+            for argument in (sys.argv[1:] if argv is None else argv)]
     args = parser.parse_args(argv)
     return {"compare": command_compare, "schedule": command_schedule,
-            "build": command_build}[args.command](args)
+            "build": command_build, "check": command_check}[args.command](args)
 
 
 if __name__ == "__main__":

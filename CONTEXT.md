@@ -73,6 +73,75 @@ to cover seeding, the first wave, the 23 March lockdown, and the initial
 divergent reopening, while stopping before the autumn measures (Rule of 6,
 face coverings, the "1m+" rule) that the engine has no vocabulary to express.
 
+### Ignition
+
+The single seeding event that starts the epidemic in one XLGU: a date and a
+number of cases, placed in households. There are eleven, one per XLGU, all
+within February 2020, and nothing is seeded after them. The eleven are
+committed at `data/ignition_schedule.csv` — one row per XLGU carrying the
+March deaths it was sized from, the fitted growth rate, the date and the count
+— and written into `configs/config_2020_covid/infection_seeds.yaml` from there
+by `scripts/build_ignition_schedule.py`. Neither is hand-edited; the script's
+`check` mode fails if either is.
+
+An Ignition is an **initial condition, not a target**. It is sized from the
+deaths that followed it, but it is not expected to reproduce them on its own —
+every seeded person also transmits, so a schedule sized to trace the implied
+infection curve would overshoot without bound. What closes the gap between an
+Ignition and the observed epidemic is transmissibility, not case counts.
+
+Distinct from the **effective IFR** of an XLGU, which converts between the two.
+It is population-weighted over that XLGU's own age and sex structure, so it
+varies almost two-fold across Great Britain — London's is the lowest, because
+London is the youngest. Its inverse, *infections per death*, is the number an
+Ignition is actually computed with, and both are committed at
+`data/infection_fatality_by_xlgu.csv`.
+
+The word carries the claim that arrival was a discrete event at a discrete
+place and time. That is a simplification of continuous importation through
+February, adopted because arrival dates are the part of the early epidemic the
+evidence can speak to and within-February trajectories are not.
+
+### Deaths by occurrence
+
+A count of deaths indexed by **the date the person died**, as reconstructed
+later from death certificates — the definition an [Ignition](#ignition) is
+sized from, and the one the engine structurally emits.
+
+Distinct from two things it is routinely confused with:
+
+- **Deaths by registration or by report date**, indexed by when the death
+  entered a system rather than when it happened. The contemporaneous 2020
+  series (1,789 UK hospital deaths by 31 March) is of this kind, counts only
+  hospitalised patients who had tested positive, and differs from the
+  by-occurrence figure by roughly a factor of two. It is not a substitute.
+- **Place of death**, which is a *setting* — hospital, care home, home,
+  hospice — not a date and not a place on the map. ONS also calls this "place
+  of occurrence"; the collision of words is theirs, not ours.
+
+Every regional cut ONS publishes is on **area of usual residence**, and no
+region-of-death-location cut exists to set against it. That happens to be the
+cut the model can be compared against anyway: a simulated person's XLGU is
+where they live, and the world has no representation of crossing a boundary to
+be treated, so `dead_hospital` is charged to their home XLGU whatever hospital
+would have taken them.
+
+Place of death is instead the axis that maps onto the engine's fatal tags —
+`dead_home` against `dead_hospital` — and is published by local authority and
+week.
+
+Orthogonal again is the **cause basis**: a death *involving* COVID-19 has it
+anywhere on the certificate, a death *due to* COVID-19 has it as the underlying
+cause. Involving is the wider count — 4,763 against 4,486 for England and Wales
+in March 2020. Only involving is published per region, so it is the basis every
+per-XLGU figure is on.
+
+Great Britain has no single producer of this quantity. England and Wales come
+from ONS; Scotland comes from National Records of Scotland, whose 2020 series
+is by registration. Where a row is not on the by-occurrence definition it says
+so in the data rather than being adjusted onto it, because an adjusted figure
+would be a tuned number wearing a derived number's clothes.
+
 ### Shielded
 
 A person told, from 22 March 2020, to remain at home entirely for roughly
