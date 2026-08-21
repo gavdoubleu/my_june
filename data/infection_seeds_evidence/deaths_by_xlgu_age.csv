@@ -1,0 +1,1619 @@
+xlgu,period_start,period_end,age_band,sex,deaths,cause_basis,date_basis,source_id
+East Midlands,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,20-24,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,25-29,females,3,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,30-34,females,5,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,35-39,females,3,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,40-44,females,13,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,45-49,females,21,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,50-54,females,29,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,55-59,females,45,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,60-64,females,83,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,65-69,females,114,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,70-74,females,199,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,75-79,females,311,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,80-84,females,534,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,85-89,females,611,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,90+,females,862,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,20-24,males,2,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,25-29,males,2,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,30-34,males,4,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,35-39,males,6,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,40-44,males,13,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,45-49,males,33,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,50-54,males,54,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,55-59,males,96,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,60-64,males,154,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,65-69,males,229,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,70-74,males,374,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,75-79,males,506,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,80-84,males,649,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,85-89,males,711,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,90+,males,590,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,15-19,persons,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,20-24,persons,2,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,25-29,persons,5,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,30-34,persons,9,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,35-39,persons,9,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,40-44,persons,26,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,45-49,persons,54,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,50-54,persons,83,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,55-59,persons,141,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,60-64,persons,237,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,65-69,persons,343,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,70-74,persons,573,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,75-79,persons,817,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,80-84,persons,1183,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,85-89,persons,1322,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,90+,persons,1452,underlying,registration,nomis_nm161_2020
+East Midlands,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,15-19,females,1,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,20-24,females,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,25-29,females,1,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,30-34,females,5,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,35-39,females,8,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,40-44,females,5,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,45-49,females,17,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,50-54,females,26,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,55-59,females,69,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,60-64,females,84,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,65-69,females,111,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,70-74,females,198,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,75-79,females,323,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,80-84,females,506,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,85-89,females,591,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,90+,females,832,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,10-14,males,1,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,20-24,males,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,25-29,males,5,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,30-34,males,2,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,35-39,males,4,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,40-44,males,15,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,45-49,males,33,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,50-54,males,72,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,55-59,males,108,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,60-64,males,148,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,65-69,males,234,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,70-74,males,381,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,75-79,males,528,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,80-84,males,738,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,85-89,males,756,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,90+,males,671,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,10-14,persons,1,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,15-19,persons,1,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,20-24,persons,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,25-29,persons,6,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,30-34,persons,7,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,35-39,persons,12,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,40-44,persons,20,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,45-49,persons,50,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,50-54,persons,98,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,55-59,persons,177,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,60-64,persons,232,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,65-69,persons,345,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,70-74,persons,579,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,75-79,persons,851,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,80-84,persons,1244,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,85-89,persons,1347,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,90+,persons,1503,underlying,registration,nomis_nm161_2020
+East of England,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,10-14,females,1,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,15-19,females,2,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,20-24,females,5,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,25-29,females,5,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,30-34,females,14,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,35-39,females,20,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,40-44,females,26,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,45-49,females,56,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,50-54,females,96,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,55-59,females,123,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,60-64,females,201,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,65-69,females,262,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,70-74,females,347,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,75-79,females,512,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,80-84,females,703,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,85-89,females,789,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,90+,females,945,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,15-19,males,4,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,20-24,males,6,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,25-29,males,14,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,30-34,males,27,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,35-39,males,28,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,40-44,males,49,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,45-49,males,99,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,50-54,males,181,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,55-59,males,334,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,60-64,males,457,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,65-69,males,486,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,70-74,males,660,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,75-79,males,851,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,80-84,males,1028,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,85-89,males,975,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,90+,males,764,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,10-14,persons,1,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,15-19,persons,6,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,20-24,persons,11,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,25-29,persons,19,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,30-34,persons,41,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,35-39,persons,48,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,40-44,persons,75,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,45-49,persons,155,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,50-54,persons,277,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,55-59,persons,457,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,60-64,persons,658,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,65-69,persons,748,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,70-74,persons,1007,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,75-79,persons,1363,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,80-84,persons,1731,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,85-89,persons,1764,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,90+,persons,1709,underlying,registration,nomis_nm161_2020
+London,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,20-24,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,25-29,females,1,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,30-34,females,1,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,35-39,females,3,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,40-44,females,5,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,45-49,females,8,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,50-54,females,19,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,55-59,females,38,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,60-64,females,45,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,65-69,females,72,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,70-74,females,160,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,75-79,females,251,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,80-84,females,421,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,85-89,females,548,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,90+,females,665,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,20-24,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,25-29,males,1,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,30-34,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,35-39,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,40-44,males,9,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,45-49,males,13,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,50-54,males,24,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,55-59,males,45,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,60-64,males,80,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,65-69,males,114,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,70-74,males,242,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,75-79,males,322,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,80-84,males,501,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,85-89,males,512,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,90+,males,367,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,15-19,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,20-24,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,25-29,persons,2,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,30-34,persons,1,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,35-39,persons,3,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,40-44,persons,14,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,45-49,persons,21,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,50-54,persons,43,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,55-59,persons,83,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,60-64,persons,125,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,65-69,persons,186,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,70-74,persons,402,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,75-79,persons,573,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,80-84,persons,922,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,85-89,persons,1060,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,90+,persons,1032,underlying,registration,nomis_nm161_2020
+North East,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,20-24,females,1,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,25-29,females,6,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,30-34,females,5,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,35-39,females,12,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,40-44,females,23,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,45-49,females,33,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,50-54,females,82,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,55-59,females,122,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,60-64,females,174,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,65-69,females,280,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,70-74,females,453,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,75-79,females,713,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,80-84,females,1057,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,85-89,females,1184,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,90+,females,1389,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,20-24,males,1,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,25-29,males,6,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,30-34,males,13,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,35-39,males,18,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,40-44,males,34,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,45-49,males,60,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,50-54,males,114,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,55-59,males,209,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,60-64,males,303,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,65-69,males,460,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,70-74,males,816,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,75-79,males,1140,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,80-84,males,1475,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,85-89,males,1302,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,90+,males,943,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,15-19,persons,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,20-24,persons,2,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,25-29,persons,12,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,30-34,persons,18,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,35-39,persons,30,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,40-44,persons,57,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,45-49,persons,93,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,50-54,persons,196,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,55-59,persons,331,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,60-64,persons,477,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,65-69,persons,740,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,70-74,persons,1269,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,75-79,persons,1853,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,80-84,persons,2532,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,85-89,persons,2486,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,90+,persons,2332,underlying,registration,nomis_nm161_2020
+North West,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,15-19,females,1,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,20-24,females,2,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,25-29,females,1,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,30-34,females,4,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,35-39,females,11,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,40-44,females,11,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,45-49,females,17,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,5-9,females,1,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,50-54,females,45,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,55-59,females,72,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,60-64,females,100,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,65-69,females,134,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,70-74,females,252,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,75-79,females,403,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,80-84,females,701,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,85-89,females,969,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,90+,females,1448,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,20-24,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,25-29,males,4,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,30-34,males,9,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,35-39,males,9,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,40-44,males,23,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,45-49,males,33,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,50-54,males,65,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,55-59,males,104,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,60-64,males,219,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,65-69,males,279,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,70-74,males,496,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,75-79,males,720,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,80-84,males,987,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,85-89,males,1039,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,90+,males,986,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,15-19,persons,1,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,20-24,persons,2,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,25-29,persons,5,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,30-34,persons,13,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,35-39,persons,20,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,40-44,persons,34,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,45-49,persons,50,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,5-9,persons,1,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,50-54,persons,110,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,55-59,persons,176,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,60-64,persons,319,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,65-69,persons,413,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,70-74,persons,748,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,75-79,persons,1123,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,80-84,persons,1688,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,85-89,persons,2008,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,90+,persons,2434,underlying,registration,nomis_nm161_2020
+South East,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,20-24,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,25-29,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,30-34,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,35-39,females,3,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,40-44,females,5,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,45-49,females,7,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,50-54,females,10,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,55-59,females,25,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,60-64,females,35,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,65-69,females,44,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,70-74,females,107,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,75-79,females,170,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,80-84,females,298,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,85-89,females,418,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,90+,females,675,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,20-24,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,25-29,males,2,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,30-34,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,35-39,males,2,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,40-44,males,7,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,45-49,males,10,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,50-54,males,24,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,55-59,males,56,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,60-64,males,76,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,65-69,males,125,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,70-74,males,207,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,75-79,males,307,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,80-84,males,437,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,85-89,males,470,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,90+,males,466,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,15-19,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,20-24,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,25-29,persons,2,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,30-34,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,35-39,persons,5,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,40-44,persons,12,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,45-49,persons,17,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,50-54,persons,34,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,55-59,persons,81,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,60-64,persons,111,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,65-69,persons,169,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,70-74,persons,314,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,75-79,persons,477,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,80-84,persons,735,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,85-89,persons,888,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,90+,persons,1141,underlying,registration,nomis_nm161_2020
+South West,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,20-24,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,25-29,females,2,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,30-34,females,3,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,35-39,females,2,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,40-44,females,9,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,45-49,females,14,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,50-54,females,23,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,55-59,females,39,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,60-64,females,57,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,65-69,females,88,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,70-74,females,164,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,75-79,females,246,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,80-84,females,327,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,85-89,females,428,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,90+,females,567,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,10-14,males,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,20-24,males,1,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,25-29,males,2,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,30-34,males,1,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,35-39,males,2,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,40-44,males,11,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,45-49,males,13,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,50-54,males,38,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,55-59,males,65,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,60-64,males,116,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,65-69,males,170,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,70-74,males,289,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,75-79,males,406,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,80-84,males,469,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,85-89,males,454,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,90+,males,376,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,10-14,persons,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,15-19,persons,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,20-24,persons,1,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,25-29,persons,4,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,30-34,persons,4,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,35-39,persons,4,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,40-44,persons,20,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,45-49,persons,27,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,50-54,persons,61,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,55-59,persons,104,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,60-64,persons,173,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,65-69,persons,258,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,70-74,persons,453,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,75-79,persons,652,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,80-84,persons,796,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,85-89,persons,882,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,90+,persons,943,underlying,registration,nomis_nm161_2020
+Wales,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,15-19,females,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,20-24,females,2,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,25-29,females,5,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,30-34,females,3,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,35-39,females,6,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,40-44,females,19,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,45-49,females,29,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,50-54,females,60,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,55-59,females,68,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,60-64,females,126,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,65-69,females,155,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,70-74,females,282,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,75-79,females,438,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,80-84,females,659,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,85-89,females,744,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,90+,females,1007,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,10-14,males,1,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,15-19,males,1,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,20-24,males,4,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,25-29,males,5,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,30-34,males,8,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,35-39,males,21,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,40-44,males,26,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,45-49,males,58,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,50-54,males,76,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,55-59,males,138,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,60-64,males,209,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,65-69,males,323,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,70-74,males,476,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,75-79,males,729,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,80-84,males,949,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,85-89,males,902,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,90+,males,703,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,10-14,persons,1,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,15-19,persons,1,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,20-24,persons,6,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,25-29,persons,10,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,30-34,persons,11,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,35-39,persons,27,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,40-44,persons,45,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,45-49,persons,87,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,50-54,persons,136,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,55-59,persons,206,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,60-64,persons,335,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,65-69,persons,478,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,70-74,persons,758,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,75-79,persons,1167,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,80-84,persons,1608,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,85-89,persons,1646,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,90+,persons,1710,underlying,registration,nomis_nm161_2020
+West Midlands,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,1-4,females,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,10-14,females,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,15-19,females,1,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,20-24,females,2,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,25-29,females,1,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,30-34,females,6,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,35-39,females,8,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,40-44,females,15,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,45-49,females,31,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,5-9,females,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,50-54,females,32,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,55-59,females,61,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,60-64,females,84,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,65-69,females,149,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,70-74,females,258,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,75-79,females,453,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,80-84,females,680,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,85-89,females,875,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,90+,females,1057,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,under 1,females,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,1-4,males,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,10-14,males,1,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,15-19,males,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,20-24,males,2,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,25-29,males,3,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,30-34,males,2,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,35-39,males,7,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,40-44,males,10,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,45-49,males,34,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,5-9,males,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,50-54,males,73,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,55-59,males,118,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,60-64,males,200,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,65-69,males,296,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,70-74,males,507,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,75-79,males,715,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,80-84,males,919,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,85-89,males,857,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,90+,males,785,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,under 1,males,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,1-4,persons,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,10-14,persons,1,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,15-19,persons,1,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,20-24,persons,4,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,25-29,persons,4,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,30-34,persons,8,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,35-39,persons,15,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,40-44,persons,25,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,45-49,persons,65,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,5-9,persons,0,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,50-54,persons,105,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,55-59,persons,179,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,60-64,persons,284,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,65-69,persons,445,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,70-74,persons,765,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,75-79,persons,1168,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,80-84,persons,1599,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,85-89,persons,1732,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,90+,persons,1842,underlying,registration,nomis_nm161_2020
+Yorkshire and The Humber,2020-01-01,2020-12-31,under 1,persons,0,underlying,registration,nomis_nm161_2020
+Scotland,2020-03-16,2020-03-22,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,45-64,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,65-74,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,75-84,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,85+,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,65-74,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,75-84,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,85+,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,65-74,persons,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,75-84,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,85+,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-16,2020-03-22,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,45-64,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,65-74,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,75-84,females,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,85+,females,11,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,45-64,males,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,65-74,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,75-84,males,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,85+,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,45-64,persons,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,65-74,persons,11,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,75-84,persons,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,85+,persons,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-23,2020-03-29,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,15-44,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,45-64,females,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,65-74,females,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,75-84,females,50,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,85+,females,43,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,45-64,males,18,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,65-74,males,47,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,75-84,males,57,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,85+,males,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,15-44,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,45-64,persons,30,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,65-74,persons,67,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,75-84,persons,107,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,85+,persons,74,involving,registration,nrs_table9_age_sex
+Scotland,2020-03-30,2020-04-05,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,15-44,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,45-64,females,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,65-74,females,32,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,75-84,females,97,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,85+,females,112,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,45-64,males,46,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,65-74,males,68,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,75-84,males,131,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,85+,males,101,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,15-44,persons,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,45-64,persons,63,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,65-74,persons,100,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,75-84,persons,228,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,85+,persons,213,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-06,2020-04-12,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,45-64,females,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,65-74,females,32,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,75-84,females,93,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,85+,females,167,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,15-44,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,45-64,males,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,65-74,males,49,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,75-84,males,129,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,85+,males,131,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,45-64,persons,47,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,65-74,persons,81,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,75-84,persons,222,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,85+,persons,298,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-13,2020-04-19,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,15-44,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,45-64,females,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,65-74,females,43,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,75-84,females,105,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,85+,females,178,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,15-44,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,45-64,males,38,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,65-74,males,57,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,75-84,males,122,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,85+,males,96,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,15-44,persons,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,45-64,persons,55,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,65-74,persons,100,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,75-84,persons,227,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,85+,persons,274,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-20,2020-04-26,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,15-44,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,45-64,females,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,65-74,females,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,75-84,females,66,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,85+,females,173,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,45-64,males,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,65-74,males,48,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,75-84,males,78,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,85+,males,96,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,45-64,persons,38,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,65-74,persons,74,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,75-84,persons,144,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,85+,persons,269,involving,registration,nrs_table9_age_sex
+Scotland,2020-04-27,2020-05-03,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,45-64,females,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,65-74,females,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,75-84,females,65,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,85+,females,118,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,15-44,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,45-64,males,19,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,65-74,males,30,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,75-84,males,79,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,85+,males,65,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,45-64,persons,35,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,65-74,persons,50,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,75-84,persons,144,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,85+,persons,183,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-04,2020-05-10,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,45-64,females,10,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,65-74,females,21,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,75-84,females,42,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,85+,females,108,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,45-64,males,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,65-74,males,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,75-84,males,51,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,85+,males,61,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,45-64,persons,25,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,65-74,persons,47,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,75-84,persons,93,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,85+,persons,169,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-11,2020-05-17,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,65-74,females,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,75-84,females,41,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,85+,females,73,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,45-64,males,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,65-74,males,19,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,75-84,males,30,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,85+,males,51,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,45-64,persons,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,65-74,persons,23,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,75-84,persons,71,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,85+,persons,124,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-18,2020-05-24,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,65-74,females,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,75-84,females,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,85+,females,35,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,45-64,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,65-74,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,75-84,males,25,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,85+,males,25,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,15-44,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,45-64,persons,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,65-74,persons,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,75-84,persons,45,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,85+,persons,60,involving,registration,nrs_table9_age_sex
+Scotland,2020-05-25,2020-05-31,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,45-64,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,65-74,females,6,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,75-84,females,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,85+,females,27,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,15-44,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,45-64,males,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,65-74,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,75-84,males,14,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,85+,males,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,15-44,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,45-64,persons,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,65-74,persons,10,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,75-84,persons,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,85+,persons,43,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-01,2020-06-07,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,65-74,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,75-84,females,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,85+,females,27,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,45-64,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,65-74,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,75-84,males,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,85+,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,15-44,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,45-64,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,65-74,persons,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,75-84,persons,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,85+,persons,35,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-08,2020-06-14,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,45-64,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,65-74,females,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,75-84,females,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,85+,females,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,75-84,males,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,85+,males,11,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,45-64,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,65-74,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,75-84,persons,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,85+,persons,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-15,2020-06-21,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,75-84,females,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,85+,females,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,45-64,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,65-74,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,75-84,males,6,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,85+,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,45-64,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,65-74,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,75-84,persons,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,85+,persons,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-22,2020-06-28,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,65-74,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,75-84,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,85+,females,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,45-64,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,75-84,males,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,85+,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,15-44,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,45-64,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,65-74,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,75-84,persons,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,85+,persons,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-06-29,2020-07-05,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,65-74,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,75-84,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,85+,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,75-84,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,85+,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,65-74,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,75-84,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,85+,persons,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-06,2020-07-12,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,75-84,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,75-84,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,75-84,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,85+,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-13,2020-07-19,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,45-64,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,75-84,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,75-84,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,75-84,persons,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,85+,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-20,2020-07-26,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,45-64,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,75-84,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,85+,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,65-74,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,75-84,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,45-64,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,65-74,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,75-84,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,85+,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-07-27,2020-08-02,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,65-74,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,75-84,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,65-74,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,75-84,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,85+,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-03,2020-08-09,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,45-64,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,75-84,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,85+,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,65-74,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,75-84,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,65-74,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,75-84,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,85+,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-10,2020-08-16,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,75-84,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,85+,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,75-84,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,75-84,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,85+,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-17,2020-08-23,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,65-74,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,75-84,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,75-84,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,85+,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,65-74,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,75-84,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,85+,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-24,2020-08-30,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,75-84,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,75-84,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,85+,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-08-31,2020-09-06,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,65-74,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,75-84,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,85+,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,45-64,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,65-74,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,75-84,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,45-64,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,65-74,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,75-84,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,85+,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-07,2020-09-13,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,75-84,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,85+,females,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,45-64,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,75-84,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,85+,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,45-64,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,75-84,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,85+,persons,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-14,2020-09-20,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,75-84,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,85+,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,65-74,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,75-84,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,85+,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,65-74,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,75-84,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,85+,persons,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-21,2020-09-27,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,45-64,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,65-74,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,75-84,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,85+,females,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,65-74,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,75-84,males,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,85+,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,45-64,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,65-74,persons,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,75-84,persons,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,85+,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-09-28,2020-10-04,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,45-64,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,65-74,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,75-84,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,85+,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,45-64,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,65-74,males,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,75-84,males,6,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,85+,males,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,15-44,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,45-64,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,65-74,persons,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,75-84,persons,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,85+,persons,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-05,2020-10-11,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,45-64,females,3,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,65-74,females,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,75-84,females,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,85+,females,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,45-64,males,6,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,65-74,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,75-84,males,26,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,85+,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,45-64,persons,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,65-74,persons,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,75-84,persons,39,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,85+,persons,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-12,2020-10-18,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,65-74,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,75-84,females,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,85+,females,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,45-64,males,10,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,65-74,males,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,75-84,males,22,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,85+,males,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,45-64,persons,15,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,65-74,persons,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,75-84,persons,42,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,85+,persons,28,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-19,2020-10-25,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,65-74,females,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,75-84,females,25,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,85+,females,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,45-64,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,65-74,males,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,75-84,males,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,85+,males,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,45-64,persons,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,65-74,persons,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,75-84,persons,58,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,85+,persons,57,involving,registration,nrs_table9_age_sex
+Scotland,2020-10-26,2020-11-01,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,45-64,females,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,65-74,females,18,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,75-84,females,32,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,85+,females,45,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,45-64,males,12,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,65-74,males,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,75-84,males,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,85+,males,36,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,45-64,persons,21,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,65-74,persons,35,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,75-84,persons,72,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,85+,persons,81,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-02,2020-11-08,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,45-64,females,10,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,65-74,females,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,75-84,females,37,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,85+,females,54,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,15-44,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,45-64,males,23,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,65-74,males,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,75-84,males,62,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,85+,males,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,15-44,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,45-64,persons,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,65-74,persons,53,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,75-84,persons,99,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,85+,persons,94,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-09,2020-11-15,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,45-64,females,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,65-74,females,21,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,75-84,females,19,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,85+,females,72,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,15-44,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,45-64,males,23,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,65-74,males,22,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,75-84,males,49,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,85+,males,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,45-64,persons,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,65-74,persons,43,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,75-84,persons,68,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,85+,persons,105,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-16,2020-11-22,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,15-44,females,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,45-64,females,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,65-74,females,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,75-84,females,37,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,85+,females,51,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,45-64,males,21,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,65-74,males,23,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,75-84,males,45,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,85+,males,44,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,45-64,persons,34,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,65-74,persons,39,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,75-84,persons,82,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,85+,persons,95,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-23,2020-11-29,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,45-64,females,4,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,65-74,females,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,75-84,females,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,85+,females,44,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,15-44,males,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,45-64,males,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,65-74,males,23,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,75-84,males,37,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,85+,males,50,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,45-64,persons,20,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,65-74,persons,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,75-84,persons,77,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,85+,persons,94,involving,registration,nrs_table9_age_sex
+Scotland,2020-11-30,2020-12-06,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,45-64,females,7,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,65-74,females,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,75-84,females,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,85+,females,46,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,45-64,males,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,65-74,males,17,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,75-84,males,43,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,85+,males,40,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,45-64,persons,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,65-74,persons,34,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,75-84,persons,83,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,85+,persons,86,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-07,2020-12-13,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,65-74,females,10,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,75-84,females,25,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,85+,females,57,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,under 1,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,45-64,males,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,65-74,males,14,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,75-84,males,45,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,85+,males,42,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,45-64,persons,14,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,65-74,persons,24,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,75-84,persons,70,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,85+,persons,99,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-14,2020-12-20,under 1,persons,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,15-44,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,45-64,females,11,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,65-74,females,16,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,75-84,females,27,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,85+,females,47,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,15-44,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,45-64,males,8,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,65-74,males,34,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,75-84,males,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,85+,males,29,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,15-44,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,45-64,persons,19,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,65-74,persons,50,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,75-84,persons,58,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,85+,persons,76,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-21,2020-12-27,under 1,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,1-14,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,15-44,females,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,45-64,females,5,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,65-74,females,13,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,75-84,females,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,85+,females,47,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,under 1,females,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,1-14,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,15-44,males,1,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,45-64,males,9,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,65-74,males,18,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,75-84,males,29,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,85+,males,33,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,under 1,males,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,1-14,persons,0,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,15-44,persons,2,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,45-64,persons,14,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,65-74,persons,31,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,75-84,persons,60,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,85+,persons,80,involving,registration,nrs_table9_age_sex
+Scotland,2020-12-28,2021-01-03,under 1,persons,0,involving,registration,nrs_table9_age_sex
+East Midlands,2020-03-01,2020-03-31,all ages,females,93,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-03-01,2020-03-31,all ages,males,152,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-03-01,2020-03-31,all ages,persons,245,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-04-01,2020-04-30,all ages,females,948,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-04-01,2020-04-30,all ages,males,1171,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-04-01,2020-04-30,all ages,persons,2119,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-05-01,2020-05-31,all ages,females,526,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-05-01,2020-05-31,all ages,males,543,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-05-01,2020-05-31,all ages,persons,1069,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-06-01,2020-06-30,all ages,females,187,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-06-01,2020-06-30,all ages,males,213,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-06-01,2020-06-30,all ages,persons,400,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-07-01,2020-07-31,all ages,females,62,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-07-01,2020-07-31,all ages,males,60,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East Midlands,2020-07-01,2020-07-31,all ages,persons,122,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-03-01,2020-03-31,all ages,females,137,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-03-01,2020-03-31,all ages,males,263,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-03-01,2020-03-31,all ages,persons,400,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-04-01,2020-04-30,all ages,females,1241,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-04-01,2020-04-30,all ages,males,1736,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-04-01,2020-04-30,all ages,persons,2977,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-05-01,2020-05-31,all ages,females,592,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-05-01,2020-05-31,all ages,males,660,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-05-01,2020-05-31,all ages,persons,1252,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-06-01,2020-06-30,all ages,females,173,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-06-01,2020-06-30,all ages,males,178,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-06-01,2020-06-30,all ages,persons,351,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-07-01,2020-07-31,all ages,females,49,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-07-01,2020-07-31,all ages,males,67,involving,occurrence,ons_local_area_deprivation_2020-08-15
+East of England,2020-07-01,2020-07-31,all ages,persons,116,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-03-01,2020-03-31,all ages,females,616,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-03-01,2020-03-31,all ages,males,1043,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-03-01,2020-03-31,all ages,persons,1659,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-04-01,2020-04-30,all ages,females,2319,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-04-01,2020-04-30,all ages,males,3333,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-04-01,2020-04-30,all ages,persons,5652,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-05-01,2020-05-31,all ages,females,439,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-05-01,2020-05-31,all ages,males,531,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-05-01,2020-05-31,all ages,persons,970,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-06-01,2020-06-30,all ages,females,83,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-06-01,2020-06-30,all ages,males,102,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-06-01,2020-06-30,all ages,persons,185,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-07-01,2020-07-31,all ages,females,37,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-07-01,2020-07-31,all ages,males,33,involving,occurrence,ons_local_area_deprivation_2020-08-15
+London,2020-07-01,2020-07-31,all ages,persons,70,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-03-01,2020-03-31,all ages,females,49,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-03-01,2020-03-31,all ages,males,83,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-03-01,2020-03-31,all ages,persons,132,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-04-01,2020-04-30,all ages,females,779,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-04-01,2020-04-30,all ages,males,811,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-04-01,2020-04-30,all ages,persons,1590,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-05-01,2020-05-31,all ages,females,501,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-05-01,2020-05-31,all ages,males,384,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-05-01,2020-05-31,all ages,persons,885,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-06-01,2020-06-30,all ages,females,108,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-06-01,2020-06-30,all ages,males,84,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-06-01,2020-06-30,all ages,persons,192,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-07-01,2020-07-31,all ages,females,20,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-07-01,2020-07-31,all ages,males,7,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North East,2020-07-01,2020-07-31,all ages,persons,27,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-03-01,2020-03-31,all ages,females,186,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-03-01,2020-03-31,all ages,males,290,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-03-01,2020-03-31,all ages,persons,476,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-04-01,2020-04-30,all ages,females,2011,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-04-01,2020-04-30,all ages,males,2612,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-04-01,2020-04-30,all ages,persons,4623,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-05-01,2020-05-31,all ages,females,991,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-05-01,2020-05-31,all ages,males,946,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-05-01,2020-05-31,all ages,persons,1937,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-06-01,2020-06-30,all ages,females,306,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-06-01,2020-06-30,all ages,males,333,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-06-01,2020-06-30,all ages,persons,639,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-07-01,2020-07-31,all ages,females,85,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-07-01,2020-07-31,all ages,males,108,involving,occurrence,ons_local_area_deprivation_2020-08-15
+North West,2020-07-01,2020-07-31,all ages,persons,193,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-03-01,2020-03-31,all ages,females,251,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-03-01,2020-03-31,all ages,males,339,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-03-01,2020-03-31,all ages,persons,590,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-04-01,2020-04-30,all ages,females,1905,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-04-01,2020-04-30,all ages,males,2378,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-04-01,2020-04-30,all ages,persons,4283,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-05-01,2020-05-31,all ages,females,877,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-05-01,2020-05-31,all ages,males,876,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-05-01,2020-05-31,all ages,persons,1753,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-06-01,2020-06-30,all ages,females,244,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-06-01,2020-06-30,all ages,males,245,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-06-01,2020-06-30,all ages,persons,489,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-07-01,2020-07-31,all ages,females,98,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-07-01,2020-07-31,all ages,males,108,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South East,2020-07-01,2020-07-31,all ages,persons,206,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-03-01,2020-03-31,all ages,females,74,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-03-01,2020-03-31,all ages,males,117,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-03-01,2020-03-31,all ages,persons,191,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-04-01,2020-04-30,all ages,females,823,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-04-01,2020-04-30,all ages,males,1028,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-04-01,2020-04-30,all ages,persons,1851,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-05-01,2020-05-31,all ages,females,351,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-05-01,2020-05-31,all ages,males,350,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-05-01,2020-05-31,all ages,persons,701,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-06-01,2020-06-30,all ages,females,64,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-06-01,2020-06-30,all ages,males,76,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-06-01,2020-06-30,all ages,persons,140,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-07-01,2020-07-31,all ages,females,15,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-07-01,2020-07-31,all ages,males,8,involving,occurrence,ons_local_area_deprivation_2020-08-15
+South West,2020-07-01,2020-07-31,all ages,persons,23,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-03-01,2020-03-31,all ages,females,75,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-03-01,2020-03-31,all ages,males,99,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-03-01,2020-03-31,all ages,persons,174,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-04-01,2020-04-30,all ages,females,639,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-04-01,2020-04-30,all ages,males,820,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-04-01,2020-04-30,all ages,persons,1459,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-05-01,2020-05-31,all ages,females,333,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-05-01,2020-05-31,all ages,males,313,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-05-01,2020-05-31,all ages,persons,646,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-06-01,2020-06-30,all ages,females,100,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-06-01,2020-06-30,all ages,males,84,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-06-01,2020-06-30,all ages,persons,184,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-07-01,2020-07-31,all ages,females,26,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-07-01,2020-07-31,all ages,males,37,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Wales,2020-07-01,2020-07-31,all ages,persons,63,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-03-01,2020-03-31,all ages,females,256,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-03-01,2020-03-31,all ages,males,423,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-03-01,2020-03-31,all ages,persons,679,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-04-01,2020-04-30,all ages,females,1500,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-04-01,2020-04-30,all ages,males,1930,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-04-01,2020-04-30,all ages,persons,3430,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-05-01,2020-05-31,all ages,females,651,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-05-01,2020-05-31,all ages,males,654,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-05-01,2020-05-31,all ages,persons,1305,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-06-01,2020-06-30,all ages,females,164,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-06-01,2020-06-30,all ages,males,205,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-06-01,2020-06-30,all ages,persons,369,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-07-01,2020-07-31,all ages,females,50,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-07-01,2020-07-31,all ages,males,53,involving,occurrence,ons_local_area_deprivation_2020-08-15
+West Midlands,2020-07-01,2020-07-31,all ages,persons,103,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-03-01,2020-03-31,all ages,females,77,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-03-01,2020-03-31,all ages,males,126,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-03-01,2020-03-31,all ages,persons,203,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-04-01,2020-04-30,all ages,females,1157,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-04-01,2020-04-30,all ages,males,1493,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-04-01,2020-04-30,all ages,persons,2650,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-05-01,2020-05-31,all ages,females,729,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-05-01,2020-05-31,all ages,males,685,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-05-01,2020-05-31,all ages,persons,1414,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-06-01,2020-06-30,all ages,females,218,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-06-01,2020-06-30,all ages,males,224,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-06-01,2020-06-30,all ages,persons,442,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-07-01,2020-07-31,all ages,females,60,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-07-01,2020-07-31,all ages,males,69,involving,occurrence,ons_local_area_deprivation_2020-08-15
+Yorkshire and The Humber,2020-07-01,2020-07-31,all ages,persons,129,involving,occurrence,ons_local_area_deprivation_2020-08-15

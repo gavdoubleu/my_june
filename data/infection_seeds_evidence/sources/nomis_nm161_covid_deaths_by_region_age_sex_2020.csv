@@ -1,0 +1,1261 @@
+DATE,GEOGRAPHY_NAME,GEOGRAPHY_CODE,CAUSE_OF_DEATH_NAME,GENDER_NAME,AGE_NAME,MEASURE_NAME,OBS_VALUE
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,4340
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,2
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,1
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,3
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,14
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,21
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,43
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,81
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,124
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,185
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,393
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,565
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,891
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1027
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,990
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,2182
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,1
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,9
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,13
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,24
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,44
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,79
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,113
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,239
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,319
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,485
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,503
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,353
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,2158
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,1
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,1
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,3
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,5
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,8
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,19
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,37
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,45
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,72
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,154
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,246
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,406
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,524
+2020,North East,E12000001,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,637
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,127
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,2
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,9
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,8
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,31
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,33
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,42
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,48
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,3
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,3
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,16
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,9
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,14
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,79
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,1
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,0
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,6
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,5
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,15
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,24
+2020,North East,E12000001,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,28
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,11954
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,1
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,12
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,18
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,30
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,56
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,91
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,193
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,326
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,466
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,725
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,1229
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,1799
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,2443
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,2378
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,2187
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,6656
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,6
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,13
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,18
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,33
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,59
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,114
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,204
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,295
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,450
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,792
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,1108
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,1419
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,1250
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,895
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,5298
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,1
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,6
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,5
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,12
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,23
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,32
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,79
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,122
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,171
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,275
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,437
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,691
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,1024
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,1128
+2020,North West,E12000002,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,1292
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,474
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,2
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,3
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,5
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,11
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,15
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,40
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,54
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,89
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,108
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,145
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,238
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,5
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,8
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,10
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,24
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,32
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,56
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,52
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,48
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,236
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,1
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,3
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,0
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,3
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,5
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,16
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,22
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,33
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,56
+2020,North West,E12000002,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,97
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,7813
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,4
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,4
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,8
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,15
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,24
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,60
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,103
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,177
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,276
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,430
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,741
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,1112
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1515
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1635
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,1707
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,4336
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,3
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,7
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,10
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,32
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,71
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,117
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,194
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,290
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,492
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,690
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,880
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,809
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,736
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,3477
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,6
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,8
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,14
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,28
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,32
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,60
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,82
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,140
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,249
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,422
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,635
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,826
+2020,Yorkshire and The Humber,E12000003,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,971
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,429
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,5
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,8
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,15
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,24
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,56
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,84
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,97
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,135
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,193
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,6
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,6
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,15
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,25
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,39
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,48
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,49
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,236
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,3
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,0
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,1
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,2
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,9
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,9
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,31
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,45
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,49
+2020,Yorkshire and The Humber,E12000003,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,86
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,5946
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,2
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,5
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,9
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,9
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,25
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,54
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,77
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,138
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,229
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,334
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,545
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,789
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1129
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1258
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,1343
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,3290
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,2
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,2
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,4
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,6
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,13
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,33
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,51
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,94
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,149
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,222
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,356
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,488
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,625
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,690
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,555
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,2656
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,0
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,3
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,5
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,3
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,12
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,21
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,26
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,44
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,80
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,112
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,189
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,301
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,504
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,568
+2020,East Midlands,E12000004,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,788
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,310
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,1
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,6
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,3
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,8
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,9
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,28
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,28
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,54
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,64
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,109
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,133
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,3
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,2
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,5
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,7
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,18
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,18
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,24
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,21
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,35
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,177
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,1
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,0
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,3
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,1
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,3
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,2
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,10
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,10
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,30
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,43
+2020,East Midlands,E12000004,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,74
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,7937
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,1
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,1
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,6
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,9
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,10
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,26
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,42
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,81
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,129
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,195
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,326
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,469
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,739
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,1124
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1559
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1594
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,1626
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,4484
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,1
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,1
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,4
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,5
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,7
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,20
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,24
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,56
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,73
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,131
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,201
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,317
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,463
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,704
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,928
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,877
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,672
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,3453
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,2
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,4
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,3
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,6
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,18
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,25
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,56
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,64
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,125
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,152
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,276
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,420
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,631
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,717
+2020,West Midlands,E12000005,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,954
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,295
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,3
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,6
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,7
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,11
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,9
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,9
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,19
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,43
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,49
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,52
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,84
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,145
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,2
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,2
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,3
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,7
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,8
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,6
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,13
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,25
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,21
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,25
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,31
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,150
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,4
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,4
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,4
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,1
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,3
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,6
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,18
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,28
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,27
+2020,West Midlands,E12000005,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,53
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,6321
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,1
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,1
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,5
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,5
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,12
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,20
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,50
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,98
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,175
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,229
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,339
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,572
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,840
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1219
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1302
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,1453
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,3627
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,1
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,4
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,2
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,4
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,15
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,33
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,72
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,108
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,146
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,229
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,375
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,522
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,726
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,737
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,653
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,2694
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,1
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,1
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,3
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,8
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,5
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,17
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,26
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,67
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,83
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,110
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,197
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,318
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,493
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,565
+2020,East,E12000006,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,800
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,152
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,1
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,2
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,2
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,3
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,6
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,7
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,11
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,25
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,45
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,50
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,69
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,1
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,2
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,5
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,6
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,6
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,12
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,19
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,18
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,83
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,2
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,0
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,2
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,1
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,1
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,1
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,5
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,13
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,26
+2020,East,E12000006,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,32
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,9590
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,1
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,6
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,11
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,19
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,41
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,46
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,72
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,152
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,270
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,450
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,636
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,727
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,976
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,1304
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1654
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1663
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,1562
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,5725
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,4
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,6
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,14
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,27
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,27
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,46
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,98
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,176
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,331
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,446
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,472
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,638
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,817
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,997
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,924
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,702
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,3865
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,1
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,2
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,5
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,5
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,14
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,19
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,26
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,54
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,94
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,119
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,190
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,255
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,338
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,487
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,657
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,739
+2020,London,E12000007,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,860
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,480
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,2
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,3
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,3
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,7
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,7
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,22
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,21
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,31
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,59
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,77
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,101
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,147
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,238
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,1
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,3
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,1
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,5
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,3
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,11
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,14
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,22
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,34
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,31
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,51
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,62
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,242
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,1
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,2
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,2
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,4
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,11
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,7
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,9
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,25
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,46
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,50
+2020,London,E12000007,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,85
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,8147
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,1
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,1
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,2
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,4
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,12
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,20
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,33
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,47
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,107
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,167
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,308
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,392
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,679
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,1042
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,1503
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,1775
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,2054
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,4496
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,4
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,8
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,9
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,23
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,31
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,63
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,98
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,211
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,265
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,454
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,669
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,887
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,919
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,855
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,3651
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,1
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,1
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,2
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,0
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,4
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,11
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,10
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,16
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,44
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,69
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,97
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,127
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,225
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,373
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,616
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,856
+2020,South East,E12000008,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,1199
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,998
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,3
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,3
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,9
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,11
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,21
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,69
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,81
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,185
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,233
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,380
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,477
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,2
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,2
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,6
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,8
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,14
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,42
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,51
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,100
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,120
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,131
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,521
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,1
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,3
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,3
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,7
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,27
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,30
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,85
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,113
+2020,South East,E12000008,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,249
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,3584
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,2
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,5
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,10
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,17
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,33
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,78
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,105
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,155
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,298
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,453
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,660
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,787
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,981
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,2012
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,2
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,2
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,5
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,10
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,23
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,53
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,71
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,116
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,196
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,294
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,395
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,431
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,414
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,1572
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,3
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,5
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,7
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,10
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,25
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,34
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,39
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,102
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,159
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,265
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,356
+2020,South West,E12000009,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,567
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,402
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,2
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,1
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,3
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,6
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,14
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,16
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,24
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,75
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,101
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,160
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,177
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,2
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,1
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,3
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,5
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,9
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,11
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,13
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,42
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,39
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,52
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,225
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,0
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,1
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,5
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,5
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,11
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,33
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,62
+2020,South West,E12000009,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,108
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,total (all ages),Deaths,4047
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 20-24,Deaths,1
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 25-29,Deaths,4
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 30-34,Deaths,4
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 35-39,Deaths,4
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 40-44,Deaths,18
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 45-49,Deaths,27
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 50-54,Deaths,55
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 55-59,Deaths,101
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 60-64,Deaths,168
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 65-69,Deaths,242
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 70-74,Deaths,430
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 75-79,Deaths,617
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 80-84,Deaths,735
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 85-89,Deaths,801
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Total,Aged 90 and over,Deaths,840
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,total (all ages),Deaths,2255
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 20-24,Deaths,1
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 25-29,Deaths,2
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 30-34,Deaths,1
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 35-39,Deaths,2
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 40-44,Deaths,9
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 45-49,Deaths,13
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 50-54,Deaths,36
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 55-59,Deaths,64
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 60-64,Deaths,111
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 65-69,Deaths,161
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 70-74,Deaths,277
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 75-79,Deaths,390
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 80-84,Deaths,431
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 85-89,Deaths,420
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Male,Aged 90 and over,Deaths,337
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,total (all ages),Deaths,1792
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 20-24,Deaths,0
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 25-29,Deaths,2
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 30-34,Deaths,3
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 35-39,Deaths,2
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 40-44,Deaths,9
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 45-49,Deaths,14
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 50-54,Deaths,19
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 55-59,Deaths,37
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 60-64,Deaths,57
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 65-69,Deaths,81
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 70-74,Deaths,153
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 75-79,Deaths,227
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 80-84,Deaths,304
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 85-89,Deaths,381
+2020,Wales,W92000004,"U07.1 COVID-19, virus identified",Female,Aged 90 and over,Deaths,503
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,total (all ages),Deaths,335
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 20-24,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 25-29,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 30-34,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 35-39,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 40-44,Deaths,2
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 45-49,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 50-54,Deaths,6
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 55-59,Deaths,3
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 60-64,Deaths,5
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 65-69,Deaths,16
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 70-74,Deaths,23
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 75-79,Deaths,35
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 80-84,Deaths,61
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 85-89,Deaths,81
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Total,Aged 90 and over,Deaths,103
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,total (all ages),Deaths,158
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 20-24,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 25-29,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 30-34,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 35-39,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 40-44,Deaths,2
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 45-49,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 50-54,Deaths,2
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 55-59,Deaths,1
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 60-64,Deaths,5
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 65-69,Deaths,9
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 70-74,Deaths,12
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 75-79,Deaths,16
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 80-84,Deaths,38
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 85-89,Deaths,34
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Male,Aged 90 and over,Deaths,39
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,total (all ages),Deaths,177
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged under 1,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 1 to 4,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 5 to 9,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 10-14,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 15-19,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 20-24,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 25-29,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 30-34,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 35-39,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 40-44,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 45-49,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 50-54,Deaths,4
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 55-59,Deaths,2
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 60-64,Deaths,0
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 65-69,Deaths,7
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 70-74,Deaths,11
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 75-79,Deaths,19
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 80-84,Deaths,23
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 85-89,Deaths,47
+2020,Wales,W92000004,"U07.2 COVID-19, virus not identified",Female,Aged 90 and over,Deaths,64

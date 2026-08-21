@@ -1,0 +1,541 @@
+Cause of death,Sex,Area of usual residence code,Area of usual residence name,Month,Deaths
+All causes,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,53394
+All causes,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,81339
+All causes,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,50087
+All causes,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,38193
+All causes,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,36186
+All causes,Persons,E92000001,England,March,50136
+All causes,Persons,E92000001,England,April,77035
+All causes,Persons,E92000001,England,May,47105
+All causes,Persons,E92000001,England,June,35729
+All causes,Persons,E92000001,England,July,33839
+All causes,Persons,W92000004,Wales,March,3176
+All causes,Persons,W92000004,Wales,April,4210
+All causes,Persons,W92000004,Wales,May,2941
+All causes,Persons,W92000004,Wales,June,2434
+All causes,Persons,W92000004,Wales,July,2310
+All causes,Persons,E12000001,North East,March,2521
+All causes,Persons,E12000001,North East,April,4238
+All causes,Persons,E12000001,North East,May,2926
+All causes,Persons,E12000001,North East,June,1966
+All causes,Persons,E12000001,North East,July,1856
+All causes,Persons,E12000002,North West,March,6940
+All causes,Persons,E12000002,North West,April,11451
+All causes,Persons,E12000002,North West,May,6923
+All causes,Persons,E12000002,North West,June,5278
+All causes,Persons,E12000002,North West,July,4817
+All causes,Persons,E12000003,Yorkshire and The Humber,March,4821
+All causes,Persons,E12000003,Yorkshire and The Humber,April,7660
+All causes,Persons,E12000003,Yorkshire and The Humber,May,5295
+All causes,Persons,E12000003,Yorkshire and The Humber,June,3838
+All causes,Persons,E12000003,Yorkshire and The Humber,July,3479
+All causes,Persons,E12000004,East Midlands,March,4309
+All causes,Persons,E12000004,East Midlands,April,6232
+All causes,Persons,E12000004,East Midlands,May,4372
+All causes,Persons,E12000004,East Midlands,June,3415
+All causes,Persons,E12000004,East Midlands,July,3192
+All causes,Persons,E12000005,West Midlands,March,5888
+All causes,Persons,E12000005,West Midlands,April,8959
+All causes,Persons,E12000005,West Midlands,May,5349
+All causes,Persons,E12000005,West Midlands,June,4122
+All causes,Persons,E12000005,West Midlands,July,3902
+All causes,Persons,E12000006,East of England,March,5725
+All causes,Persons,E12000006,East of England,April,8748
+All causes,Persons,E12000006,East of England,May,5426
+All causes,Persons,E12000006,East of England,June,4015
+All causes,Persons,E12000006,East of England,July,3857
+All causes,Persons,E12000007,London,March,6539
+All causes,Persons,E12000007,London,April,10775
+All causes,Persons,E12000007,London,May,4211
+All causes,Persons,E12000007,London,June,3246
+All causes,Persons,E12000007,London,July,3137
+All causes,Persons,E12000008,South East,March,8066
+All causes,Persons,E12000008,South East,April,12017
+All causes,Persons,E12000008,South East,May,7635
+All causes,Persons,E12000008,South East,June,5786
+All causes,Persons,E12000008,South East,July,5650
+All causes,Persons,E12000009,South West,March,5327
+All causes,Persons,E12000009,South West,April,6955
+All causes,Persons,E12000009,South West,May,4968
+All causes,Persons,E12000009,South West,June,4063
+All causes,Persons,E12000009,South West,July,3949
+All causes,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,27418
+All causes,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,41404
+All causes,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,24294
+All causes,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,18904
+All causes,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,17672
+All causes,Males,E92000001,England,March,25741
+All causes,Males,E92000001,England,April,39241
+All causes,Males,E92000001,England,May,22846
+All causes,Males,E92000001,England,June,17700
+All causes,Males,E92000001,England,July,16517
+All causes,Males,W92000004,Wales,March,1624
+All causes,Males,W92000004,Wales,April,2107
+All causes,Males,W92000004,Wales,May,1425
+All causes,Males,W92000004,Wales,June,1187
+All causes,Males,W92000004,Wales,July,1132
+All causes,Males,E12000001,North East,March,1294
+All causes,Males,E12000001,North East,April,2058
+All causes,Males,E12000001,North East,May,1367
+All causes,Males,E12000001,North East,June,950
+All causes,Males,E12000001,North East,July,895
+All causes,Males,E12000002,North West,March,3557
+All causes,Males,E12000002,North West,April,5817
+All causes,Males,E12000002,North West,May,3317
+All causes,Males,E12000002,North West,June,2557
+All causes,Males,E12000002,North West,July,2413
+All causes,Males,E12000003,Yorkshire and The Humber,March,2411
+All causes,Males,E12000003,Yorkshire and The Humber,April,3861
+All causes,Males,E12000003,Yorkshire and The Humber,May,2579
+All causes,Males,E12000003,Yorkshire and The Humber,June,1933
+All causes,Males,E12000003,Yorkshire and The Humber,July,1727
+All causes,Males,E12000004,East Midlands,March,2216
+All causes,Males,E12000004,East Midlands,April,3151
+All causes,Males,E12000004,East Midlands,May,2197
+All causes,Males,E12000004,East Midlands,June,1643
+All causes,Males,E12000004,East Midlands,July,1554
+All causes,Males,E12000005,West Midlands,March,3112
+All causes,Males,E12000005,West Midlands,April,4604
+All causes,Males,E12000005,West Midlands,May,2646
+All causes,Males,E12000005,West Midlands,June,2094
+All causes,Males,E12000005,West Midlands,July,1946
+All causes,Males,E12000006,East of England,March,2927
+All causes,Males,E12000006,East of England,April,4463
+All causes,Males,E12000006,East of England,May,2645
+All causes,Males,E12000006,East of England,June,1957
+All causes,Males,E12000006,East of England,July,1855
+All causes,Males,E12000007,London,March,3527
+All causes,Males,E12000007,London,April,5755
+All causes,Males,E12000007,London,May,2092
+All causes,Males,E12000007,London,June,1668
+All causes,Males,E12000007,London,July,1533
+All causes,Males,E12000008,South East,March,4042
+All causes,Males,E12000008,South East,April,5962
+All causes,Males,E12000008,South East,May,3619
+All causes,Males,E12000008,South East,June,2857
+All causes,Males,E12000008,South East,July,2726
+All causes,Males,E12000009,South West,March,2655
+All causes,Males,E12000009,South West,April,3570
+All causes,Males,E12000009,South West,May,2384
+All causes,Males,E12000009,South West,June,2041
+All causes,Males,E12000009,South West,July,1868
+All causes,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,25976
+All causes,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,39935
+All causes,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,25793
+All causes,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,19289
+All causes,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,18514
+All causes,Females,E92000001,England,March,24395
+All causes,Females,E92000001,England,April,37794
+All causes,Females,E92000001,England,May,24259
+All causes,Females,E92000001,England,June,18029
+All causes,Females,E92000001,England,July,17322
+All causes,Females,W92000004,Wales,March,1552
+All causes,Females,W92000004,Wales,April,2103
+All causes,Females,W92000004,Wales,May,1516
+All causes,Females,W92000004,Wales,June,1247
+All causes,Females,W92000004,Wales,July,1178
+All causes,Females,E12000001,North East,March,1227
+All causes,Females,E12000001,North East,April,2180
+All causes,Females,E12000001,North East,May,1559
+All causes,Females,E12000001,North East,June,1016
+All causes,Females,E12000001,North East,July,961
+All causes,Females,E12000002,North West,March,3383
+All causes,Females,E12000002,North West,April,5634
+All causes,Females,E12000002,North West,May,3606
+All causes,Females,E12000002,North West,June,2721
+All causes,Females,E12000002,North West,July,2404
+All causes,Females,E12000003,Yorkshire and The Humber,March,2410
+All causes,Females,E12000003,Yorkshire and The Humber,April,3799
+All causes,Females,E12000003,Yorkshire and The Humber,May,2716
+All causes,Females,E12000003,Yorkshire and The Humber,June,1905
+All causes,Females,E12000003,Yorkshire and The Humber,July,1752
+All causes,Females,E12000004,East Midlands,March,2093
+All causes,Females,E12000004,East Midlands,April,3081
+All causes,Females,E12000004,East Midlands,May,2175
+All causes,Females,E12000004,East Midlands,June,1772
+All causes,Females,E12000004,East Midlands,July,1638
+All causes,Females,E12000005,West Midlands,March,2776
+All causes,Females,E12000005,West Midlands,April,4355
+All causes,Females,E12000005,West Midlands,May,2703
+All causes,Females,E12000005,West Midlands,June,2028
+All causes,Females,E12000005,West Midlands,July,1956
+All causes,Females,E12000006,East of England,March,2798
+All causes,Females,E12000006,East of England,April,4285
+All causes,Females,E12000006,East of England,May,2781
+All causes,Females,E12000006,East of England,June,2058
+All causes,Females,E12000006,East of England,July,2002
+All causes,Females,E12000007,London,March,3012
+All causes,Females,E12000007,London,April,5020
+All causes,Females,E12000007,London,May,2119
+All causes,Females,E12000007,London,June,1578
+All causes,Females,E12000007,London,July,1604
+All causes,Females,E12000008,South East,March,4024
+All causes,Females,E12000008,South East,April,6055
+All causes,Females,E12000008,South East,May,4016
+All causes,Females,E12000008,South East,June,2929
+All causes,Females,E12000008,South East,July,2924
+All causes,Females,E12000009,South West,March,2672
+All causes,Females,E12000009,South West,April,3385
+All causes,Females,E12000009,South West,May,2584
+All causes,Females,E12000009,South West,June,2022
+All causes,Females,E12000009,South West,July,2081
+COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,4763
+COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,30681
+COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,11942
+COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,3393
+COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,1052
+COVID-19,Persons,E92000001,England,March,4575
+COVID-19,Persons,E92000001,England,April,29175
+COVID-19,Persons,E92000001,England,May,11286
+COVID-19,Persons,E92000001,England,June,3207
+COVID-19,Persons,E92000001,England,July,989
+COVID-19,Persons,W92000004,Wales,March,174
+COVID-19,Persons,W92000004,Wales,April,1459
+COVID-19,Persons,W92000004,Wales,May,646
+COVID-19,Persons,W92000004,Wales,June,184
+COVID-19,Persons,W92000004,Wales,July,63
+COVID-19,Persons,E12000001,North East,March,132
+COVID-19,Persons,E12000001,North East,April,1590
+COVID-19,Persons,E12000001,North East,May,885
+COVID-19,Persons,E12000001,North East,June,192
+COVID-19,Persons,E12000001,North East,July,27
+COVID-19,Persons,E12000002,North West,March,476
+COVID-19,Persons,E12000002,North West,April,4623
+COVID-19,Persons,E12000002,North West,May,1937
+COVID-19,Persons,E12000002,North West,June,639
+COVID-19,Persons,E12000002,North West,July,193
+COVID-19,Persons,E12000003,Yorkshire and The Humber,March,203
+COVID-19,Persons,E12000003,Yorkshire and The Humber,April,2650
+COVID-19,Persons,E12000003,Yorkshire and The Humber,May,1414
+COVID-19,Persons,E12000003,Yorkshire and The Humber,June,442
+COVID-19,Persons,E12000003,Yorkshire and The Humber,July,129
+COVID-19,Persons,E12000004,East Midlands,March,245
+COVID-19,Persons,E12000004,East Midlands,April,2119
+COVID-19,Persons,E12000004,East Midlands,May,1069
+COVID-19,Persons,E12000004,East Midlands,June,400
+COVID-19,Persons,E12000004,East Midlands,July,122
+COVID-19,Persons,E12000005,West Midlands,March,679
+COVID-19,Persons,E12000005,West Midlands,April,3430
+COVID-19,Persons,E12000005,West Midlands,May,1305
+COVID-19,Persons,E12000005,West Midlands,June,369
+COVID-19,Persons,E12000005,West Midlands,July,103
+COVID-19,Persons,E12000006,East of England,March,400
+COVID-19,Persons,E12000006,East of England,April,2977
+COVID-19,Persons,E12000006,East of England,May,1252
+COVID-19,Persons,E12000006,East of England,June,351
+COVID-19,Persons,E12000006,East of England,July,116
+COVID-19,Persons,E12000007,London,March,1659
+COVID-19,Persons,E12000007,London,April,5652
+COVID-19,Persons,E12000007,London,May,970
+COVID-19,Persons,E12000007,London,June,185
+COVID-19,Persons,E12000007,London,July,70
+COVID-19,Persons,E12000008,South East,March,590
+COVID-19,Persons,E12000008,South East,April,4283
+COVID-19,Persons,E12000008,South East,May,1753
+COVID-19,Persons,E12000008,South East,June,489
+COVID-19,Persons,E12000008,South East,July,206
+COVID-19,Persons,E12000009,South West,March,191
+COVID-19,Persons,E12000009,South West,April,1851
+COVID-19,Persons,E12000009,South West,May,701
+COVID-19,Persons,E12000009,South West,June,140
+COVID-19,Persons,E12000009,South West,July,23
+COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,2948
+COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,17340
+COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,5947
+COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,1745
+COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,550
+COVID-19,Males,E92000001,England,March,2836
+COVID-19,Males,E92000001,England,April,16492
+COVID-19,Males,E92000001,England,May,5629
+COVID-19,Males,E92000001,England,June,1660
+COVID-19,Males,E92000001,England,July,513
+COVID-19,Males,W92000004,Wales,March,99
+COVID-19,Males,W92000004,Wales,April,820
+COVID-19,Males,W92000004,Wales,May,313
+COVID-19,Males,W92000004,Wales,June,84
+COVID-19,Males,W92000004,Wales,July,37
+COVID-19,Males,E12000001,North East,March,83
+COVID-19,Males,E12000001,North East,April,811
+COVID-19,Males,E12000001,North East,May,384
+COVID-19,Males,E12000001,North East,June,84
+COVID-19,Males,E12000001,North East,July,7
+COVID-19,Males,E12000002,North West,March,290
+COVID-19,Males,E12000002,North West,April,2612
+COVID-19,Males,E12000002,North West,May,946
+COVID-19,Males,E12000002,North West,June,333
+COVID-19,Males,E12000002,North West,July,108
+COVID-19,Males,E12000003,Yorkshire and The Humber,March,126
+COVID-19,Males,E12000003,Yorkshire and The Humber,April,1493
+COVID-19,Males,E12000003,Yorkshire and The Humber,May,685
+COVID-19,Males,E12000003,Yorkshire and The Humber,June,224
+COVID-19,Males,E12000003,Yorkshire and The Humber,July,69
+COVID-19,Males,E12000004,East Midlands,March,152
+COVID-19,Males,E12000004,East Midlands,April,1171
+COVID-19,Males,E12000004,East Midlands,May,543
+COVID-19,Males,E12000004,East Midlands,June,213
+COVID-19,Males,E12000004,East Midlands,July,60
+COVID-19,Males,E12000005,West Midlands,March,423
+COVID-19,Males,E12000005,West Midlands,April,1930
+COVID-19,Males,E12000005,West Midlands,May,654
+COVID-19,Males,E12000005,West Midlands,June,205
+COVID-19,Males,E12000005,West Midlands,July,53
+COVID-19,Males,E12000006,East of England,March,263
+COVID-19,Males,E12000006,East of England,April,1736
+COVID-19,Males,E12000006,East of England,May,660
+COVID-19,Males,E12000006,East of England,June,178
+COVID-19,Males,E12000006,East of England,July,67
+COVID-19,Males,E12000007,London,March,1043
+COVID-19,Males,E12000007,London,April,3333
+COVID-19,Males,E12000007,London,May,531
+COVID-19,Males,E12000007,London,June,102
+COVID-19,Males,E12000007,London,July,33
+COVID-19,Males,E12000008,South East,March,339
+COVID-19,Males,E12000008,South East,April,2378
+COVID-19,Males,E12000008,South East,May,876
+COVID-19,Males,E12000008,South East,June,245
+COVID-19,Males,E12000008,South East,July,108
+COVID-19,Males,E12000009,South West,March,117
+COVID-19,Males,E12000009,South West,April,1028
+COVID-19,Males,E12000009,South West,May,350
+COVID-19,Males,E12000009,South West,June,76
+COVID-19,Males,E12000009,South West,July,8
+COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,1815
+COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,13341
+COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,5995
+COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,1648
+COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,502
+COVID-19,Females,E92000001,England,March,1739
+COVID-19,Females,E92000001,England,April,12683
+COVID-19,Females,E92000001,England,May,5657
+COVID-19,Females,E92000001,England,June,1547
+COVID-19,Females,E92000001,England,July,476
+COVID-19,Females,W92000004,Wales,March,75
+COVID-19,Females,W92000004,Wales,April,639
+COVID-19,Females,W92000004,Wales,May,333
+COVID-19,Females,W92000004,Wales,June,100
+COVID-19,Females,W92000004,Wales,July,26
+COVID-19,Females,E12000001,North East,March,49
+COVID-19,Females,E12000001,North East,April,779
+COVID-19,Females,E12000001,North East,May,501
+COVID-19,Females,E12000001,North East,June,108
+COVID-19,Females,E12000001,North East,July,20
+COVID-19,Females,E12000002,North West,March,186
+COVID-19,Females,E12000002,North West,April,2011
+COVID-19,Females,E12000002,North West,May,991
+COVID-19,Females,E12000002,North West,June,306
+COVID-19,Females,E12000002,North West,July,85
+COVID-19,Females,E12000003,Yorkshire and The Humber,March,77
+COVID-19,Females,E12000003,Yorkshire and The Humber,April,1157
+COVID-19,Females,E12000003,Yorkshire and The Humber,May,729
+COVID-19,Females,E12000003,Yorkshire and The Humber,June,218
+COVID-19,Females,E12000003,Yorkshire and The Humber,July,60
+COVID-19,Females,E12000004,East Midlands,March,93
+COVID-19,Females,E12000004,East Midlands,April,948
+COVID-19,Females,E12000004,East Midlands,May,526
+COVID-19,Females,E12000004,East Midlands,June,187
+COVID-19,Females,E12000004,East Midlands,July,62
+COVID-19,Females,E12000005,West Midlands,March,256
+COVID-19,Females,E12000005,West Midlands,April,1500
+COVID-19,Females,E12000005,West Midlands,May,651
+COVID-19,Females,E12000005,West Midlands,June,164
+COVID-19,Females,E12000005,West Midlands,July,50
+COVID-19,Females,E12000006,East of England,March,137
+COVID-19,Females,E12000006,East of England,April,1241
+COVID-19,Females,E12000006,East of England,May,592
+COVID-19,Females,E12000006,East of England,June,173
+COVID-19,Females,E12000006,East of England,July,49
+COVID-19,Females,E12000007,London,March,616
+COVID-19,Females,E12000007,London,April,2319
+COVID-19,Females,E12000007,London,May,439
+COVID-19,Females,E12000007,London,June,83
+COVID-19,Females,E12000007,London,July,37
+COVID-19,Females,E12000008,South East,March,251
+COVID-19,Females,E12000008,South East,April,1905
+COVID-19,Females,E12000008,South East,May,877
+COVID-19,Females,E12000008,South East,June,244
+COVID-19,Females,E12000008,South East,July,98
+COVID-19,Females,E12000009,South West,March,74
+COVID-19,Females,E12000009,South West,April,823
+COVID-19,Females,E12000009,South West,May,351
+COVID-19,Females,E12000009,South West,June,64
+COVID-19,Females,E12000009,South West,July,15
+Non COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,48631
+Non COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,50658
+Non COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,38145
+Non COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,34800
+Non COVID-19,Persons,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,35134
+Non COVID-19,Persons,E92000001,England,March,45561
+Non COVID-19,Persons,E92000001,England,April,47860
+Non COVID-19,Persons,E92000001,England,May,35819
+Non COVID-19,Persons,E92000001,England,June,32522
+Non COVID-19,Persons,E92000001,England,July,32850
+Non COVID-19,Persons,W92000004,Wales,March,3002
+Non COVID-19,Persons,W92000004,Wales,April,2751
+Non COVID-19,Persons,W92000004,Wales,May,2295
+Non COVID-19,Persons,W92000004,Wales,June,2250
+Non COVID-19,Persons,W92000004,Wales,July,2247
+Non COVID-19,Persons,E12000001,North East,March,2389
+Non COVID-19,Persons,E12000001,North East,April,2648
+Non COVID-19,Persons,E12000001,North East,May,2041
+Non COVID-19,Persons,E12000001,North East,June,1774
+Non COVID-19,Persons,E12000001,North East,July,1829
+Non COVID-19,Persons,E12000002,North West,March,6464
+Non COVID-19,Persons,E12000002,North West,April,6828
+Non COVID-19,Persons,E12000002,North West,May,4986
+Non COVID-19,Persons,E12000002,North West,June,4639
+Non COVID-19,Persons,E12000002,North West,July,4624
+Non COVID-19,Persons,E12000003,Yorkshire and The Humber,March,4618
+Non COVID-19,Persons,E12000003,Yorkshire and The Humber,April,5010
+Non COVID-19,Persons,E12000003,Yorkshire and The Humber,May,3881
+Non COVID-19,Persons,E12000003,Yorkshire and The Humber,June,3396
+Non COVID-19,Persons,E12000003,Yorkshire and The Humber,July,3350
+Non COVID-19,Persons,E12000004,East Midlands,March,4064
+Non COVID-19,Persons,E12000004,East Midlands,April,4113
+Non COVID-19,Persons,E12000004,East Midlands,May,3303
+Non COVID-19,Persons,E12000004,East Midlands,June,3015
+Non COVID-19,Persons,E12000004,East Midlands,July,3070
+Non COVID-19,Persons,E12000005,West Midlands,March,5209
+Non COVID-19,Persons,E12000005,West Midlands,April,5529
+Non COVID-19,Persons,E12000005,West Midlands,May,4044
+Non COVID-19,Persons,E12000005,West Midlands,June,3753
+Non COVID-19,Persons,E12000005,West Midlands,July,3799
+Non COVID-19,Persons,E12000006,East of England,March,5325
+Non COVID-19,Persons,E12000006,East of England,April,5771
+Non COVID-19,Persons,E12000006,East of England,May,4174
+Non COVID-19,Persons,E12000006,East of England,June,3664
+Non COVID-19,Persons,E12000006,East of England,July,3741
+Non COVID-19,Persons,E12000007,London,March,4880
+Non COVID-19,Persons,E12000007,London,April,5123
+Non COVID-19,Persons,E12000007,London,May,3241
+Non COVID-19,Persons,E12000007,London,June,3061
+Non COVID-19,Persons,E12000007,London,July,3067
+Non COVID-19,Persons,E12000008,South East,March,7476
+Non COVID-19,Persons,E12000008,South East,April,7734
+Non COVID-19,Persons,E12000008,South East,May,5882
+Non COVID-19,Persons,E12000008,South East,June,5297
+Non COVID-19,Persons,E12000008,South East,July,5444
+Non COVID-19,Persons,E12000009,South West,March,5136
+Non COVID-19,Persons,E12000009,South West,April,5104
+Non COVID-19,Persons,E12000009,South West,May,4267
+Non COVID-19,Persons,E12000009,South West,June,3923
+Non COVID-19,Persons,E12000009,South West,July,3926
+Non COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,24470
+Non COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,24064
+Non COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,18347
+Non COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,17159
+Non COVID-19,Males,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,17122
+Non COVID-19,Males,E92000001,England,March,22905
+Non COVID-19,Males,E92000001,England,April,22749
+Non COVID-19,Males,E92000001,England,May,17217
+Non COVID-19,Males,E92000001,England,June,16040
+Non COVID-19,Males,E92000001,England,July,16004
+Non COVID-19,Males,W92000004,Wales,March,1525
+Non COVID-19,Males,W92000004,Wales,April,1287
+Non COVID-19,Males,W92000004,Wales,May,1112
+Non COVID-19,Males,W92000004,Wales,June,1103
+Non COVID-19,Males,W92000004,Wales,July,1095
+Non COVID-19,Males,E12000001,North East,March,1211
+Non COVID-19,Males,E12000001,North East,April,1247
+Non COVID-19,Males,E12000001,North East,May,983
+Non COVID-19,Males,E12000001,North East,June,866
+Non COVID-19,Males,E12000001,North East,July,888
+Non COVID-19,Males,E12000002,North West,March,3267
+Non COVID-19,Males,E12000002,North West,April,3205
+Non COVID-19,Males,E12000002,North West,May,2371
+Non COVID-19,Males,E12000002,North West,June,2224
+Non COVID-19,Males,E12000002,North West,July,2305
+Non COVID-19,Males,E12000003,Yorkshire and The Humber,March,2285
+Non COVID-19,Males,E12000003,Yorkshire and The Humber,April,2368
+Non COVID-19,Males,E12000003,Yorkshire and The Humber,May,1894
+Non COVID-19,Males,E12000003,Yorkshire and The Humber,June,1709
+Non COVID-19,Males,E12000003,Yorkshire and The Humber,July,1658
+Non COVID-19,Males,E12000004,East Midlands,March,2064
+Non COVID-19,Males,E12000004,East Midlands,April,1980
+Non COVID-19,Males,E12000004,East Midlands,May,1654
+Non COVID-19,Males,E12000004,East Midlands,June,1430
+Non COVID-19,Males,E12000004,East Midlands,July,1494
+Non COVID-19,Males,E12000005,West Midlands,March,2689
+Non COVID-19,Males,E12000005,West Midlands,April,2674
+Non COVID-19,Males,E12000005,West Midlands,May,1992
+Non COVID-19,Males,E12000005,West Midlands,June,1889
+Non COVID-19,Males,E12000005,West Midlands,July,1893
+Non COVID-19,Males,E12000006,East of England,March,2664
+Non COVID-19,Males,E12000006,East of England,April,2727
+Non COVID-19,Males,E12000006,East of England,May,1985
+Non COVID-19,Males,E12000006,East of England,June,1779
+Non COVID-19,Males,E12000006,East of England,July,1788
+Non COVID-19,Males,E12000007,London,March,2484
+Non COVID-19,Males,E12000007,London,April,2422
+Non COVID-19,Males,E12000007,London,May,1561
+Non COVID-19,Males,E12000007,London,June,1566
+Non COVID-19,Males,E12000007,London,July,1500
+Non COVID-19,Males,E12000008,South East,March,3703
+Non COVID-19,Males,E12000008,South East,April,3584
+Non COVID-19,Males,E12000008,South East,May,2743
+Non COVID-19,Males,E12000008,South East,June,2612
+Non COVID-19,Males,E12000008,South East,July,2618
+Non COVID-19,Males,E12000009,South West,March,2538
+Non COVID-19,Males,E12000009,South West,April,2542
+Non COVID-19,Males,E12000009,South West,May,2034
+Non COVID-19,Males,E12000009,South West,June,1965
+Non COVID-19,Males,E12000009,South West,July,1860
+Non COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",March,24161
+Non COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",April,26594
+Non COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",May,19798
+Non COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",June,17641
+Non COVID-19,Females,"K04000001, J99000001","ENGLAND, WALES AND ELSEWHERE",July,18012
+Non COVID-19,Females,E92000001,England,March,22656
+Non COVID-19,Females,E92000001,England,April,25111
+Non COVID-19,Females,E92000001,England,May,18602
+Non COVID-19,Females,E92000001,England,June,16482
+Non COVID-19,Females,E92000001,England,July,16846
+Non COVID-19,Females,W92000004,Wales,March,1477
+Non COVID-19,Females,W92000004,Wales,April,1464
+Non COVID-19,Females,W92000004,Wales,May,1183
+Non COVID-19,Females,W92000004,Wales,June,1147
+Non COVID-19,Females,W92000004,Wales,July,1152
+Non COVID-19,Females,E12000001,North East,March,1178
+Non COVID-19,Females,E12000001,North East,April,1401
+Non COVID-19,Females,E12000001,North East,May,1058
+Non COVID-19,Females,E12000001,North East,June,908
+Non COVID-19,Females,E12000001,North East,July,941
+Non COVID-19,Females,E12000002,North West,March,3197
+Non COVID-19,Females,E12000002,North West,April,3623
+Non COVID-19,Females,E12000002,North West,May,2615
+Non COVID-19,Females,E12000002,North West,June,2415
+Non COVID-19,Females,E12000002,North West,July,2319
+Non COVID-19,Females,E12000003,Yorkshire and The Humber,March,2333
+Non COVID-19,Females,E12000003,Yorkshire and The Humber,April,2642
+Non COVID-19,Females,E12000003,Yorkshire and The Humber,May,1987
+Non COVID-19,Females,E12000003,Yorkshire and The Humber,June,1687
+Non COVID-19,Females,E12000003,Yorkshire and The Humber,July,1692
+Non COVID-19,Females,E12000004,East Midlands,March,2000
+Non COVID-19,Females,E12000004,East Midlands,April,2133
+Non COVID-19,Females,E12000004,East Midlands,May,1649
+Non COVID-19,Females,E12000004,East Midlands,June,1585
+Non COVID-19,Females,E12000004,East Midlands,July,1576
+Non COVID-19,Females,E12000005,West Midlands,March,2520
+Non COVID-19,Females,E12000005,West Midlands,April,2855
+Non COVID-19,Females,E12000005,West Midlands,May,2052
+Non COVID-19,Females,E12000005,West Midlands,June,1864
+Non COVID-19,Females,E12000005,West Midlands,July,1906
+Non COVID-19,Females,E12000006,East of England,March,2661
+Non COVID-19,Females,E12000006,East of England,April,3044
+Non COVID-19,Females,E12000006,East of England,May,2189
+Non COVID-19,Females,E12000006,East of England,June,1885
+Non COVID-19,Females,E12000006,East of England,July,1953
+Non COVID-19,Females,E12000007,London,March,2396
+Non COVID-19,Females,E12000007,London,April,2701
+Non COVID-19,Females,E12000007,London,May,1680
+Non COVID-19,Females,E12000007,London,June,1495
+Non COVID-19,Females,E12000007,London,July,1567
+Non COVID-19,Females,E12000008,South East,March,3773
+Non COVID-19,Females,E12000008,South East,April,4150
+Non COVID-19,Females,E12000008,South East,May,3139
+Non COVID-19,Females,E12000008,South East,June,2685
+Non COVID-19,Females,E12000008,South East,July,2826
+Non COVID-19,Females,E12000009,South West,March,2598
+Non COVID-19,Females,E12000009,South West,April,2562
+Non COVID-19,Females,E12000009,South West,May,2233
+Non COVID-19,Females,E12000009,South West,June,1958
+Non COVID-19,Females,E12000009,South West,July,2066

@@ -1,0 +1,441 @@
+xlgu,age_low,age_high,sex,people
+London,0,4,male,269623
+London,0,4,female,259135
+London,5,9,male,271562
+London,5,9,female,260021
+London,10,14,male,273645
+London,10,14,female,261686
+London,15,19,male,249036
+London,15,19,female,240341
+London,20,24,male,284750
+London,20,24,female,304586
+London,25,29,male,374277
+London,25,29,female,412307
+London,30,34,male,385689
+London,30,34,female,422381
+London,35,39,male,353027
+London,35,39,female,382755
+London,40,44,male,324023
+London,40,44,female,343121
+London,45,49,male,292774
+London,45,49,female,301092
+London,50,54,male,280006
+London,50,54,female,293897
+London,55,59,male,247664
+London,55,59,female,263890
+London,60,64,male,196801
+London,60,64,female,207636
+London,65,69,male,145635
+London,65,69,female,160443
+London,70,74,male,124558
+London,70,74,female,144677
+London,75,79,male,83883
+London,75,79,female,105727
+London,80,84,male,59724
+London,80,84,female,80825
+London,85,89,male,31959
+London,85,89,female,54434
+London,90,94,male,14452
+London,90,94,female,25000
+London,95,99,male,4260
+London,95,99,female,7402
+North West,0,4,male,208846
+North West,0,4,female,198994
+North West,5,9,male,227586
+North West,5,9,female,217440
+North West,10,14,male,232260
+North West,10,14,female,219963
+North West,15,19,male,219832
+North West,15,19,female,211126
+North West,20,24,male,226120
+North West,20,24,female,227478
+North West,25,29,male,233723
+North West,25,29,female,243153
+North West,30,34,male,245137
+North West,30,34,female,260916
+North West,35,39,male,236850
+North West,35,39,female,248623
+North West,40,44,male,218702
+North West,40,44,female,226060
+North West,45,49,male,227087
+North West,45,49,female,231476
+North West,50,54,male,254470
+North West,50,54,female,259239
+North West,55,59,male,252938
+North West,55,59,female,259913
+North West,60,64,male,219120
+North West,60,64,female,224674
+North West,65,69,male,184157
+North West,65,69,female,191757
+North West,70,74,male,182289
+North West,70,74,female,197468
+North West,75,79,male,125462
+North West,75,79,female,144304
+North West,80,84,male,82929
+North West,80,84,female,107200
+North West,85,89,male,40855
+North West,85,89,female,70302
+North West,90,94,male,17301
+North West,90,94,female,29453
+North West,95,99,male,4637
+North West,95,99,female,8215
+Yorkshire and The Humber,0,4,male,152774
+Yorkshire and The Humber,0,4,female,145795
+Yorkshire and The Humber,5,9,male,166593
+Yorkshire and The Humber,5,9,female,159548
+Yorkshire and The Humber,10,14,male,170499
+Yorkshire and The Humber,10,14,female,162120
+Yorkshire and The Humber,15,19,male,165367
+Yorkshire and The Humber,15,19,female,157592
+Yorkshire and The Humber,20,24,male,172958
+Yorkshire and The Humber,20,24,female,174769
+Yorkshire and The Humber,25,29,male,172513
+Yorkshire and The Humber,25,29,female,178280
+Yorkshire and The Humber,30,34,male,177672
+Yorkshire and The Humber,30,34,female,189764
+Yorkshire and The Humber,35,39,male,170950
+Yorkshire and The Humber,35,39,female,178736
+Yorkshire and The Humber,40,44,male,159627
+Yorkshire and The Humber,40,44,female,164128
+Yorkshire and The Humber,45,49,male,167218
+Yorkshire and The Humber,45,49,female,170842
+Yorkshire and The Humber,50,54,male,187736
+Yorkshire and The Humber,50,54,female,192818
+Yorkshire and The Humber,55,59,male,184393
+Yorkshire and The Humber,55,59,female,189382
+Yorkshire and The Humber,60,64,male,161361
+Yorkshire and The Humber,60,64,female,166069
+Yorkshire and The Humber,65,69,male,137727
+Yorkshire and The Humber,65,69,female,142983
+Yorkshire and The Humber,70,74,male,136363
+Yorkshire and The Humber,70,74,female,148063
+Yorkshire and The Humber,75,79,male,93817
+Yorkshire and The Humber,75,79,female,107351
+Yorkshire and The Humber,80,84,male,62358
+Yorkshire and The Humber,80,84,female,80272
+Yorkshire and The Humber,85,89,male,31799
+Yorkshire and The Humber,85,89,female,53906
+Yorkshire and The Humber,90,94,male,13140
+Yorkshire and The Humber,90,94,female,23124
+Yorkshire and The Humber,95,99,male,3731
+Yorkshire and The Humber,95,99,female,6368
+North East,0,4,male,68792
+North East,0,4,female,65540
+North East,5,9,male,77410
+North East,5,9,female,73036
+North East,10,14,male,79064
+North East,10,14,female,75243
+North East,15,19,male,76601
+North East,15,19,female,73509
+North East,20,24,male,82418
+North East,20,24,female,80602
+North East,25,29,male,78808
+North East,25,29,female,81925
+North East,30,34,male,80913
+North East,30,34,female,87002
+North East,35,39,male,79363
+North East,35,39,female,84043
+North East,40,44,male,74348
+North East,40,44,female,77811
+North East,45,49,male,77862
+North East,45,49,female,81292
+North East,50,54,male,89663
+North East,50,54,female,93747
+North East,55,59,male,94086
+North East,55,59,female,98204
+North East,60,64,male,85715
+North East,60,64,female,89620
+North East,65,69,male,74224
+North East,65,69,female,77527
+North East,70,74,male,71056
+North East,70,74,female,77312
+North East,75,79,male,47325
+North East,75,79,female,53978
+North East,80,84,male,31726
+North East,80,84,female,41560
+North East,85,89,male,15911
+North East,85,89,female,27449
+North East,90,94,male,6647
+North East,90,94,female,11436
+North East,95,99,male,1727
+North East,95,99,female,2865
+West Midlands,0,4,male,171350
+West Midlands,0,4,female,164161
+West Midlands,5,9,male,188867
+West Midlands,5,9,female,179564
+West Midlands,10,14,male,191914
+West Midlands,10,14,female,182467
+West Midlands,15,19,male,183744
+West Midlands,15,19,female,173827
+West Midlands,20,24,male,184610
+West Midlands,20,24,female,178802
+West Midlands,25,29,male,183752
+West Midlands,25,29,female,189135
+West Midlands,30,34,male,193691
+West Midlands,30,34,female,206243
+West Midlands,35,39,male,186083
+West Midlands,35,39,female,196995
+West Midlands,40,44,male,176800
+West Midlands,40,44,female,183633
+West Midlands,45,49,male,184299
+West Midlands,45,49,female,185977
+West Midlands,50,54,male,205335
+West Midlands,50,54,female,207548
+West Midlands,55,59,male,195254
+West Midlands,55,59,female,200148
+West Midlands,60,64,male,168327
+West Midlands,60,64,female,171156
+West Midlands,65,69,male,143505
+West Midlands,65,69,female,150345
+West Midlands,70,74,male,140859
+West Midlands,70,74,female,152974
+West Midlands,75,79,male,105205
+West Midlands,75,79,female,120356
+West Midlands,80,84,male,69390
+West Midlands,80,84,female,87465
+West Midlands,85,89,male,35306
+West Midlands,85,89,female,58959
+West Midlands,90,94,male,14981
+West Midlands,90,94,female,26194
+West Midlands,95,99,male,4301
+West Midlands,95,99,female,7349
+East Midlands,0,4,male,130110
+East Midlands,0,4,female,123042
+East Midlands,5,9,male,144670
+East Midlands,5,9,female,138779
+East Midlands,10,14,male,148782
+East Midlands,10,14,female,141629
+East Midlands,15,19,male,147401
+East Midlands,15,19,female,139922
+East Midlands,20,24,male,155072
+East Midlands,20,24,female,151362
+East Midlands,25,29,male,149198
+East Midlands,25,29,female,151991
+East Midlands,30,34,male,155323
+East Midlands,30,34,female,163687
+East Midlands,35,39,male,150496
+East Midlands,35,39,female,157608
+East Midlands,40,44,male,143957
+East Midlands,40,44,female,148349
+East Midlands,45,49,male,152224
+East Midlands,45,49,female,156231
+East Midlands,50,54,male,171237
+East Midlands,50,54,female,175285
+East Midlands,55,59,male,167705
+East Midlands,55,59,female,172288
+East Midlands,60,64,male,144663
+East Midlands,60,64,female,147591
+East Midlands,65,69,male,123565
+East Midlands,65,69,female,130256
+East Midlands,70,74,male,125752
+East Midlands,70,74,female,135168
+East Midlands,75,79,male,89989
+East Midlands,75,79,female,100796
+East Midlands,80,84,male,56916
+East Midlands,80,84,female,70553
+East Midlands,85,89,male,29014
+East Midlands,85,89,female,47229
+East Midlands,90,94,male,12504
+East Midlands,90,94,female,20661
+East Midlands,95,99,male,3596
+East Midlands,95,99,female,5857
+South West,0,4,male,141006
+South West,0,4,female,133644
+South West,5,9,male,159404
+South West,5,9,female,151608
+South West,10,14,male,163168
+South West,10,14,female,156377
+South West,15,19,male,160960
+South West,15,19,female,152794
+South West,20,24,male,169397
+South West,20,24,female,162617
+South West,25,29,male,165369
+South West,25,29,female,166755
+South West,30,34,male,173687
+South West,30,34,female,182232
+South West,35,39,male,168924
+South West,35,39,female,175035
+South West,40,44,male,161695
+South West,40,44,female,167699
+South West,45,49,male,170885
+South West,45,49,female,178333
+South West,50,54,male,194016
+South West,50,54,female,203050
+South West,55,59,male,199037
+South West,55,59,female,207778
+South West,60,64,male,176557
+South West,60,64,female,185027
+South West,65,69,male,155827
+South West,65,69,female,167903
+South West,70,74,male,164198
+South West,70,74,female,178746
+South West,75,79,male,120493
+South West,75,79,female,135757
+South West,80,84,male,78232
+South West,80,84,female,96056
+South West,85,89,male,41740
+South West,85,89,female,67891
+South West,90,94,male,19168
+South West,90,94,female,31972
+South West,95,99,male,5888
+South West,95,99,female,9760
+East of England,0,4,male,179224
+East of England,0,4,female,169992
+East of England,5,9,male,194554
+East of England,5,9,female,185856
+East of England,10,14,male,197474
+East of England,10,14,female,187456
+East of England,15,19,male,177341
+East of England,15,19,female,165671
+East of England,20,24,male,175105
+East of England,20,24,female,167299
+East of England,25,29,male,190894
+East of England,25,29,female,196806
+East of England,30,34,male,205289
+East of England,30,34,female,219412
+East of England,35,39,male,202217
+East of England,35,39,female,215582
+East of England,40,44,male,199357
+East of England,40,44,female,206513
+East of England,45,49,male,202488
+East of England,45,49,female,208330
+East of England,50,54,male,218004
+East of England,50,54,female,224904
+East of England,55,59,male,212729
+East of England,55,59,female,219803
+East of England,60,64,male,182635
+East of England,60,64,female,186934
+East of England,65,69,male,153520
+East of England,65,69,female,165660
+East of England,70,74,male,159506
+East of England,70,74,female,176557
+East of England,75,79,male,115693
+East of England,75,79,female,131168
+East of England,80,84,male,76317
+East of England,80,84,female,94912
+East of England,85,89,male,40842
+East of England,85,89,female,66364
+East of England,90,94,male,18440
+East of England,90,94,female,30142
+East of England,95,99,male,5226
+East of England,95,99,female,8950
+South East,0,4,male,254215
+South East,0,4,female,241359
+South East,5,9,male,283317
+South East,5,9,female,268897
+South East,10,14,male,291987
+South East,10,14,female,277105
+South East,15,19,male,270643
+South East,15,19,female,253502
+South East,20,24,male,262420
+South East,20,24,female,254096
+South East,25,29,male,269131
+South East,25,29,female,277006
+South East,30,34,male,290631
+South East,30,34,female,312891
+South East,35,39,male,293882
+South East,35,39,female,313877
+South East,40,44,male,294956
+South East,40,44,female,309480
+South East,45,49,male,302420
+South East,45,49,female,312173
+South East,50,54,male,322618
+South East,50,54,female,334546
+South East,55,59,male,315838
+South East,55,59,female,325321
+South East,60,64,male,267229
+South East,60,64,female,275222
+South East,65,69,male,223291
+South East,65,69,female,239194
+South East,70,74,male,227387
+South East,70,74,female,254218
+South East,75,79,male,165592
+South East,75,79,female,192188
+South East,80,84,male,109826
+South East,80,84,female,139647
+South East,85,89,male,59311
+South East,85,89,female,98731
+South East,90,94,male,27245
+South East,90,94,female,45958
+South East,95,99,male,8118
+South East,95,99,female,13945
+Wales,0,4,male,79394
+Wales,0,4,female,75686
+Wales,5,9,male,89920
+Wales,5,9,female,86022
+Wales,10,14,male,93676
+Wales,10,14,female,88992
+Wales,15,19,male,90622
+Wales,15,19,female,85223
+Wales,20,24,male,95908
+Wales,20,24,female,91775
+Wales,25,29,male,91946
+Wales,25,29,female,94457
+Wales,30,34,male,95367
+Wales,30,34,female,100773
+Wales,35,39,male,90322
+Wales,35,39,female,95951
+Wales,40,44,male,85873
+Wales,40,44,female,89491
+Wales,45,49,male,90877
+Wales,45,49,female,95209
+Wales,50,54,male,104609
+Wales,50,54,female,111025
+Wales,55,59,male,108659
+Wales,55,59,female,114070
+Wales,60,64,male,97646
+Wales,60,64,female,101968
+Wales,65,69,male,86289
+Wales,65,69,female,91278
+Wales,70,74,male,87837
+Wales,70,74,female,93606
+Wales,75,79,male,61522
+Wales,75,79,female,69817
+Wales,80,84,male,39491
+Wales,80,84,female,49450
+Wales,85,89,male,19783
+Wales,85,89,female,33008
+Wales,90,94,male,8464
+Wales,90,94,female,14515
+Wales,95,99,male,2511
+Wales,95,99,female,4304
+Scotland,0,4,male,127846
+Scotland,0,4,female,120658
+Scotland,5,9,male,144798
+Scotland,5,9,female,137133
+Scotland,10,14,male,154209
+Scotland,10,14,female,147515
+Scotland,15,19,male,152840
+Scotland,15,19,female,147049
+Scotland,20,24,male,168819
+Scotland,20,24,female,172713
+Scotland,25,29,male,165657
+Scotland,25,29,female,172033
+Scotland,30,34,male,173672
+Scotland,30,34,female,183232
+Scotland,35,39,male,168284
+Scotland,35,39,female,178021
+Scotland,40,44,male,162727
+Scotland,40,44,female,171358
+Scotland,45,49,male,160053
+Scotland,45,49,female,169038
+Scotland,50,54,male,188988
+Scotland,50,54,female,202405
+Scotland,55,59,male,198155
+Scotland,55,59,female,210437
+Scotland,60,64,male,180536
+Scotland,60,64,female,191119
+Scotland,65,69,male,152482
+Scotland,65,69,female,163342
+Scotland,70,74,male,135292
+Scotland,70,74,female,149663
+Scotland,75,79,male,100115
+Scotland,75,79,female,118418
+Scotland,80,84,male,60153
+Scotland,80,84,female,81653
+Scotland,85,89,male,31597
+Scotland,85,89,female,54389
+Scotland,90,94,male,12989
+Scotland,90,94,female,22143
+Scotland,95,99,male,2987
+Scotland,95,99,female,5244

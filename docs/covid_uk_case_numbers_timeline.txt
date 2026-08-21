@@ -131,6 +131,32 @@ The **1,789** figure is *not* “all COVID deaths occurring by 31 March”. It w
 
 ONS subsequently reconstructed deaths using death certificates. For **England + Wales alone**, **3,912 deaths involving COVID-19 actually occurred during March**, including deaths outside hospital; 3,372 had COVID-19 as the underlying cause. ([Office for National Statistics][5])
 
+> **Correction (2026-08-21): those two figures are superseded.**
+>
+> They come from the *March 2020* edition of the bulletin, which counted only deaths **registered up to 4 April 2020**. Registration lags occurrence — ONS later measured the median delay at 4 days, with an upper quartile of 6 and a maximum of 113 — so a March snapshot taken on 4 April was always going to undercount March, and by a lot.
+>
+> Later vintages of the *same* series, on the *same* by-occurrence definition:
+>
+> * **4,763 deaths involving COVID-19 occurred in England and Wales during March 2020** — registered up to 15 August 2020, from the local-area and deprivation reference tables. That is **22% above** the 3,912 quoted above.
+> * **4,486 deaths due to COVID-19**, per the June 2020 edition (registered up to 4 July 2020), summing its daily Table 4. That is **33% above** the 3,372 quoted above. The bulletin series ends with this edition, so it is the last monthly-occurrence vintage.
+>
+> The two revised figures come from different vintages and are not a clean involving/underlying pair; the involving one is the later of the two, which is why the gap between them is narrower than the original 3,912/3,372.
+>
+> The fully consolidated local-authority occurrences release (deaths occurring to 1 January 2021, registered to **19 June 2021**) also puts the **earliest deaths by occurrence in weeks 5, 6 and 9** — one each — consistent with the week-ending-31-January death noted earlier in this document, and well before the 2 March date the June bulletin gives as the first *underlying-cause* COVID death.
+>
+> Use the revised figures, not the originals. The direction of the revision matters as much as its size: every 2020-vintage occurrence figure in this document undercounts, and the undercount is largest for the most recent dates in each release. Definitions and vintage choices for modelling work are fixed in [ADR 0002](adr/0002-death-series-definition-for-seed-derivation.md).
+>
+> **This document's claim that regional data before 6 March is unavailable is wrong for *deaths*, and wrong for *cases* too.** Deaths involving COVID-19 by month of occurrence are published for all nine English regions and for Wales, on area of usual residence, in the same local-area and deprivation tables. For March 2020, persons: London 1,659, West Midlands 679, South East 590, North West 476, East of England 400, East Midlands 245, Yorkshire and The Humber 203, South West 191, North East 132, Wales 174. London alone is 36% of England's 4,575.
+>
+> Sources: [June 2020 bulletin](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19englandandwales/deathsoccurringinjune2020) and its [reference tables](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsinvolvingcovid19englandandwales); [deaths involving COVID-19 by local area and deprivation, 1 March to 31 July 2020](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsinvolvingcovid19bylocalareaanddeprivation); [death registrations and occurrences by local authority and health board, 2020](https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/datasets/deathregistrationsandoccurrencesbylocalauthorityandhealthboard).
+>
+> **Further correction (2026-08-21), after extraction.** Two further points, both in the direction of more data existing than this document assumes.
+>
+> * **The regional case series does not begin on 6 March.** 6 March is when regional figures began being *published*. The UKHSA archive of the retired dashboard carries English regional cases **by specimen date from 30 January 2020**, and every one of the nine regions records its first case between 30 January and 12 February. Committed as `data/infection_seeds_evidence/cases_by_xlgu.csv`.
+> * **A daily regional death series exists**, and the monthly figures above are a superseded vintage of it. UKHSA republishes the ONS and NRS death-certificate series as `newDailyNsoDeathsByDeathDate`, by date of occurrence, for the nine English regions and for each nation, and for Scotland NRS publishes the same daily by occurrence directly. March 2020, later vintage: London 1,667, West Midlands 681, South East 596, North West 480, East of England 403, Scotland 297, East Midlands 245, Yorkshire and The Humber 203, South West 194, Wales 174, North East 132. The earliest deaths by occurrence are 30 January (South East), 2 February and 22 February (both East of England) — the same three the weeks 5, 6 and 9 note above refers to, now located and dated.
+>
+> Source: [UKHSA COVID-19 archive data download](https://ukhsa-dashboard.data.gov.uk/covid-19-archive-data-download); [NRS deaths registered weekly in Scotland](https://www.nrscotland.gov.uk/publications/deaths-registered-weekly-in-scotland/). The full extraction, its provenance and its caveats are in [data/infection_seeds_evidence/](../data/infection_seeds_evidence/README.md).
+
 So for a historical graph, I'd recommend **two death series**:
 
 1. **Contemporaneous reported deaths** — captures what policymakers knew at the time.
