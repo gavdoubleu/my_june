@@ -1,7 +1,10 @@
 """Derive the eleven February-2020 Ignitions from the committed death evidence.
 
-One Ignition per XLGU: a February date and a case count, seeded clustered into
-households. Specified by docs/prd-february-2020-seeding-schedule.md; the
+One Ignition per XLGU: a February date and a case count, seeded exact — the
+count drawn uniformly at random from everyone in the XLGU, unclustered. It was
+clustered into households until the clustered path was found to place every case
+in a student dormitory; see docs/missions/mission_clustered_seed_assignment.md.
+Specified by docs/prd-february-2020-seeding-schedule.md; the
 evidence it consumes is committed by
 docs/missions/mission_early_2020_regional_data.md.
 
@@ -343,10 +346,10 @@ def render_seeds_block(rows):
             f"{row['infections_per_death']} / {row['growth_rate_per_day']} = "
             f"{row['ignition_cases']}.",
             f"  # Count {row['basis']}; date set by the TUNED "
-            f"{INITIAL_INFECTIONS_THRESHOLD} threshold. Clustered: cases land in",
-            "  # households.",
+            f"{INITIAL_INFECTIONS_THRESHOLD} threshold. Exact: cases land on",
+            "  # people drawn uniformly at random across the XLGU.",
             f'  - name: "{seed_name(row["xlgu"])}"',
-            '    type: "clustered"',
+            '    type: "exact"',
             f'    date: "{ignition_day} 08:00"',
             '    geo_level: "XLGU"',
             "    parameters:",
@@ -557,10 +560,13 @@ def command_check(_args):
     report(failures, "age_groups" not in committed_block,
            "an Ignition carries age_groups; see the plan's shortfall decision")
     wrong_type = [entry["unit"] for entry in entries
-                  if entry["type"] != "clustered" or entry["geo_level"] != "XLGU"]
+                  if entry["type"] != "exact" or entry["geo_level"] != "XLGU"]
     report(failures, not wrong_type,
-           "not clustered at XLGU: " + ", ".join(wrong_type))
-    report(failures, "uniform" not in committed_block,
+           "not exact at XLGU: " + ", ".join(wrong_type))
+    report(failures, 'type: "clustered"' not in committed_block,
+           "a clustered seed survives in the generated block; the clustered "
+           "path places every case in a student dormitory")
+    report(failures, 'type: "uniform"' not in committed_block,
            "a uniform seed survives in the generated block")
 
     if entries:

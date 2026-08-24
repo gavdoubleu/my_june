@@ -49,6 +49,10 @@ infection_seeds:
 
 #   # 3. Clustered Seeding
 #   # Same as 'exact', but prioritizes infecting people within the same households.
+#   # BROKEN as of 2026-08-24 — DO NOT USE. With no age_groups declared the
+#   # household ordering degenerates to largest-residence-first, so every case
+#   # lands in a student dormitory. Declaring age_groups does not repair it,
+#   # it only masks it. See docs/missions/mission_clustered_seed_assignment.md.
 #   - name: "targeted_clustered_seeding"
 #     type: "clustered"
 #     date: "2024-01-03 18:00"
