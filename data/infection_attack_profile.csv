@@ -1,0 +1,84 @@
+# Relative attack rate by age band and residence, for the two phases of the
+# 2020 first wave. Consumed by scripts/build_ignition_schedule.py to reweight
+# the model's own IFR; hand-maintained evidence, not generated.
+#
+# Only ratios within a phase matter. The level cancels: an effective IFR is
+# sum(people * attack * ifr) / sum(people * attack), so scaling a whole phase
+# leaves it unchanged. Values are therefore normalised loosely on 1.0 = the
+# phase's own working-age community rate.
+#
+# WHY THIS FILE EXISTS
+# infection_fatality_by_xlgu.csv weights each age band by headcount, which
+# asserts everyone was infected at the same rate. Deaths do not come from a
+# cross-section of the population: at a flat attack rate the 13.7% of people
+# aged 70+ or resident in a care home carry 83% of the deaths. The weights that
+# belong in an effective IFR are the *infection* age distribution, not the
+# population one, and the two differ sharply in 2020.
+#
+# THE TWO PHASES
+# importation  Feb to early Mar 2020. Introduced by returning travellers -
+#              half-term ski parties to the Alps and business travel to
+#              northern Italy - so working age dominant, few children, very
+#              few elderly, and care homes not yet reached at all. No
+#              serological survey resolves this window; the profile is a
+#              stated prior, argued from the importation route rather than
+#              measured. It is the softest input in the chain.
+# wave_one     the wave as a whole, to July 2020. REACT-2 round 1 (20 Jun -
+#              13 Jul 2020, 100,000 adults, England) puts overall IgG
+#              prevalence at 6.0% (5.8-6.1), highest at 18-24 with 7.9%
+#              (7.3-8.5) and declining with age. REACT-2 sampled private
+#              households only, so its oldest bands describe community-
+#              dwelling elderly and exclude care homes entirely; the care home
+#              row comes from VIVALDI instead.
+#
+# The bands between the two published REACT-2 anchors are interpolated on the
+# reported monotone decline, not quoted. Treat any single band as soft and the
+# shape as the evidence.
+#
+# CARE HOMES ARE THE SWING INPUT
+# VIVALDI puts cumulative nucleocapsid seropositivity in residents at 34.6%
+# (29.6-40.0) - but over eleven months, Jun 2020 to May 2021, so spanning both
+# waves. Against REACT-2's 6.0% community figure the naive ratio is ~5.8x; the
+# value below is 4.0x, discounted because part of that 34.6% was acquired in
+# the second wave. Residents are 0.44% of the population and 8% of deaths at a
+# flat attack rate, so this one number moves the derived seed count by more
+# than the whole community profile does. It is the input to challenge first.
+#
+# Sources
+#   REACT-2 round 1: Ward et al., "SARS-CoV-2 antibody prevalence in England
+#     following the first peak of the pandemic", Nature Communications 12,
+#     905 (2021). doi:10.1038/s41467-021-21237-w
+#   VIVALDI: Krutikov et al., "Prevalence and duration of detectable SARS-CoV-2
+#     nucleocapsid antibodies in staff and residents of long-term care
+#     facilities over the first year of the pandemic", Lancet Healthy
+#     Longevity 2(6):e362-e370 (2021). doi:10.1016/S2666-7568(21)00093-3
+#
+# BAND BOUNDARIES
+# Every boundary falls on a multiple of five because the outcome rates band in
+# fives (0-4, 5-9, ... 90-120) and a profile band that split one of those rows
+# would leave it with two different weights. build_ignition_schedule.py rejects
+# a profile that straddles an outcome row rather than picking one silently.
+# So the youngest band is 0-14 and the next 15-24: REACT-2 sampled adults only
+# and reports 18-24, which is carried here as 15-24.
+#
+# residence  "care_home" matches the outcome rates' care home rows; "any"
+#            matches every other row, banded by age_low.
+phase,age_low,age_high,residence,relative_attack,basis
+importation,0,14,any,0.20,prior
+importation,15,24,any,0.90,prior
+importation,25,34,any,1.00,prior
+importation,35,44,any,1.00,prior
+importation,45,54,any,1.00,prior
+importation,55,64,any,0.85,prior
+importation,65,74,any,0.40,prior
+importation,75,120,any,0.15,prior
+importation,0,120,care_home,0.02,prior
+wave_one,0,14,any,0.80,interpolated
+wave_one,15,24,any,1.32,react2_round1
+wave_one,25,34,any,1.28,interpolated
+wave_one,35,44,any,1.02,interpolated
+wave_one,45,54,any,1.07,interpolated
+wave_one,55,64,any,0.92,interpolated
+wave_one,65,74,any,0.62,interpolated
+wave_one,75,120,any,0.55,react2_round1
+wave_one,0,120,care_home,4.00,vivaldi_discounted

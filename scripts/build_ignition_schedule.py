@@ -1,21 +1,23 @@
 """Derive the eleven February-2020 Ignitions from the committed death evidence.
 
-One Ignition per XLGU: a February date and a case count, seeded exact — the
-count drawn uniformly at random from everyone in the XLGU, unclustered. It was
-clustered into households until the clustered path was found to place every case
-in a student dormitory; see docs/missions/mission_clustered_seed_assignment.md.
-Specified by docs/prd-february-2020-seeding-schedule.md; the
-evidence it consumes is committed by
-docs/missions/mission_early_2020_regional_data.md.
+One Ignition per XLGU: a February date and a case count split across eight age
+bands, seeded exact — each band's count drawn uniformly at random from people
+of that age in the XLGU, unclustered. It was clustered into households until
+the clustered path was found to place every case in a student dormitory; see
+docs/missions/mission_clustered_seed_assignment.md. Specified by
+docs/prd-february-2020-seeding-schedule.md; the evidence it consumes is
+committed by docs/missions/mission_early_2020_regional_data.md.
 
-Network-free, and reads no world file. Inputs are two committed CSVs:
+Network-free, and reads no world file. Inputs are three committed CSVs:
 
   data/infection_seeds_evidence/deaths_by_xlgu.csv   primary series only:
       source_id = ukhsa_archive_nso_daily, by date of occurrence, deaths
       *involving* COVID-19, place_of_death = all. The involving/due-to ratio
       is deliberately not applied: see that file's README.
-  data/infection_fatality_by_xlgu.csv                infections_per_death,
-      the inverse of each XLGU's realised effective IFR.
+  data/xlgu_outcome_row_headcount.csv                people per XLGU per
+      outcome rates row, with that row's realised fatal probability.
+  data/infection_attack_profile.csv                  relative attack rate by
+      age band and residence, for the importation and wave_one phases.
 
 Arithmetic
 ----------
@@ -25,15 +27,60 @@ Each XLGU's March-2020 daily deaths are fitted log-linearly,
 
 on the days of March carrying at least one death. March only, because the
 16-day infection-to-death lag makes March deaths the last ones driven wholly
-by pre-lockdown infection. Deaths are converted to infections by that XLGU's
-own infections_per_death, and shifted back by the lag, so the daily implied
-infections are
+by pre-lockdown infection. Deaths are converted to infections by dividing by
+an effective IFR and shifting back by the lag,
 
-    infections(t) = deaths(t + 16) * infections_per_death
+    infections(t) = deaths(t + 16) / effective_ifr(xlgu, t)
 
-and, the curve being exponential, the infections *present* at time T — the
-cumulative total to that point — are infections(T) / growth_rate. That is the
-ignition size: everything the region had acquired by its ignition date.
+and the infections *present* at time T are the running sum of that to T. Not
+infections(T) / growth_rate: that closed form is only valid while the
+effective IFR is constant, which is the assumption this script exists to drop.
+
+Summing daily terms rather than integrating continuously raises the level by
+r / (1 - exp(-r)), about 11% at the fitted growth rates. That is arithmetic,
+not evidence, and it is reported separately by `compare` so it is never read
+as part of the IFR correction. The daily sum is the one kept because the
+evidence is a daily death count, and because a varying IFR has no closed form.
+
+The effective IFR is not constant
+---------------------------------
+An effective IFR is a weighted mean of the model's own per-row fatal
+probabilities, and the weights that belong in it are the *infection* age
+distribution, not the population one. Weighting by headcount — what
+infection_fatality_by_xlgu.csv does, and what this script used to consume —
+asserts a flat attack rate across age and residence. It is not flat, and it is
+not even constant over the window being fitted: the wave arrived in returning
+travellers and reached care homes weeks later. So
+
+    effective_ifr(xlgu, t) = ifr(xlgu, importation)
+        + (ifr(xlgu, wave_one) - ifr(xlgu, importation)) * sigmoid(t)
+
+with the sigmoid centred on TRANSITION_MIDPOINT over TRANSITION_WIDTH_DAYS.
+Both phases' weights come from data/infection_attack_profile.csv; both IFRs
+are the model's own, so the seeds stay self-consistent with disease.yaml.
+
+This matters more than the choice of phase weights. Because the exponential is
+steep, over 90% of the March deaths being fitted trace to infections in 6-19
+March, when the effective IFR is still climbing. A rising IFR means the death
+curve is steeper than the infection curve driving it, so the old constant-IFR
+form both divided by too large an IFR and integrated with too large a growth
+rate. Correcting it roughly doubles every count.
+
+The age split
+-------------
+An Ignition lands in February, when the importation profile holds, so the age
+composition of the cases is that profile applied to the XLGU's demography and
+normalised — the same object that sets the level, used again to set the mix.
+Bands are disjoint and cover 0-120, so each unit's budgets are disjoint too
+and none can take another's people; the contested-budget path that the plan
+avoided age_groups to stay clear of (ADR 0013, `lost_to_earlier_declared`)
+needs overlapping groups to fire, and cannot here.
+
+Bands are written "low-high", never "65+". `parseCriterion` in
+JUNE2/src/epidemiology/infection_seed.cpp:57 reads a range only when it finds
+an interior '-'; "65+" falls through to an `age == "65+"` string comparison,
+matches nobody, and silently seeds nothing. The upstream config comments carry
+that spelling as an example — do not copy it.
 
 The estimator
 -------------
@@ -99,6 +146,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 DEATHS_CSV = REPO / "data" / "infection_seeds_evidence" / "deaths_by_xlgu.csv"
 FATALITY_CSV = REPO / "data" / "infection_fatality_by_xlgu.csv"
+HEADCOUNT_CSV = REPO / "data" / "xlgu_outcome_row_headcount.csv"
+ATTACK_CSV = REPO / "data" / "infection_attack_profile.csv"
 SCHEDULE_CSV = REPO / "data" / "ignition_schedule.csv"
 SEEDS_YAML = REPO / "configs" / "config_2020_covid" / "infection_seeds.yaml"
 
@@ -128,10 +177,28 @@ SEEDING_LAST_DAY = dt.date(2020, 2, 29)
 # TUNED, not derived. Set so that Scotland ignites on the date the Scottish
 # Government's modelling gives for the first Scottish infections; see the
 # module docstring. Recomputed by `compare`, which prints it.
-INITIAL_INFECTIONS_THRESHOLD = 63.7
+INITIAL_INFECTIONS_THRESHOLD = 158.3
 SCOTLAND_MODELLED_ARRIVAL = dt.date(2020, 2, 16)
 # Same source: infections already present at Scotland's first confirmed case.
+# The fitted figure now sits ABOVE this range. That is expected and is not
+# treated as a failure: the published number was itself back-calculated from
+# Scottish deaths through an assumed IFR, so agreeing with it would only show
+# that two methods share an assumption. See `compare`, which reports the
+# comparison without asserting it.
 SCOTLAND_MODELLED_INFECTIONS_BY_1_MARCH = (890, 400, 1650)
+
+# The importation-to-wave_one transition. TUNED, and the largest single lever
+# on the counts after the profiles themselves; `compare` prints the
+# sensitivity. Midpoint 10 March: community transmission was established
+# through early March while care homes were largely reached in April, so the
+# window the fit rests on (6-19 March) sits astride the rise.
+TRANSITION_MIDPOINT = dt.date(2020, 3, 10)
+TRANSITION_WIDTH_DAYS = 12.0
+
+# How far back the running sum of daily infections is carried. The curve decays
+# at exp(-growth_rate * days), so 400 days is many multiples of every fitted
+# doubling time and the omitted tail is far below one case.
+INTEGRATION_DAYS = 400
 
 EXPECTED_IGNITIONS = 11
 
@@ -164,12 +231,138 @@ def load_infections_per_death():
                 for row in csv.DictReader(handle)}
 
 
+def read_csv_ignoring_comments(path):
+    """Rows of a CSV whose header is preceded by '#' commentary."""
+    with open(path, newline="") as handle:
+        lines = [line for line in handle if not line.startswith("#")]
+    return list(csv.DictReader(lines))
+
+
+def load_attack_profile():
+    """{phase: {(age_low, age_high, residence): relative_attack}}."""
+    profile = defaultdict(dict)
+    for row in read_csv_ignoring_comments(ATTACK_CSV):
+        profile[row["phase"]][
+            (int(row["age_low"]), int(row["age_high"]), row["residence"])
+        ] = float(row["relative_attack"])
+    for phase, bands in profile.items():
+        community = sorted(band for band in bands if band[2] == "any")
+        if not community:
+            raise ValueError(f"{ATTACK_CSV}: phase {phase} has no community bands")
+        # Disjoint and gapless over 0-120, so every person gets exactly one
+        # weight and the seed budgets built from these bands cannot contest.
+        if community[0][0] != 0 or community[-1][1] != 120:
+            raise ValueError(f"{ATTACK_CSV}: phase {phase} does not span 0-120")
+        for earlier, later in zip(community, community[1:]):
+            if later[0] != earlier[1] + 1:
+                raise ValueError(
+                    f"{ATTACK_CSV}: phase {phase} bands {earlier} and {later} "
+                    "are not contiguous")
+    return dict(profile)
+
+
+def load_headcounts():
+    """[(xlgu, age_low, age_high, residence, people, ifr_realised)]."""
+    rows = []
+    for row in read_csv_ignoring_comments(HEADCOUNT_CSV):
+        rows.append((row["xlgu"], int(row["age_low"]), int(row["age_high"]),
+                     row["residence"], int(row["people"]),
+                     float(row["ifr_realised"])))
+    return rows
+
+
+def attack_weight(profile_phase, age_low, age_high, residence):
+    """This outcome row's relative attack rate under one phase's profile.
+
+    Care home rows take the care_home weight whatever their age span. A
+    community row is keyed on age_low: the outcome rates band no wider than
+    the profile does, so age_low alone places a row in exactly one band.
+    """
+    if residence != "any":
+        for (low, high, where), weight in profile_phase.items():
+            if where == residence:
+                return weight
+        raise ValueError(f"no attack weight for residence {residence!r}")
+    for (low, high, where), weight in profile_phase.items():
+        if where == "any" and low <= age_low <= high:
+            if age_high > high:
+                raise ValueError(
+                    f"outcome band {age_low}-{age_high} straddles attack band "
+                    f"{low}-{high}; the profile must not split an outcome row")
+            return weight
+    raise ValueError(f"no attack weight for ages {age_low}-{age_high}")
+
+
+def effective_ifr_by_phase():
+    """{phase: {xlgu: effective IFR}}, the model's own rates, reweighted.
+
+    sum(people * attack * ifr) / sum(people * attack). The attack level cancels,
+    so only the ratios within a phase carry.
+    """
+    profile = load_attack_profile()
+    headcounts = load_headcounts()
+    result = {}
+    for phase, phase_profile in profile.items():
+        numerator = defaultdict(float)
+        denominator = defaultdict(float)
+        for xlgu, age_low, age_high, residence, people, ifr in headcounts:
+            weight = people * attack_weight(
+                phase_profile, age_low, age_high, residence)
+            numerator[xlgu] += weight * ifr
+            denominator[xlgu] += weight
+        result[phase] = {xlgu: numerator[xlgu] / denominator[xlgu]
+                         for xlgu in numerator}
+    return result
+
+
+def seed_age_bands():
+    """The community bands of the importation profile, low to high."""
+    return sorted(band for band in load_attack_profile()["importation"]
+                  if band[2] == "any")
+
+
+def infection_age_mix(xlgu):
+    """Share of a February Ignition's cases falling in each seed age band.
+
+    The importation profile applied to this XLGU's own demography: an Ignition
+    lands while that phase holds, so the mix that sets the level sets the
+    composition too. Care home residents are counted in their age band and
+    carry the care_home weight, which in the importation phase is ~0.
+    """
+    phase_profile = load_attack_profile()["importation"]
+    bands = seed_age_bands()
+    exposure = {band: 0.0 for band in bands}
+    for row_xlgu, age_low, age_high, residence, people, _ in load_headcounts():
+        if row_xlgu != xlgu:
+            continue
+        weight = people * attack_weight(
+            phase_profile, age_low, age_high, residence)
+        exposure[next(band for band in bands
+                      if band[0] <= age_low <= band[1])] += weight
+    total = sum(exposure.values())
+    return {band: exposure[band] / total for band in bands}
+
+
+def apportion(total, shares):
+    """Split `total` whole cases over `shares` by largest remainder."""
+    exact = {key: total * share for key, share in shares.items()}
+    counts = {key: int(value) for key, value in exact.items()}
+    remainder = total - sum(counts.values())
+    for key in sorted(exact, key=lambda k: (-(exact[k] - counts[k]), k))[:remainder]:
+        counts[key] += 1
+    return counts
+
+
 class DeathCurveFit:
     """Log-linear fit of one XLGU's March daily deaths, and what it implies."""
 
-    def __init__(self, xlgu, deaths_by_date, infections_per_death):
+    def __init__(self, xlgu, deaths_by_date, infections_per_death,
+                 ifr_importation=None, ifr_wave_one=None):
         self.xlgu = xlgu
         self.infections_per_death = infections_per_death
+        # None only on the constant-IFR path `compare` keeps for contrast.
+        self.ifr_importation = ifr_importation
+        self.ifr_wave_one = ifr_wave_one
 
         days = [(ANCHOR_FIRST_DAY + dt.timedelta(offset))
                 for offset in range((ANCHOR_LAST_DAY - ANCHOR_FIRST_DAY).days + 1)]
@@ -206,16 +399,55 @@ class DeathCurveFit:
     def fitted_deaths(self, day):
         return math.exp(self.intercept + self.growth_rate * (day - self.origin_day).days)
 
-    def infections_present(self, day):
-        """Cumulative implied infections acquired by `day`."""
+    def effective_ifr(self, day):
+        """The effective IFR on `day`: importation, rising to wave_one."""
+        if self.ifr_importation is None:
+            return 1.0 / self.infections_per_death
+        exponent = (day - TRANSITION_MIDPOINT).days / TRANSITION_WIDTH_DAYS
+        risen = 1.0 / (1.0 + math.exp(-exponent))
+        return (self.ifr_importation
+                + (self.ifr_wave_one - self.ifr_importation) * risen)
+
+    def infections_on(self, day):
+        """Implied infections acquired on `day` alone."""
         death_day = day + dt.timedelta(INFECTION_TO_DEATH_LAG_DAYS)
-        return (self.fitted_deaths(death_day) * self.infections_per_death
-                / self.growth_rate)
+        return self.fitted_deaths(death_day) / self.effective_ifr(day)
+
+    def infections_present(self, day):
+        """Cumulative implied infections acquired by `day`.
+
+        Summed day by day rather than taken as infections(day) / growth_rate.
+        That closed form integrates the exponential analytically and is only
+        correct while the effective IFR is constant; here it varies, and the
+        variation is the point.
+        """
+        return sum(self.infections_on(day - dt.timedelta(offset))
+                   for offset in range(INTEGRATION_DAYS))
 
     def day_reaching(self, infections):
-        """The day the implied infection curve first carries `infections`."""
-        days_back = math.log(self.infections_present(ANCHOR_FIRST_DAY) / infections)
-        return ANCHOR_FIRST_DAY - dt.timedelta(round(days_back / self.growth_rate))
+        """The whole day on which the curve sits closest to `infections`.
+
+        Bisected, because with a time-varying IFR the cumulative curve is no
+        longer a pure exponential and cannot be inverted in closed form. The
+        bracket is then resolved to the *nearer* of its two days rather than
+        the first day at or above the threshold. Taking the upper day would
+        round the date up every time, and at a three-day doubling time that
+        systematic half-day is a ~10% inflation of every count — an artefact
+        of the estimator that would otherwise be read as evidence.
+        """
+        early, late = dt.date(2019, 12, 1), ANCHOR_LAST_DAY
+        if self.infections_present(early) >= infections:
+            raise ValueError(f"{self.xlgu}: threshold reached before {early}")
+        while (late - early).days > 1:
+            midpoint = early + dt.timedelta((late - early).days // 2)
+            if self.infections_present(midpoint) < infections:
+                early = midpoint
+            else:
+                late = midpoint
+        # Nearest in log space, matching the log-linear rounding this replaces.
+        below = math.log(infections / self.infections_present(early))
+        above = math.log(self.infections_present(late) / infections)
+        return early if below <= above else late
 
 
 def first_death_by_occurrence(deaths_by_date):
@@ -232,14 +464,22 @@ def first_sustained_deaths(deaths_by_date, weekly_total=7):
     return None
 
 
-def build_fits():
+def build_fits(time_varying_ifr=True):
     daily_deaths = load_daily_deaths()
     infections_per_death = load_infections_per_death()
     missing = set(infections_per_death) - set(daily_deaths)
     if missing:
         raise ValueError("no death series for: " + ", ".join(sorted(missing)))
+    phases = effective_ifr_by_phase() if time_varying_ifr else None
+    if phases is not None:
+        missing = set(infections_per_death) - set(phases["importation"])
+        if missing:
+            raise ValueError("no headcounts for: " + ", ".join(sorted(missing)))
     return daily_deaths, {
-        xlgu: DeathCurveFit(xlgu, daily_deaths[xlgu], infections_per_death[xlgu])
+        xlgu: DeathCurveFit(
+            xlgu, daily_deaths[xlgu], infections_per_death[xlgu],
+            phases["importation"][xlgu] if phases else None,
+            phases["wave_one"][xlgu] if phases else None)
         for xlgu in infections_per_death}
 
 
@@ -251,6 +491,7 @@ def ignition(fit, threshold=INITIAL_INFECTIONS_THRESHOLD):
 
 SCHEDULE_COLUMNS = (
     "xlgu", "march_deaths", "infections_per_death", "implied_infections",
+    "ifr_importation", "ifr_wave_one", "ifr_at_ignition",
     "anchor_date", "lag_days", "growth_rate_per_day", "doubling_time_days",
     "fit_r_squared", "fit_non_zero_days", "ignition_date", "ignition_cases",
     "basis")
@@ -261,20 +502,29 @@ SCHEDULE_PREAMBLE = f"""\
 #
 # march_deaths        deaths involving COVID-19 by date of occurrence, March
 #                     2020, source_id = {PRIMARY_SOURCE_ID}.
-# implied_infections  march_deaths * infections_per_death: the infections
-#                     March's deaths imply, not the ignition size.
+# infections_per_death  the OLD flat-attack-rate conversion, carried for
+#                     comparison only. Nothing below is derived from it.
+# implied_infections  march_deaths * infections_per_death, on that same old
+#                     basis. Comparison only.
+# ifr_importation     effective IFR under the importation attack profile, the
+#                     phase an Ignition lands in.
+# ifr_wave_one        effective IFR under the wave_one profile, approached
+#                     through March. Both from data/infection_attack_profile.csv
+#                     over the model's own outcome rates.
+# ifr_at_ignition     the blend actually applied on ignition_date.
 # anchor_date         first day of the anchor month the curve is fitted on.
 # growth_rate_per_day log-linear slope of that XLGU's own March daily deaths,
 #                     fitted on its fit_non_zero_days days carrying a death.
-# ignition_cases      infections present on ignition_date, i.e.
-#                     fitted_deaths(ignition_date + {INFECTION_TO_DEATH_LAG_DAYS}d)
-#                     * infections_per_death / growth_rate_per_day.
+# ignition_cases      infections present on ignition_date: the running sum of
+#                     fitted_deaths(t + {INFECTION_TO_DEATH_LAG_DAYS}d) / effective_ifr(t) to that day.
+#                     Summed, not deaths/growth_rate — that closed form assumes
+#                     a constant IFR.
 # basis               derived, or what was assumed instead. All eleven series
 #                     fit, so all eleven are derived; there is no fallback
 #                     path — see the script docstring.
 #
 # ignition_date is where each XLGU's curve reaches a common threshold of
-# {INITIAL_INFECTIONS_THRESHOLD} infections, rounded to the nearest whole day, which is why the
+# {INITIAL_INFECTIONS_THRESHOLD} infections, bisected to the whole day, which is why the
 # counts sit near but not on it. The threshold is TUNED on Scotland's
 # {SCOTLAND_MODELLED_ARRIVAL} arrival; everything else follows from the fits.
 # The counts are therefore near-identical by construction: the regional
@@ -294,6 +544,9 @@ def schedule_rows():
             "march_deaths": fit.march_deaths,
             "infections_per_death": f"{fit.infections_per_death:.2f}",
             "implied_infections": round(fit.march_deaths * fit.infections_per_death),
+            "ifr_importation": f"{fit.ifr_importation:.6f}",
+            "ifr_wave_one": f"{fit.ifr_wave_one:.6f}",
+            "ifr_at_ignition": f"{fit.effective_ifr(day):.6f}",
             "anchor_date": ANCHOR_FIRST_DAY.isoformat(),
             "lag_days": INFECTION_TO_DEATH_LAG_DAYS,
             "growth_rate_per_day": f"{fit.growth_rate:.4f}",
@@ -320,41 +573,61 @@ def seed_name(xlgu):
         character if character.isalnum() else "_" for character in xlgu.lower())
 
 
+def band_label(band):
+    """A band as the engine parses it. Never "65+": see the module docstring."""
+    return f"{band[0]}-{band[1]}"
+
+
 def render_seeds_block(rows):
     """The `infection_seeds:` block, comments included, as YAML text."""
     _, fits = build_fits()
-    lines = [GENERATED_BEGIN, "# Rerun `build` rather than editing a date or a count.",
-             "infection_seeds:"]
+    bands = seed_age_bands()
+    labels = ", ".join(f'"{band_label(band)}"' for band in bands)
+    lines = [
+        GENERATED_BEGIN,
+        "# Rerun `build` rather than editing a date or a count.",
+        "#",
+        "# Each Ignition splits its cases over the age bands of the importation",
+        "# attack profile, in that XLGU's own proportions — an Ignition lands in",
+        "# February, when that phase holds. The bands are disjoint and cover",
+        "# 0-120, so a unit's budgets cannot contest each other's people.",
+        "infection_seeds:",
+    ]
     for index, row in enumerate(rows):
         fit = fits[row["xlgu"]]
         ignition_day = dt.date.fromisoformat(row["ignition_date"])
         death_day = ignition_day + dt.timedelta(INFECTION_TO_DEATH_LAG_DAYS)
         fitted = fit.fitted_deaths(death_day)
+        counts = apportion(row["ignition_cases"], infection_age_mix(row["xlgu"]))
+        vector = ", ".join(str(counts[band]) for band in bands)
         if index:
             lines.append("")
         lines += [
             f"  # {row['xlgu']}. March deaths {row['march_deaths']:,} by occurrence, "
-            f"involving COVID-19;",
-            f"  # infections_per_death {row['infections_per_death']}; implied March "
-            f"infections {row['implied_infections']:,}. Fitted",
-            f"  # growth {row['growth_rate_per_day']}/day (doubling "
-            f"{row['doubling_time_days']} d, R2 {row['fit_r_squared']}, "
-            f"{row['fit_non_zero_days']} days fitted).",
-            f"  # Lag {INFECTION_TO_DEATH_LAG_DAYS} d: fitted deaths on {death_day} "
-            f"are {fitted:.4f}/day, so infections",
-            f"  # present on {ignition_day} = {fitted:.4f} * "
-            f"{row['infections_per_death']} / {row['growth_rate_per_day']} = "
+            f"involving COVID-19.",
+            f"  # Fitted growth {row['growth_rate_per_day']}/day (doubling "
+            f"{row['doubling_time_days']} d, R2 {row['fit_r_squared']},",
+            f"  # {row['fit_non_zero_days']} days fitted). Lag "
+            f"{INFECTION_TO_DEATH_LAG_DAYS} d: fitted deaths on {death_day} are "
+            f"{fitted:.4f}/day.",
+            f"  # Effective IFR {row['ifr_importation']} at importation rising to "
+            f"{row['ifr_wave_one']} through",
+            f"  # March, {row['ifr_at_ignition']} on the ignition date itself. "
+            f"Infections present on",
+            f"  # {ignition_day}, summed day by day over the rising IFR: "
             f"{row['ignition_cases']}.",
             f"  # Count {row['basis']}; date set by the TUNED "
-            f"{INITIAL_INFECTIONS_THRESHOLD} threshold. Exact: cases land on",
-            "  # people drawn uniformly at random across the XLGU.",
+            f"{INITIAL_INFECTIONS_THRESHOLD} threshold. Exact: each band's",
+            "  # cases land on people of that age drawn uniformly at random "
+            "across the XLGU.",
             f'  - name: "{seed_name(row["xlgu"])}"',
             '    type: "exact"',
             f'    date: "{ignition_day} 08:00"',
             '    geo_level: "XLGU"',
             "    parameters:",
+            f"      age_groups: [{labels}]",
             "      units:",
-            f'        "{row["xlgu"]}": {row["ignition_cases"]}',
+            f'        "{row["xlgu"]}": [{vector}]',
         ]
     lines.append(GENERATED_END)
     return "\n".join(lines) + "\n"
@@ -385,6 +658,7 @@ def command_build(_args):
 
 def command_compare(_args):
     """Print the estimator comparison and the Scotland cross-checks."""
+    global TRANSITION_MIDPOINT, TRANSITION_WIDTH_DAYS
     daily_deaths, fits = build_fits()
 
     threshold = fits["Scotland"].infections_present(SCOTLAND_MODELLED_ARRIVAL)
@@ -424,6 +698,38 @@ def command_compare(_args):
           f"Scottish Government {modelled} ({low}-{high}) — "
           f"{'inside' if low <= fitted <= high else 'OUTSIDE'} the published range. "
           "Independent of the threshold above.")
+    print("  Reported, not asserted. The published figure was itself "
+          "back-calculated from\n  Scottish deaths through an assumed IFR, so "
+          "agreement would show a shared\n  assumption rather than corroborate "
+          "one. See the ifr_ series in the table.")
+
+    # What the two corrections are each worth, on the same fits.
+    _, flat_fits = build_fits(time_varying_ifr=False)
+    flat_total = sum(ignition(flat_fits[xlgu],
+                              flat_fits["Scotland"].infections_present(
+                                  SCOTLAND_MODELLED_ARRIVAL))[1]
+                     for xlgu in flat_fits)
+    varying_total = sum(ignition(fit, threshold)[1] for fit in fits.values())
+    print(f"\nTotal cases: flat constant IFR {flat_total}, rising IFR "
+          f"{varying_total} (x{varying_total / flat_total:.2f}).")
+
+    print(f"\nSensitivity of the total to the TUNED transition, "
+          f"midpoint {TRANSITION_MIDPOINT} width {TRANSITION_WIDTH_DAYS:.0f}d:")
+    base_midpoint, base_width = TRANSITION_MIDPOINT, TRANSITION_WIDTH_DAYS
+    for shift in (-7, 0, 7):
+        row = []
+        for width in (6.0, 12.0, 24.0):
+            TRANSITION_MIDPOINT = base_midpoint + dt.timedelta(shift)
+            TRANSITION_WIDTH_DAYS = width
+            _, moved = build_fits()
+            moved_threshold = moved["Scotland"].infections_present(
+                SCOTLAND_MODELLED_ARRIVAL)
+            row.append(sum(ignition(fit, moved_threshold)[1]
+                           for fit in moved.values()))
+        print(f"  midpoint {base_midpoint + dt.timedelta(shift)}: "
+              + "  ".join(f"width {w:.0f}d {total:5d}"
+                          for w, total in zip((6, 12, 24), row)))
+    TRANSITION_MIDPOINT, TRANSITION_WIDTH_DAYS = base_midpoint, base_width
 
     earliest_english = min(row[0] for row in rows if row[1] in ENGLISH_REGIONS)
     for nation in ("Wales", "Scotland"):
@@ -455,8 +761,9 @@ SEED_ENTRY_PATTERN = re.compile(
     r'    date: "(?P<date>[^"]+)"\n'
     r'    geo_level: "(?P<geo_level>[^"]+)"\n'
     r"    parameters:\n"
+    r"      age_groups: \[(?P<age_groups>[^\]]+)\]\n"
     r"      units:\n"
-    r'        "(?P<unit>[^"]+)": (?P<cases>\d+)$',
+    r'        "(?P<unit>[^"]+)": \[(?P<cases>[\d, ]+)\]$',
     re.MULTILINE)
 
 
@@ -485,7 +792,10 @@ def parse_seeds_block(block):
             f"{SEEDS_YAML}: {declared} seed entries declared but only "
             f"{len(entries)} match the generated shape")
     for entry in entries:
-        entry["cases"] = int(entry["cases"])
+        entry["band_cases"] = [int(value) for value in entry["cases"].split(",")]
+        entry["cases"] = sum(entry["band_cases"])
+        entry["bands"] = [label.strip().strip('"')
+                          for label in entry["age_groups"].split(",")]
         entry["day"] = dt.date.fromisoformat(entry["date"].split()[0])
     return entries
 
@@ -557,8 +867,24 @@ def command_check(_args):
     report(failures, not outside,
            f"Ignition outside {SEEDING_FIRST_DAY}..{SEEDING_LAST_DAY}: "
            + ", ".join(outside))
-    report(failures, "age_groups" not in committed_block,
-           "an Ignition carries age_groups; see the plan's shortfall decision")
+    # age_groups is now required, and the bands must be the profile's own,
+    # in order, spelled as ranges. The plan banned age_groups to stay clear of
+    # the contested-budget path, which needs OVERLAPPING groups; these are
+    # disjoint and gapless, so each budget owns its people outright.
+    expected_bands = [band_label(band) for band in seed_age_bands()]
+    wrong_bands = [entry["unit"] for entry in entries
+                   if entry["bands"] != expected_bands]
+    report(failures, not wrong_bands,
+           "age bands are not the importation profile's, in order: "
+           + ", ".join(wrong_bands))
+    report(failures, "+" not in committed_block.split("infection_seeds:")[-1],
+           'an age band is spelled with "+"; parseCriterion reads a range only '
+           "on an interior '-' and would silently match nobody")
+    short_vector = [entry["unit"] for entry in entries
+                    if len(entry["band_cases"]) != len(expected_bands)]
+    report(failures, not short_vector,
+           "per-group case list length does not match the declared bands: "
+           + ", ".join(short_vector))
     wrong_type = [entry["unit"] for entry in entries
                   if entry["type"] != "exact" or entry["geo_level"] != "XLGU"]
     report(failures, not wrong_type,

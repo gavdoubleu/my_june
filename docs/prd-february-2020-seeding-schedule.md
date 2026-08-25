@@ -161,14 +161,27 @@ of eleven numbers — cheap, but only if nothing downstream has been tuned
 against the interim values.
 
 **Attack rate is assumed flat across ages, and this biases the result one
-way.** A population-weighted IFR loads the oldest bands far more heavily than
+way.** ~~A population-weighted IFR loads the oldest bands far more heavily than
 the real early wave did — the importations were ski returnees and business
 travellers, and the epidemic reached care homes weeks later. The GB-wide
 figure of ~1.6% accordingly sits above the ~0.5-1.0% usually quoted for
 wild-type 2020. The consequence is a conservative IFR, hence a low estimate of
 infections, hence under-seeding. It is one-directional and the calibration
 loop absorbs it; an age profile for early infections was considered and
-rejected as inventing precision the method cannot use.
+rejected as inventing precision the method cannot use.~~
+
+**Resolved 2026-08-26 by [ADR 0003](adr/0003-seed-infections-are-converted-through-a-time-varying-attack-weighted-ifr.md).**
+An age profile was adopted after all, in `data/infection_attack_profile.csv`.
+Two corrections to the reasoning above are worth keeping:
+
+- The GB-wide figure is **1.291%**, not ~1.6%; that number predates the
+  outcome-rates rebuild in `f061a8c`.
+- The bias is not mainly in the *level*. A realistic whole-wave profile moves
+  the effective IFR only 7%, because the elderly community deficit and the
+  care-home excess nearly cancel. It is in the IFR not being *constant* across
+  the fitted window, which the closed form could not express at all. That is
+  worth ×2.4, and it is the reason the deferral to the calibration loop was
+  the wrong call: the loop was being handed a factor of two, not a trim.
 
 **Ignition dates are anchored to estimated arrival, not confirmation.**
 Scotland confirmed its first case on 1 March, but Scottish Government

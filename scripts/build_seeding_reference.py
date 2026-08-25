@@ -1,11 +1,19 @@
 """Derive the reference tables behind the February-2020 seeding schedule.
 
 Reads the GB world file and the COVID-19 infection outcome rates, and writes
-three CSVs under data/:
+four CSVs under data/:
 
   gb_world_demography_by_xlgu.csv        age x sex headcount per XLGU
   infection_fatality_by_age_sex.csv      nominal vs realised fatal probability
   infection_fatality_by_xlgu.csv         per-XLGU effective IFR and its inverse
+  xlgu_outcome_row_headcount.csv         people per XLGU x outcome rates row
+
+The fourth table is the joint distribution the other three summarise away, and
+it exists so that reweighting the IFR by an attack-rate profile needs no world
+file. `infection_fatality_by_xlgu.csv` weights each XLGU's rows by headcount
+alone, which asserts a flat attack rate across age and residence; carrying
+counts[xlgu, row] lets a consumer apply any profile over the same key. See
+data/infection_attack_profile.csv.
 
 "Nominal" is the sum of the three fatal columns in the outcome rates CSV.
 "Realised" is what the engine actually samples: Infection::computeTrajectoryRates
@@ -150,7 +158,24 @@ def main():
                              f"{over_70_by_xlgu[position] / population:.5f}",
                              f"{nom:.6f}", f"{rea:.6f}", f"{1.0 / rea:.2f}"])
 
-    print(f"wrote 3 CSVs to {OUT_DIR}")
+    # counts[xlgu, row], long. The outcome rows are identified by their whole
+    # key, residence and XLGU included, because age and sex alone do not
+    # separate them — that collision is what the rewrite removed.
+    with open(OUT_DIR / "xlgu_outcome_row_headcount.csv", "w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["xlgu", "age_low", "age_high", "sex", "residence",
+                         "rates_row_xlgu", "people", "ifr_realised"])
+        for position, unit_id in enumerate(xlgu_ids):
+            for index, row in enumerate(rows):
+                people_here = int(counts[position, index])
+                if not people_here:
+                    continue
+                writer.writerow([
+                    people.xlgu_name_of[unit_id], row.age_low, row.age_high,
+                    row.sex, row.venue_type or "any", row.xlgu or "any",
+                    people_here, f"{realised[index]:.8f}"])
+
+    print(f"wrote 4 CSVs to {OUT_DIR}")
 
 
 if __name__ == "__main__":

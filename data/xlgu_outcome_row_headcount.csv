@@ -1,0 +1,441 @@
+xlgu,age_low,age_high,sex,residence,rates_row_xlgu,people,ifr_realised
+London,65,120,male,care_home,any,7486,0.30287761
+London,65,120,female,care_home,any,13993,0.20191841
+London,0,4,male,any,any,269623,0.00013599
+London,0,4,female,any,any,259135,0.00009066
+London,5,9,male,any,any,271562,0.00015114
+London,5,9,female,any,any,260021,0.00010076
+London,10,14,male,any,any,273645,0.00004534
+London,10,14,female,any,any,261686,0.00003022
+London,15,19,male,any,any,249036,0.00001511
+London,15,19,female,any,any,240341,0.00001007
+London,20,24,male,any,any,284750,0.00003019
+London,20,24,female,any,any,304586,0.00002012
+London,25,29,male,any,any,374277,0.00019666
+London,25,29,female,any,any,412307,0.00013111
+London,30,34,male,any,any,385689,0.00030367
+London,30,34,female,any,any,422381,0.00020245
+London,35,39,male,any,any,353027,0.00047170
+London,35,39,female,any,any,382755,0.00031447
+London,40,44,male,any,any,324023,0.00086661
+London,40,44,female,any,any,343121,0.00057774
+London,45,49,male,any,any,292774,0.00161298
+London,45,49,female,any,any,301092,0.00107532
+London,50,54,male,any,any,280006,0.00251317
+London,50,54,female,any,any,293897,0.00167544
+London,55,59,male,any,any,247664,0.00504302
+London,55,59,female,any,any,263890,0.00336202
+London,60,64,male,any,any,196801,0.01431689
+London,60,64,female,any,any,207636,0.00954459
+London,65,69,male,any,any,144887,0.02054635
+London,65,69,female,any,any,159716,0.01369757
+London,70,74,male,any,any,123607,0.05148482
+London,70,74,female,any,any,143757,0.03432322
+London,75,79,male,any,any,82714,0.10416896
+London,75,79,female,any,any,104276,0.06944598
+London,80,84,male,any,any,58246,0.11854458
+London,80,84,female,any,any,78563,0.07902972
+London,85,89,male,any,any,30078,0.12048532
+London,85,89,female,any,any,49316,0.08032355
+London,90,120,male,any,any,17453,0.12447095
+London,90,120,female,any,any,28887,0.08298064
+North West,65,120,male,care_home,any,13987,0.30287761
+North West,65,120,female,care_home,any,25906,0.20191841
+North West,0,4,male,any,any,208846,0.00013599
+North West,0,4,female,any,any,198994,0.00009066
+North West,5,9,male,any,any,227586,0.00015114
+North West,5,9,female,any,any,217440,0.00010076
+North West,10,14,male,any,any,232260,0.00004534
+North West,10,14,female,any,any,219963,0.00003022
+North West,15,19,male,any,any,219832,0.00001511
+North West,15,19,female,any,any,211126,0.00001007
+North West,20,24,male,any,any,226120,0.00003019
+North West,20,24,female,any,any,227478,0.00002012
+North West,25,29,male,any,any,233723,0.00019666
+North West,25,29,female,any,any,243153,0.00013111
+North West,30,34,male,any,any,245137,0.00030367
+North West,30,34,female,any,any,260916,0.00020245
+North West,35,39,male,any,any,236850,0.00047170
+North West,35,39,female,any,any,248623,0.00031447
+North West,40,44,male,any,any,218702,0.00086661
+North West,40,44,female,any,any,226060,0.00057774
+North West,45,49,male,any,any,227087,0.00161298
+North West,45,49,female,any,any,231476,0.00107532
+North West,50,54,male,any,any,254470,0.00251317
+North West,50,54,female,any,any,259239,0.00167544
+North West,55,59,male,any,any,252938,0.00504302
+North West,55,59,female,any,any,259913,0.00336202
+North West,60,64,male,any,any,219120,0.01431689
+North West,60,64,female,any,any,224674,0.00954459
+North West,65,69,male,any,any,182949,0.02054635
+North West,65,69,female,any,any,190527,0.01369757
+North West,70,74,male,any,any,180558,0.05148482
+North West,70,74,female,any,any,195767,0.03432322
+North West,75,79,male,any,any,123207,0.10416896
+North West,75,79,female,any,any,141741,0.06944598
+North West,80,84,male,any,any,80130,0.11854458
+North West,80,84,female,any,any,102820,0.07902972
+North West,85,89,male,any,any,37103,0.12048532
+North West,85,89,female,any,any,60288,0.08032355
+North West,90,120,male,any,any,19696,0.12447095
+North West,90,120,female,any,any,31650,0.08298064
+Yorkshire and The Humber,65,120,male,care_home,any,9369,0.30287761
+Yorkshire and The Humber,65,120,female,care_home,any,18389,0.20191841
+Yorkshire and The Humber,0,4,male,any,any,152774,0.00013599
+Yorkshire and The Humber,0,4,female,any,any,145795,0.00009066
+Yorkshire and The Humber,5,9,male,any,any,166593,0.00015114
+Yorkshire and The Humber,5,9,female,any,any,159548,0.00010076
+Yorkshire and The Humber,10,14,male,any,any,170499,0.00004534
+Yorkshire and The Humber,10,14,female,any,any,162120,0.00003022
+Yorkshire and The Humber,15,19,male,any,any,165367,0.00001511
+Yorkshire and The Humber,15,19,female,any,any,157592,0.00001007
+Yorkshire and The Humber,20,24,male,any,any,172958,0.00003019
+Yorkshire and The Humber,20,24,female,any,any,174769,0.00002012
+Yorkshire and The Humber,25,29,male,any,any,172513,0.00019666
+Yorkshire and The Humber,25,29,female,any,any,178280,0.00013111
+Yorkshire and The Humber,30,34,male,any,any,177672,0.00030367
+Yorkshire and The Humber,30,34,female,any,any,189764,0.00020245
+Yorkshire and The Humber,35,39,male,any,any,170950,0.00047170
+Yorkshire and The Humber,35,39,female,any,any,178736,0.00031447
+Yorkshire and The Humber,40,44,male,any,any,159627,0.00086661
+Yorkshire and The Humber,40,44,female,any,any,164128,0.00057774
+Yorkshire and The Humber,45,49,male,any,any,167218,0.00161298
+Yorkshire and The Humber,45,49,female,any,any,170842,0.00107532
+Yorkshire and The Humber,50,54,male,any,any,187736,0.00251317
+Yorkshire and The Humber,50,54,female,any,any,192818,0.00167544
+Yorkshire and The Humber,55,59,male,any,any,184393,0.00504302
+Yorkshire and The Humber,55,59,female,any,any,189382,0.00336202
+Yorkshire and The Humber,60,64,male,any,any,161361,0.01431689
+Yorkshire and The Humber,60,64,female,any,any,166069,0.00954459
+Yorkshire and The Humber,65,69,male,any,any,136881,0.02054635
+Yorkshire and The Humber,65,69,female,any,any,142173,0.01369757
+Yorkshire and The Humber,70,74,male,any,any,135221,0.05148482
+Yorkshire and The Humber,70,74,female,any,any,146827,0.03432322
+Yorkshire and The Humber,75,79,male,any,any,92381,0.10416896
+Yorkshire and The Humber,75,79,female,any,any,105668,0.06944598
+Yorkshire and The Humber,80,84,male,any,any,60524,0.11854458
+Yorkshire and The Humber,80,84,female,any,any,77292,0.07902972
+Yorkshire and The Humber,85,89,male,any,any,29214,0.12048532
+Yorkshire and The Humber,85,89,female,any,any,46635,0.08032355
+Yorkshire and The Humber,90,120,male,any,any,15345,0.12447095
+Yorkshire and The Humber,90,120,female,any,any,25083,0.08298064
+North East,65,120,male,care_home,any,5648,0.30287761
+North East,65,120,female,care_home,any,10696,0.20191841
+North East,0,4,male,any,any,68792,0.00013599
+North East,0,4,female,any,any,65540,0.00009066
+North East,5,9,male,any,any,77410,0.00015114
+North East,5,9,female,any,any,73036,0.00010076
+North East,10,14,male,any,any,79064,0.00004534
+North East,10,14,female,any,any,75243,0.00003022
+North East,15,19,male,any,any,76601,0.00001511
+North East,15,19,female,any,any,73509,0.00001007
+North East,20,24,male,any,any,82418,0.00003019
+North East,20,24,female,any,any,80602,0.00002012
+North East,25,29,male,any,any,78808,0.00019666
+North East,25,29,female,any,any,81925,0.00013111
+North East,30,34,male,any,any,80913,0.00030367
+North East,30,34,female,any,any,87002,0.00020245
+North East,35,39,male,any,any,79363,0.00047170
+North East,35,39,female,any,any,84043,0.00031447
+North East,40,44,male,any,any,74348,0.00086661
+North East,40,44,female,any,any,77811,0.00057774
+North East,45,49,male,any,any,77862,0.00161298
+North East,45,49,female,any,any,81292,0.00107532
+North East,50,54,male,any,any,89663,0.00251317
+North East,50,54,female,any,any,93747,0.00167544
+North East,55,59,male,any,any,94086,0.00504302
+North East,55,59,female,any,any,98204,0.00336202
+North East,60,64,male,any,any,85715,0.01431689
+North East,60,64,female,any,any,89620,0.00954459
+North East,65,69,male,any,any,73694,0.02054635
+North East,65,69,female,any,any,77025,0.01369757
+North East,70,74,male,any,any,70378,0.05148482
+North East,70,74,female,any,any,76611,0.03432322
+North East,75,79,male,any,any,46461,0.10416896
+North East,75,79,female,any,any,52931,0.06944598
+North East,80,84,male,any,any,30561,0.11854458
+North East,80,84,female,any,any,39753,0.07902972
+North East,85,89,male,any,any,14358,0.12048532
+North East,85,89,female,any,any,23197,0.08032355
+North East,90,120,male,any,any,7516,0.12447095
+North East,90,120,female,any,any,11914,0.08298064
+West Midlands,65,120,male,care_home,any,9873,0.30287761
+West Midlands,65,120,female,care_home,any,18918,0.20191841
+West Midlands,0,4,male,any,any,171350,0.00013599
+West Midlands,0,4,female,any,any,164161,0.00009066
+West Midlands,5,9,male,any,any,188867,0.00015114
+West Midlands,5,9,female,any,any,179564,0.00010076
+West Midlands,10,14,male,any,any,191914,0.00004534
+West Midlands,10,14,female,any,any,182467,0.00003022
+West Midlands,15,19,male,any,any,183744,0.00001511
+West Midlands,15,19,female,any,any,173827,0.00001007
+West Midlands,20,24,male,any,any,184610,0.00003019
+West Midlands,20,24,female,any,any,178802,0.00002012
+West Midlands,25,29,male,any,any,183752,0.00019666
+West Midlands,25,29,female,any,any,189135,0.00013111
+West Midlands,30,34,male,any,any,193691,0.00030367
+West Midlands,30,34,female,any,any,206243,0.00020245
+West Midlands,35,39,male,any,any,186083,0.00047170
+West Midlands,35,39,female,any,any,196995,0.00031447
+West Midlands,40,44,male,any,any,176800,0.00086661
+West Midlands,40,44,female,any,any,183633,0.00057774
+West Midlands,45,49,male,any,any,184299,0.00161298
+West Midlands,45,49,female,any,any,185977,0.00107532
+West Midlands,50,54,male,any,any,205335,0.00251317
+West Midlands,50,54,female,any,any,207548,0.00167544
+West Midlands,55,59,male,any,any,195254,0.00504302
+West Midlands,55,59,female,any,any,200148,0.00336202
+West Midlands,60,64,male,any,any,168327,0.01431689
+West Midlands,60,64,female,any,any,171156,0.00954459
+West Midlands,65,69,male,any,any,142707,0.02054635
+West Midlands,65,69,female,any,any,149527,0.01369757
+West Midlands,70,74,male,any,any,139807,0.05148482
+West Midlands,70,74,female,any,any,151841,0.03432322
+West Midlands,75,79,male,any,any,103636,0.10416896
+West Midlands,75,79,female,any,any,118588,0.06944598
+West Midlands,80,84,male,any,any,67346,0.11854458
+West Midlands,80,84,female,any,any,84491,0.07902972
+West Midlands,85,89,male,any,any,32573,0.12048532
+West Midlands,85,89,female,any,any,51485,0.08032355
+West Midlands,90,120,male,any,any,17605,0.12447095
+West Midlands,90,120,female,any,any,28792,0.08298064
+East Midlands,65,120,male,care_home,any,8685,0.30287761
+East Midlands,65,120,female,care_home,any,16085,0.20191841
+East Midlands,0,4,male,any,any,130110,0.00013599
+East Midlands,0,4,female,any,any,123042,0.00009066
+East Midlands,5,9,male,any,any,144670,0.00015114
+East Midlands,5,9,female,any,any,138779,0.00010076
+East Midlands,10,14,male,any,any,148782,0.00004534
+East Midlands,10,14,female,any,any,141629,0.00003022
+East Midlands,15,19,male,any,any,147401,0.00001511
+East Midlands,15,19,female,any,any,139922,0.00001007
+East Midlands,20,24,male,any,any,155072,0.00003019
+East Midlands,20,24,female,any,any,151362,0.00002012
+East Midlands,25,29,male,any,any,149198,0.00019666
+East Midlands,25,29,female,any,any,151991,0.00013111
+East Midlands,30,34,male,any,any,155323,0.00030367
+East Midlands,30,34,female,any,any,163687,0.00020245
+East Midlands,35,39,male,any,any,150496,0.00047170
+East Midlands,35,39,female,any,any,157608,0.00031447
+East Midlands,40,44,male,any,any,143957,0.00086661
+East Midlands,40,44,female,any,any,148349,0.00057774
+East Midlands,45,49,male,any,any,152224,0.00161298
+East Midlands,45,49,female,any,any,156231,0.00107532
+East Midlands,50,54,male,any,any,171237,0.00251317
+East Midlands,50,54,female,any,any,175285,0.00167544
+East Midlands,55,59,male,any,any,167705,0.00504302
+East Midlands,55,59,female,any,any,172288,0.00336202
+East Midlands,60,64,male,any,any,144663,0.01431689
+East Midlands,60,64,female,any,any,147591,0.00954459
+East Midlands,65,69,male,any,any,122825,0.02054635
+East Midlands,65,69,female,any,any,129542,0.01369757
+East Midlands,70,74,male,any,any,124745,0.05148482
+East Midlands,70,74,female,any,any,134230,0.03432322
+East Midlands,75,79,male,any,any,88671,0.10416896
+East Midlands,75,79,female,any,any,99296,0.06944598
+East Midlands,80,84,male,any,any,55321,0.11854458
+East Midlands,80,84,female,any,any,67995,0.07902972
+East Midlands,85,89,male,any,any,26459,0.12048532
+East Midlands,85,89,female,any,any,40856,0.08032355
+East Midlands,90,120,male,any,any,14630,0.12447095
+East Midlands,90,120,female,any,any,22516,0.08298064
+South West,65,120,male,care_home,any,11757,0.30287761
+South West,65,120,female,care_home,any,21851,0.20191841
+South West,0,4,male,any,any,141006,0.00013599
+South West,0,4,female,any,any,133644,0.00009066
+South West,5,9,male,any,any,159404,0.00015114
+South West,5,9,female,any,any,151608,0.00010076
+South West,10,14,male,any,any,163168,0.00004534
+South West,10,14,female,any,any,156377,0.00003022
+South West,15,19,male,any,any,160960,0.00001511
+South West,15,19,female,any,any,152794,0.00001007
+South West,20,24,male,any,any,169397,0.00003019
+South West,20,24,female,any,any,162617,0.00002012
+South West,25,29,male,any,any,165369,0.00019666
+South West,25,29,female,any,any,166755,0.00013111
+South West,30,34,male,any,any,173687,0.00030367
+South West,30,34,female,any,any,182232,0.00020245
+South West,35,39,male,any,any,168924,0.00047170
+South West,35,39,female,any,any,175035,0.00031447
+South West,40,44,male,any,any,161695,0.00086661
+South West,40,44,female,any,any,167699,0.00057774
+South West,45,49,male,any,any,170885,0.00161298
+South West,45,49,female,any,any,178333,0.00107532
+South West,50,54,male,any,any,194016,0.00251317
+South West,50,54,female,any,any,203050,0.00167544
+South West,55,59,male,any,any,199037,0.00504302
+South West,55,59,female,any,any,207778,0.00336202
+South West,60,64,male,any,any,176557,0.01431689
+South West,60,64,female,any,any,185027,0.00954459
+South West,65,69,male,any,any,154996,0.02054635
+South West,65,69,female,any,any,167084,0.01369757
+South West,70,74,male,any,any,162966,0.05148482
+South West,70,74,female,any,any,177490,0.03432322
+South West,75,79,male,any,any,118855,0.10416896
+South West,75,79,female,any,any,133926,0.06944598
+South West,80,84,male,any,any,75980,0.11854458
+South West,80,84,female,any,any,92957,0.07902972
+South West,85,89,male,any,any,38257,0.12048532
+South West,85,89,female,any,any,58970,0.08032355
+South West,90,120,male,any,any,22735,0.12447095
+South West,90,120,female,any,any,35807,0.08298064
+East of England,65,120,male,care_home,any,10266,0.30287761
+East of England,65,120,female,care_home,any,20417,0.20191841
+East of England,0,4,male,any,any,179224,0.00013599
+East of England,0,4,female,any,any,169992,0.00009066
+East of England,5,9,male,any,any,194554,0.00015114
+East of England,5,9,female,any,any,185856,0.00010076
+East of England,10,14,male,any,any,197474,0.00004534
+East of England,10,14,female,any,any,187456,0.00003022
+East of England,15,19,male,any,any,177341,0.00001511
+East of England,15,19,female,any,any,165671,0.00001007
+East of England,20,24,male,any,any,175105,0.00003019
+East of England,20,24,female,any,any,167299,0.00002012
+East of England,25,29,male,any,any,190894,0.00019666
+East of England,25,29,female,any,any,196806,0.00013111
+East of England,30,34,male,any,any,205289,0.00030367
+East of England,30,34,female,any,any,219412,0.00020245
+East of England,35,39,male,any,any,202217,0.00047170
+East of England,35,39,female,any,any,215582,0.00031447
+East of England,40,44,male,any,any,199357,0.00086661
+East of England,40,44,female,any,any,206513,0.00057774
+East of England,45,49,male,any,any,202488,0.00161298
+East of England,45,49,female,any,any,208330,0.00107532
+East of England,50,54,male,any,any,218004,0.00251317
+East of England,50,54,female,any,any,224904,0.00167544
+East of England,55,59,male,any,any,212729,0.00504302
+East of England,55,59,female,any,any,219803,0.00336202
+East of England,60,64,male,any,any,182635,0.01431689
+East of England,60,64,female,any,any,186934,0.00954459
+East of England,65,69,male,any,any,152750,0.02054635
+East of England,65,69,female,any,any,164898,0.01369757
+East of England,70,74,male,any,any,158422,0.05148482
+East of England,70,74,female,any,any,175365,0.03432322
+East of England,75,79,male,any,any,114205,0.10416896
+East of England,75,79,female,any,any,129421,0.06944598
+East of England,80,84,male,any,any,74339,0.11854458
+East of England,80,84,female,any,any,91914,0.07902972
+East of England,85,89,male,any,any,37865,0.12048532
+East of England,85,89,female,any,any,57999,0.08032355
+East of England,90,120,male,any,any,21697,0.12447095
+East of England,90,120,female,any,any,33739,0.08298064
+South East,65,120,male,care_home,any,17174,0.30287761
+South East,65,120,female,care_home,any,33000,0.20191841
+South East,0,4,male,any,any,254215,0.00013599
+South East,0,4,female,any,any,241359,0.00009066
+South East,5,9,male,any,any,283317,0.00015114
+South East,5,9,female,any,any,268897,0.00010076
+South East,10,14,male,any,any,291987,0.00004534
+South East,10,14,female,any,any,277105,0.00003022
+South East,15,19,male,any,any,270643,0.00001511
+South East,15,19,female,any,any,253502,0.00001007
+South East,20,24,male,any,any,262420,0.00003019
+South East,20,24,female,any,any,254096,0.00002012
+South East,25,29,male,any,any,269131,0.00019666
+South East,25,29,female,any,any,277006,0.00013111
+South East,30,34,male,any,any,290631,0.00030367
+South East,30,34,female,any,any,312891,0.00020245
+South East,35,39,male,any,any,293882,0.00047170
+South East,35,39,female,any,any,313877,0.00031447
+South East,40,44,male,any,any,294956,0.00086661
+South East,40,44,female,any,any,309480,0.00057774
+South East,45,49,male,any,any,302420,0.00161298
+South East,45,49,female,any,any,312173,0.00107532
+South East,50,54,male,any,any,322618,0.00251317
+South East,50,54,female,any,any,334546,0.00167544
+South East,55,59,male,any,any,315838,0.00504302
+South East,55,59,female,any,any,325321,0.00336202
+South East,60,64,male,any,any,267229,0.01431689
+South East,60,64,female,any,any,275222,0.00954459
+South East,65,69,male,any,any,221999,0.02054635
+South East,65,69,female,any,any,237950,0.01369757
+South East,70,74,male,any,any,225587,0.05148482
+South East,70,74,female,any,any,252429,0.03432322
+South East,75,79,male,any,any,163159,0.10416896
+South East,75,79,female,any,any,189342,0.06944598
+South East,80,84,male,any,any,106687,0.11854458
+South East,80,84,female,any,any,134848,0.07902972
+South East,85,89,male,any,any,54151,0.12048532
+South East,85,89,female,any,any,85303,0.08032355
+South East,90,120,male,any,any,32013,0.12447095
+South East,90,120,female,any,any,51009,0.08298064
+Wales,65,120,male,care_home,any,5226,0.30287761
+Wales,65,120,female,care_home,any,10122,0.20191841
+Wales,0,4,male,any,any,79394,0.00013599
+Wales,0,4,female,any,any,75686,0.00009066
+Wales,5,9,male,any,any,89920,0.00015114
+Wales,5,9,female,any,any,86022,0.00010076
+Wales,10,14,male,any,any,93676,0.00004534
+Wales,10,14,female,any,any,88992,0.00003022
+Wales,15,19,male,any,any,90622,0.00001511
+Wales,15,19,female,any,any,85223,0.00001007
+Wales,20,24,male,any,any,95908,0.00003019
+Wales,20,24,female,any,any,91775,0.00002012
+Wales,25,29,male,any,any,91946,0.00019666
+Wales,25,29,female,any,any,94457,0.00013111
+Wales,30,34,male,any,any,95367,0.00030367
+Wales,30,34,female,any,any,100773,0.00020245
+Wales,35,39,male,any,any,90322,0.00047170
+Wales,35,39,female,any,any,95951,0.00031447
+Wales,40,44,male,any,any,85873,0.00086661
+Wales,40,44,female,any,any,89491,0.00057774
+Wales,45,49,male,any,any,90877,0.00161298
+Wales,45,49,female,any,any,95209,0.00107532
+Wales,50,54,male,any,any,104609,0.00251317
+Wales,50,54,female,any,any,111025,0.00167544
+Wales,55,59,male,any,any,108659,0.00504302
+Wales,55,59,female,any,any,114070,0.00336202
+Wales,60,64,male,any,any,97646,0.01431689
+Wales,60,64,female,any,any,101968,0.00954459
+Wales,65,69,male,any,any,85865,0.02054635
+Wales,65,69,female,any,any,90835,0.01369757
+Wales,70,74,male,any,any,87237,0.05148482
+Wales,70,74,female,any,any,92978,0.03432322
+Wales,75,79,male,any,any,60692,0.10416896
+Wales,75,79,female,any,any,68823,0.06944598
+Wales,80,84,male,any,any,38431,0.11854458
+Wales,80,84,female,any,any,47888,0.07902972
+Wales,85,89,male,any,any,18345,0.12048532
+Wales,85,89,female,any,any,29052,0.08032355
+Wales,90,120,male,any,any,10101,0.12447095
+Wales,90,120,female,any,any,16280,0.08298064
+Scotland,65,120,male,care_home,Scotland,9697,0.30287761
+Scotland,65,120,female,care_home,Scotland,19193,0.20191841
+Scotland,0,4,male,any,any,127846,0.00013599
+Scotland,0,4,female,any,any,120658,0.00009066
+Scotland,5,9,male,any,any,144798,0.00015114
+Scotland,5,9,female,any,any,137133,0.00010076
+Scotland,10,14,male,any,any,154209,0.00004534
+Scotland,10,14,female,any,any,147515,0.00003022
+Scotland,15,19,male,any,any,152840,0.00001511
+Scotland,15,19,female,any,any,147049,0.00001007
+Scotland,20,24,male,any,any,168819,0.00003019
+Scotland,20,24,female,any,any,172713,0.00002012
+Scotland,25,29,male,any,any,165657,0.00019666
+Scotland,25,29,female,any,any,172033,0.00013111
+Scotland,30,34,male,any,any,173672,0.00030367
+Scotland,30,34,female,any,any,183232,0.00020245
+Scotland,35,39,male,any,any,168284,0.00047170
+Scotland,35,39,female,any,any,178021,0.00031447
+Scotland,40,44,male,any,any,162727,0.00086661
+Scotland,40,44,female,any,any,171358,0.00057774
+Scotland,45,49,male,any,any,160053,0.00161298
+Scotland,45,49,female,any,any,169038,0.00107532
+Scotland,50,54,male,any,any,188988,0.00251317
+Scotland,50,54,female,any,any,202405,0.00167544
+Scotland,55,59,male,any,any,198155,0.00504302
+Scotland,55,59,female,any,any,210437,0.00336202
+Scotland,60,64,male,any,any,180536,0.01431689
+Scotland,60,64,female,any,any,191119,0.00954459
+Scotland,65,69,male,any,any,151851,0.02054635
+Scotland,65,69,female,any,any,162492,0.01369757
+Scotland,70,74,male,any,any,134433,0.05148482
+Scotland,70,74,female,any,any,148486,0.03432322
+Scotland,75,79,male,any,any,98839,0.10416896
+Scotland,75,79,female,any,any,116345,0.06944598
+Scotland,80,84,male,any,any,58302,0.11854458
+Scotland,80,84,female,any,any,78020,0.07902972
+Scotland,85,89,male,any,any,28217,0.12048532
+Scotland,85,89,female,any,any,46762,0.08032355
+Scotland,90,120,male,any,any,14276,0.12447095
+Scotland,90,120,female,any,any,23554,0.08298064

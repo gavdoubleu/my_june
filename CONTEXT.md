@@ -98,13 +98,19 @@ face coverings, the "1m+" rule) that the engine has no vocabulary to express.
 ### Ignition
 
 The single seeding event that starts the epidemic in one XLGU: a date and a
-number of cases, placed in households. There are eleven, one per XLGU, all
-within February 2020, and nothing is seeded after them. The eleven are
+number of cases, split across eight age bands. There are eleven, one per XLGU,
+all within February 2020, and nothing is seeded after them. The eleven are
 committed at `data/ignition_schedule.csv` — one row per XLGU carrying the
-March deaths it was sized from, the fitted growth rate, the date and the count
-— and written into `configs/config_2020_covid/infection_seeds.yaml` from there
-by `scripts/build_ignition_schedule.py`. Neither is hand-edited; the script's
+March deaths it was sized from, the fitted growth rate, the two phase IFRs,
+the date and the count — and written into
+`configs/config_2020_covid/infection_seeds.yaml` from there by
+`scripts/build_ignition_schedule.py`. Neither is hand-edited; the script's
 `check` mode fails if either is.
+
+The age split is the importation [Attack profile](#attack-profile) applied to
+the XLGU's own demography, so an Ignition is young-weighted: 72% of its cases
+fall between 15 and 55, and 1.8% above 75. The bands are
+disjoint and gapless, which is what makes them safe as separate seed budgets.
 
 An Ignition is an **initial condition, not a target**. It is sized from the
 deaths that followed it, but it is not expected to reproduce them on its own —
@@ -113,11 +119,10 @@ infection curve would overshoot without bound. What closes the gap between an
 Ignition and the observed epidemic is transmissibility, not case counts.
 
 Distinct from the **effective IFR** of an XLGU, which converts between the two.
-It is population-weighted over that XLGU's own age and sex structure, so it
-varies almost two-fold across Great Britain — London's is the lowest, because
-London is the youngest. Its inverse, *infections per death*, is the number an
-Ignition is actually computed with, and both are committed at
-`data/infection_fatality_by_xlgu.csv`.
+See [Effective IFR](#effective-ifr): it is *attack-weighted* and varies over
+the seeding window, and the population-weighted `infections_per_death` in
+`data/infection_fatality_by_xlgu.csv` is no longer what an Ignition is sized
+with. That column survives in `ignition_schedule.csv` for comparison only.
 
 The word carries the claim that arrival was a discrete event at a discrete
 place and time. That is a simplification of continuous importation through
@@ -362,9 +367,45 @@ residents of median age 85 — 11.6% of the 85-94 population and 13.2% of the
 precede the general rows they would otherwise be shadowed by.
 
 Distinct from the **effective IFR** an [Ignition](#ignition) is sized from —
-that is the sum of the three `_ifr` columns, population-weighted by age and
-sex, which the outcome rate table determines but does not itself carry as a
-column.
+see [Effective IFR](#effective-ifr) — which the outcome rate table determines
+but does not itself carry as a column.
+
+### Attack profile
+
+The relative rate at which each age band and residence setting was infected,
+committed at `data/infection_attack_profile.csv` for two phases:
+**importation** (February to early March 2020 — returning travellers, so
+working-age dominant and care homes untouched) and **wave_one** (the wave as a
+whole, from REACT-2 round 1 for the community and VIVALDI for care homes).
+
+Only ratios within a phase matter; the level cancels out of an effective IFR.
+The importation phase is a stated prior rather than a measurement — no
+serological survey resolves February 2020 — and the `wave_one` care-home
+multiplier is the single most consequential number in the file. Both are
+flagged as such in it.
+
+Profile bands must not split an [Outcome rate](#outcome-rate) row, which is why
+every boundary falls on a multiple of five and the youngest band is 0-14.
+
+### Effective IFR
+
+The share of *infections* that end in death, for a whole XLGU: a weighted mean
+of its [Outcome rate](#outcome-rate) rows' three `_ifr` columns. The weights
+are the [Attack profile](#attack-profile) times headcount, not headcount alone
+— deaths do not come from a cross-section of the population, and at a flat
+attack rate the 13.7% of people aged 70+ or in a care home would carry 83% of
+them.
+
+It is **not a constant over the seeding window**. Each XLGU has one under each
+phase, and an [Ignition](#ignition) is derived by blending them along a
+sigmoid centred on 10 March: the wave arrived in travellers and reached care
+homes weeks later, so the ratio climbs steeply across exactly the days the
+death curve is fitted on. Assuming it constant understated the seeds by a
+factor of about 2.4 — see
+[ADR 0003](adr/0003-seed-infections-are-converted-through-a-time-varying-attack-weighted-ifr.md).
+
+The headcounts it is computed from are committed at
+`data/xlgu_outcome_row_headcount.csv`, so reweighting needs no world file.
 
 ### Expressible
 
