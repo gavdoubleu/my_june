@@ -1,0 +1,370 @@
+nation,week_number,week_ending_registration,place_of_death,covid_deaths_of_care_home_residents
+England and Wales,12,2020-03-20,care home,2
+England and Wales,12,2020-03-20,hospital,17
+England and Wales,12,2020-03-20,elsewhere,0
+England,12,2020-03-20,care home,2
+England,12,2020-03-20,hospital,17
+England,12,2020-03-20,elsewhere,0
+Wales,12,2020-03-20,care home,0
+Wales,12,2020-03-20,hospital,0
+Wales,12,2020-03-20,elsewhere,0
+England and Wales,13,2020-03-27,care home,22
+England and Wales,13,2020-03-27,hospital,45
+England and Wales,13,2020-03-27,elsewhere,0
+England,13,2020-03-27,care home,20
+England,13,2020-03-27,hospital,45
+England,13,2020-03-27,elsewhere,0
+Wales,13,2020-03-27,care home,1
+Wales,13,2020-03-27,hospital,0
+Wales,13,2020-03-27,elsewhere,0
+England and Wales,14,2020-04-03,care home,196
+England and Wales,14,2020-04-03,hospital,331
+England and Wales,14,2020-04-03,elsewhere,1
+England,14,2020-04-03,care home,188
+England,14,2020-04-03,hospital,319
+England,14,2020-04-03,elsewhere,1
+Wales,14,2020-04-03,care home,8
+Wales,14,2020-04-03,hospital,12
+Wales,14,2020-04-03,elsewhere,0
+England and Wales,15,2020-04-10,care home,828
+England and Wales,15,2020-04-10,hospital,571
+England and Wales,15,2020-04-10,elsewhere,4
+England,15,2020-04-10,care home,769
+England,15,2020-04-10,hospital,552
+England,15,2020-04-10,elsewhere,4
+Wales,15,2020-04-10,care home,57
+Wales,15,2020-04-10,hospital,19
+Wales,15,2020-04-10,elsewhere,0
+England and Wales,16,2020-04-17,care home,2058
+England and Wales,16,2020-04-17,hospital,857
+England and Wales,16,2020-04-17,elsewhere,14
+England,16,2020-04-17,care home,1938
+England,16,2020-04-17,hospital,840
+England,16,2020-04-17,elsewhere,14
+Wales,16,2020-04-17,care home,119
+Wales,16,2020-04-17,hospital,17
+Wales,16,2020-04-17,elsewhere,0
+England and Wales,17,2020-04-24,care home,2798
+England and Wales,17,2020-04-24,hospital,869
+England and Wales,17,2020-04-24,elsewhere,11
+England,17,2020-04-24,care home,2673
+England,17,2020-04-24,hospital,841
+England,17,2020-04-24,elsewhere,11
+Wales,17,2020-04-24,care home,125
+Wales,17,2020-04-24,hospital,28
+Wales,17,2020-04-24,elsewhere,0
+England and Wales,18,2020-05-01,care home,2433
+England and Wales,18,2020-05-01,hospital,638
+England and Wales,18,2020-05-01,elsewhere,11
+England,18,2020-05-01,care home,2339
+England,18,2020-05-01,hospital,621
+England,18,2020-05-01,elsewhere,10
+Wales,18,2020-05-01,care home,94
+Wales,18,2020-05-01,hospital,17
+Wales,18,2020-05-01,elsewhere,1
+England and Wales,19,2020-05-08,care home,1674
+England and Wales,19,2020-05-08,hospital,388
+England and Wales,19,2020-05-08,elsewhere,7
+England,19,2020-05-08,care home,1598
+England,19,2020-05-08,hospital,369
+England,19,2020-05-08,elsewhere,7
+Wales,19,2020-05-08,care home,76
+Wales,19,2020-05-08,hospital,19
+Wales,19,2020-05-08,elsewhere,0
+England and Wales,20,2020-05-15,care home,1667
+England and Wales,20,2020-05-15,hospital,390
+England and Wales,20,2020-05-15,elsewhere,7
+England,20,2020-05-15,care home,1599
+England,20,2020-05-15,hospital,376
+England,20,2020-05-15,elsewhere,7
+Wales,20,2020-05-15,care home,67
+Wales,20,2020-05-15,hospital,14
+Wales,20,2020-05-15,elsewhere,0
+England and Wales,21,2020-05-22,care home,1097
+England and Wales,21,2020-05-22,hospital,272
+England and Wales,21,2020-05-22,elsewhere,5
+England,21,2020-05-22,care home,1053
+England,21,2020-05-22,hospital,263
+England,21,2020-05-22,elsewhere,5
+Wales,21,2020-05-22,care home,44
+Wales,21,2020-05-22,hospital,9
+Wales,21,2020-05-22,elsewhere,0
+England and Wales,22,2020-05-29,care home,710
+England and Wales,22,2020-05-29,hospital,179
+England and Wales,22,2020-05-29,elsewhere,2
+England,22,2020-05-29,care home,675
+England,22,2020-05-29,hospital,170
+England,22,2020-05-29,elsewhere,2
+Wales,22,2020-05-29,care home,35
+Wales,22,2020-05-29,hospital,9
+Wales,22,2020-05-29,elsewhere,0
+England and Wales,23,2020-06-05,care home,569
+England and Wales,23,2020-06-05,hospital,143
+England and Wales,23,2020-06-05,elsewhere,1
+England,23,2020-06-05,care home,541
+England,23,2020-06-05,hospital,138
+England,23,2020-06-05,elsewhere,1
+Wales,23,2020-06-05,care home,28
+Wales,23,2020-06-05,hospital,5
+Wales,23,2020-06-05,elsewhere,0
+England and Wales,24,2020-06-12,care home,374
+England and Wales,24,2020-06-12,hospital,93
+England and Wales,24,2020-06-12,elsewhere,1
+England,24,2020-06-12,care home,365
+England,24,2020-06-12,hospital,87
+England,24,2020-06-12,elsewhere,1
+Wales,24,2020-06-12,care home,9
+Wales,24,2020-06-12,hospital,6
+Wales,24,2020-06-12,elsewhere,0
+England and Wales,25,2020-06-19,care home,250
+England and Wales,25,2020-06-19,hospital,65
+England and Wales,25,2020-06-19,elsewhere,1
+England,25,2020-06-19,care home,243
+England,25,2020-06-19,hospital,63
+England,25,2020-06-19,elsewhere,1
+Wales,25,2020-06-19,care home,7
+Wales,25,2020-06-19,hospital,2
+Wales,25,2020-06-19,elsewhere,0
+England and Wales,26,2020-06-26,care home,192
+England and Wales,26,2020-06-26,hospital,49
+England and Wales,26,2020-06-26,elsewhere,0
+England,26,2020-06-26,care home,182
+England,26,2020-06-26,hospital,47
+England,26,2020-06-26,elsewhere,0
+Wales,26,2020-06-26,care home,10
+Wales,26,2020-06-26,hospital,2
+Wales,26,2020-06-26,elsewhere,0
+England and Wales,27,2020-07-03,care home,170
+England and Wales,27,2020-07-03,hospital,34
+England and Wales,27,2020-07-03,elsewhere,0
+England,27,2020-07-03,care home,165
+England,27,2020-07-03,hospital,30
+England,27,2020-07-03,elsewhere,0
+Wales,27,2020-07-03,care home,5
+Wales,27,2020-07-03,hospital,4
+Wales,27,2020-07-03,elsewhere,0
+England and Wales,28,2020-07-10,care home,94
+England and Wales,28,2020-07-10,hospital,30
+England and Wales,28,2020-07-10,elsewhere,1
+England,28,2020-07-10,care home,89
+England,28,2020-07-10,hospital,29
+England,28,2020-07-10,elsewhere,1
+Wales,28,2020-07-10,care home,5
+Wales,28,2020-07-10,hospital,1
+Wales,28,2020-07-10,elsewhere,0
+England and Wales,29,2020-07-17,care home,91
+England and Wales,29,2020-07-17,hospital,14
+England and Wales,29,2020-07-17,elsewhere,0
+England,29,2020-07-17,care home,91
+England,29,2020-07-17,hospital,13
+England,29,2020-07-17,elsewhere,0
+Wales,29,2020-07-17,care home,0
+Wales,29,2020-07-17,hospital,1
+Wales,29,2020-07-17,elsewhere,0
+England and Wales,30,2020-07-24,care home,70
+England and Wales,30,2020-07-24,hospital,14
+England and Wales,30,2020-07-24,elsewhere,0
+England,30,2020-07-24,care home,68
+England,30,2020-07-24,hospital,13
+England,30,2020-07-24,elsewhere,0
+Wales,30,2020-07-24,care home,2
+Wales,30,2020-07-24,hospital,1
+Wales,30,2020-07-24,elsewhere,0
+England and Wales,31,2020-07-31,care home,47
+England and Wales,31,2020-07-31,hospital,13
+England and Wales,31,2020-07-31,elsewhere,0
+England,31,2020-07-31,care home,46
+England,31,2020-07-31,hospital,13
+England,31,2020-07-31,elsewhere,0
+Wales,31,2020-07-31,care home,1
+Wales,31,2020-07-31,hospital,0
+Wales,31,2020-07-31,elsewhere,0
+England and Wales,32,2020-08-07,care home,37
+England and Wales,32,2020-08-07,hospital,12
+England and Wales,32,2020-08-07,elsewhere,0
+England,32,2020-08-07,care home,31
+England,32,2020-08-07,hospital,9
+England,32,2020-08-07,elsewhere,0
+Wales,32,2020-08-07,care home,6
+Wales,32,2020-08-07,hospital,3
+Wales,32,2020-08-07,elsewhere,0
+England and Wales,33,2020-08-14,care home,40
+England and Wales,33,2020-08-14,hospital,15
+England and Wales,33,2020-08-14,elsewhere,0
+England,33,2020-08-14,care home,39
+England,33,2020-08-14,hospital,13
+England,33,2020-08-14,elsewhere,0
+Wales,33,2020-08-14,care home,1
+Wales,33,2020-08-14,hospital,2
+Wales,33,2020-08-14,elsewhere,0
+England and Wales,34,2020-08-21,care home,43
+England and Wales,34,2020-08-21,hospital,4
+England and Wales,34,2020-08-21,elsewhere,0
+England,34,2020-08-21,care home,39
+England,34,2020-08-21,hospital,4
+England,34,2020-08-21,elsewhere,0
+Wales,34,2020-08-21,care home,4
+Wales,34,2020-08-21,hospital,0
+Wales,34,2020-08-21,elsewhere,0
+England and Wales,35,2020-08-28,care home,24
+England and Wales,35,2020-08-28,hospital,10
+England and Wales,35,2020-08-28,elsewhere,0
+England,35,2020-08-28,care home,24
+England,35,2020-08-28,hospital,10
+England,35,2020-08-28,elsewhere,0
+Wales,35,2020-08-28,care home,0
+Wales,35,2020-08-28,hospital,0
+Wales,35,2020-08-28,elsewhere,0
+England and Wales,36,2020-09-04,care home,17
+England and Wales,36,2020-09-04,hospital,7
+England and Wales,36,2020-09-04,elsewhere,0
+England,36,2020-09-04,care home,17
+England,36,2020-09-04,hospital,7
+England,36,2020-09-04,elsewhere,0
+Wales,36,2020-09-04,care home,0
+Wales,36,2020-09-04,hospital,0
+Wales,36,2020-09-04,elsewhere,0
+England and Wales,37,2020-09-11,care home,27
+England and Wales,37,2020-09-11,hospital,8
+England and Wales,37,2020-09-11,elsewhere,0
+England,37,2020-09-11,care home,27
+England,37,2020-09-11,hospital,8
+England,37,2020-09-11,elsewhere,0
+Wales,37,2020-09-11,care home,0
+Wales,37,2020-09-11,hospital,0
+Wales,37,2020-09-11,elsewhere,0
+England and Wales,38,2020-09-18,care home,31
+England and Wales,38,2020-09-18,hospital,15
+England and Wales,38,2020-09-18,elsewhere,1
+England,38,2020-09-18,care home,30
+England,38,2020-09-18,hospital,15
+England,38,2020-09-18,elsewhere,1
+Wales,38,2020-09-18,care home,1
+Wales,38,2020-09-18,hospital,0
+Wales,38,2020-09-18,elsewhere,0
+England and Wales,39,2020-09-25,care home,39
+England and Wales,39,2020-09-25,hospital,13
+England and Wales,39,2020-09-25,elsewhere,0
+England,39,2020-09-25,care home,38
+England,39,2020-09-25,hospital,13
+England,39,2020-09-25,elsewhere,0
+Wales,39,2020-09-25,care home,1
+Wales,39,2020-09-25,hospital,0
+Wales,39,2020-09-25,elsewhere,0
+England and Wales,40,2020-10-02,care home,48
+England and Wales,40,2020-10-02,hospital,14
+England and Wales,40,2020-10-02,elsewhere,0
+England,40,2020-10-02,care home,47
+England,40,2020-10-02,hospital,12
+England,40,2020-10-02,elsewhere,0
+Wales,40,2020-10-02,care home,1
+Wales,40,2020-10-02,hospital,2
+Wales,40,2020-10-02,elsewhere,0
+England and Wales,41,2020-10-09,care home,66
+England and Wales,41,2020-10-09,hospital,21
+England and Wales,41,2020-10-09,elsewhere,0
+England,41,2020-10-09,care home,64
+England,41,2020-10-09,hospital,21
+England,41,2020-10-09,elsewhere,0
+Wales,41,2020-10-09,care home,2
+Wales,41,2020-10-09,hospital,0
+Wales,41,2020-10-09,elsewhere,0
+England and Wales,42,2020-10-16,care home,106
+England and Wales,42,2020-10-16,hospital,50
+England and Wales,42,2020-10-16,elsewhere,0
+England,42,2020-10-16,care home,101
+England,42,2020-10-16,hospital,50
+England,42,2020-10-16,elsewhere,0
+Wales,42,2020-10-16,care home,4
+Wales,42,2020-10-16,hospital,0
+Wales,42,2020-10-16,elsewhere,0
+England and Wales,43,2020-10-23,care home,156
+England and Wales,43,2020-10-23,hospital,63
+England and Wales,43,2020-10-23,elsewhere,1
+England,43,2020-10-23,care home,146
+England,43,2020-10-23,hospital,60
+England,43,2020-10-23,elsewhere,1
+Wales,43,2020-10-23,care home,10
+Wales,43,2020-10-23,hospital,3
+Wales,43,2020-10-23,elsewhere,0
+England and Wales,44,2020-10-30,care home,168
+England and Wales,44,2020-10-30,hospital,79
+England and Wales,44,2020-10-30,elsewhere,2
+England,44,2020-10-30,care home,159
+England,44,2020-10-30,hospital,74
+England,44,2020-10-30,elsewhere,2
+Wales,44,2020-10-30,care home,9
+Wales,44,2020-10-30,hospital,5
+Wales,44,2020-10-30,elsewhere,0
+England and Wales,45,2020-11-06,care home,280
+England and Wales,45,2020-11-06,hospital,121
+England and Wales,45,2020-11-06,elsewhere,0
+England,45,2020-11-06,care home,257
+England,45,2020-11-06,hospital,109
+England,45,2020-11-06,elsewhere,0
+Wales,45,2020-11-06,care home,23
+Wales,45,2020-11-06,hospital,12
+Wales,45,2020-11-06,elsewhere,0
+England and Wales,46,2020-11-13,care home,426
+England and Wales,46,2020-11-13,hospital,158
+England and Wales,46,2020-11-13,elsewhere,0
+England,46,2020-11-13,care home,390
+England,46,2020-11-13,hospital,149
+England,46,2020-11-13,elsewhere,0
+Wales,46,2020-11-13,care home,36
+Wales,46,2020-11-13,hospital,9
+Wales,46,2020-11-13,elsewhere,0
+England and Wales,47,2020-11-20,care home,467
+England and Wales,47,2020-11-20,hospital,179
+England and Wales,47,2020-11-20,elsewhere,1
+England,47,2020-11-20,care home,410
+England,47,2020-11-20,hospital,169
+England,47,2020-11-20,elsewhere,1
+Wales,47,2020-11-20,care home,57
+Wales,47,2020-11-20,hospital,10
+Wales,47,2020-11-20,elsewhere,0
+England and Wales,48,2020-11-27,care home,572
+England and Wales,48,2020-11-27,hospital,221
+England and Wales,48,2020-11-27,elsewhere,2
+England,48,2020-11-27,care home,514
+England,48,2020-11-27,hospital,198
+England,48,2020-11-27,elsewhere,2
+Wales,48,2020-11-27,care home,58
+Wales,48,2020-11-27,hospital,23
+Wales,48,2020-11-27,elsewhere,0
+England and Wales,49,2020-12-04,care home,549
+England and Wales,49,2020-12-04,hospital,189
+England and Wales,49,2020-12-04,elsewhere,0
+England,49,2020-12-04,care home,505
+England,49,2020-12-04,hospital,167
+England,49,2020-12-04,elsewhere,0
+Wales,49,2020-12-04,care home,42
+Wales,49,2020-12-04,hospital,22
+Wales,49,2020-12-04,elsewhere,0
+England and Wales,50,2020-12-11,care home,537
+England and Wales,50,2020-12-11,hospital,201
+England and Wales,50,2020-12-11,elsewhere,1
+England,50,2020-12-11,care home,493
+England,50,2020-12-11,hospital,189
+England,50,2020-12-11,elsewhere,1
+Wales,50,2020-12-11,care home,44
+Wales,50,2020-12-11,hospital,12
+Wales,50,2020-12-11,elsewhere,0
+England and Wales,51,2020-12-18,care home,607
+England and Wales,51,2020-12-18,hospital,237
+England and Wales,51,2020-12-18,elsewhere,3
+England,51,2020-12-18,care home,569
+England,51,2020-12-18,hospital,219
+England,51,2020-12-18,elsewhere,3
+Wales,51,2020-12-18,care home,38
+Wales,51,2020-12-18,hospital,18
+Wales,51,2020-12-18,elsewhere,0
+England and Wales,52,2020-12-25,care home,531
+England and Wales,52,2020-12-25,hospital,215
+England and Wales,52,2020-12-25,elsewhere,3
+England,52,2020-12-25,care home,493
+England,52,2020-12-25,hospital,197
+England,52,2020-12-25,elsewhere,3
+Wales,52,2020-12-25,care home,38
+Wales,52,2020-12-25,hospital,18
+Wales,52,2020-12-25,elsewhere,0

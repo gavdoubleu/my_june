@@ -1,0 +1,12 @@
+group_type,group,confirmed_infections,residents,confirmed_infection_percent,hazard_ratio_univariate,hazard_ratio_univariate_lower_95ci,hazard_ratio_univariate_upper_95ci,hazard_ratio_multivariate,hazard_ratio_multivariate_lower_95ci,hazard_ratio_multivariate_upper_95ci
+sex,female,377,5667,6.7,1.00,,,1.00,,
+sex,male,230,3046,7.6,1.24,1.06,1.47,1.29,1.04,1.59
+age,<75,85,1424,6.0,1.00,,,1.00,,
+age,75-84,210,2865,7.3,1.26,0.98,1.62,1.30,1.00,1.69
+age,85-94,259,3629,7.1,1.24,0.97,1.59,1.41,1.07,1.86
+age,95+,53,795,6.7,1.22,0.86,1.72,1.45,0.99,2.10
+bed_type,residential,154,2734,5.6,1.00,,,1.00,,
+bed_type,nursing,453,5979,7.6,1.38,1.15,1.66,1.57,1.04,2.38
+care_type,general/older people,374,5294,7.1,1.00,,,1.00,,
+care_type,dementia,233,3419,6.8,0.95,0.80,1.12,0.93,0.62,1.39
+total,all private residents,607,8713,7.0,,,,,,

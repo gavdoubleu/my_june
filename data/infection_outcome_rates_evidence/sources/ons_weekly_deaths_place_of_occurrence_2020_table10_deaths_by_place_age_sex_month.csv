@@ -1,0 +1,3025 @@
+nation,place_of_death,age_group,month_of_occurrence,sex,cause,deaths
+England and Wales,Home,Under 65,March,persons,all causes,2340
+England and Wales,Home,Under 65,March,males,all causes,1484
+England and Wales,Home,Under 65,March,females,all causes,856
+England and Wales,Home,Under 65,April,persons,all causes,2952
+England and Wales,Home,Under 65,April,males,all causes,1848
+England and Wales,Home,Under 65,April,females,all causes,1104
+England and Wales,Home,Under 65,May,persons,all causes,2179
+England and Wales,Home,Under 65,May,males,all causes,1319
+England and Wales,Home,Under 65,May,females,all causes,860
+England and Wales,Home,Under 65,June,persons,all causes,1736
+England and Wales,Home,Under 65,June,males,all causes,1038
+England and Wales,Home,Under 65,June,females,all causes,698
+England and Wales,Home,Under 65,March,persons,due to COVID-19,104
+England and Wales,Home,Under 65,March,males,due to COVID-19,62
+England and Wales,Home,Under 65,March,females,due to COVID-19,42
+England and Wales,Home,Under 65,April,persons,due to COVID-19,338
+England and Wales,Home,Under 65,April,males,due to COVID-19,240
+England and Wales,Home,Under 65,April,females,due to COVID-19,98
+England and Wales,Home,Under 65,May,persons,due to COVID-19,56
+England and Wales,Home,Under 65,May,males,due to COVID-19,38
+England and Wales,Home,Under 65,May,females,due to COVID-19,18
+England and Wales,Home,Under 65,June,persons,due to COVID-19,11
+England and Wales,Home,Under 65,June,males,due to COVID-19,9
+England and Wales,Home,Under 65,June,females,due to COVID-19,2
+England and Wales,Home,65-69,March,persons,all causes,1081
+England and Wales,Home,65-69,March,males,all causes,673
+England and Wales,Home,65-69,March,females,all causes,408
+England and Wales,Home,65-69,April,persons,all causes,1412
+England and Wales,Home,65-69,April,males,all causes,865
+England and Wales,Home,65-69,April,females,all causes,547
+England and Wales,Home,65-69,May,persons,all causes,1117
+England and Wales,Home,65-69,May,males,all causes,672
+England and Wales,Home,65-69,May,females,all causes,445
+England and Wales,Home,65-69,June,persons,all causes,885
+England and Wales,Home,65-69,June,males,all causes,542
+England and Wales,Home,65-69,June,females,all causes,343
+England and Wales,Home,65-69,March,persons,due to COVID-19,29
+England and Wales,Home,65-69,March,males,due to COVID-19,18
+England and Wales,Home,65-69,March,females,due to COVID-19,11
+England and Wales,Home,65-69,April,persons,due to COVID-19,119
+England and Wales,Home,65-69,April,males,due to COVID-19,86
+England and Wales,Home,65-69,April,females,due to COVID-19,33
+England and Wales,Home,65-69,May,persons,due to COVID-19,16
+England and Wales,Home,65-69,May,males,due to COVID-19,11
+England and Wales,Home,65-69,May,females,due to COVID-19,5
+England and Wales,Home,65-69,June,persons,due to COVID-19,7
+England and Wales,Home,65-69,June,males,due to COVID-19,3
+England and Wales,Home,65-69,June,females,due to COVID-19,4
+England and Wales,Home,70-74,March,persons,all causes,1677
+England and Wales,Home,70-74,March,males,all causes,1010
+England and Wales,Home,70-74,March,females,all causes,667
+England and Wales,Home,70-74,April,persons,all causes,2037
+England and Wales,Home,70-74,April,males,all causes,1239
+England and Wales,Home,70-74,April,females,all causes,798
+England and Wales,Home,70-74,May,persons,all causes,1598
+England and Wales,Home,70-74,May,males,all causes,912
+England and Wales,Home,70-74,May,females,all causes,686
+England and Wales,Home,70-74,June,persons,all causes,1438
+England and Wales,Home,70-74,June,males,all causes,813
+England and Wales,Home,70-74,June,females,all causes,625
+England and Wales,Home,70-74,March,persons,due to COVID-19,36
+England and Wales,Home,70-74,March,males,due to COVID-19,24
+England and Wales,Home,70-74,March,females,due to COVID-19,12
+England and Wales,Home,70-74,April,persons,due to COVID-19,124
+England and Wales,Home,70-74,April,males,due to COVID-19,81
+England and Wales,Home,70-74,April,females,due to COVID-19,43
+England and Wales,Home,70-74,May,persons,due to COVID-19,29
+England and Wales,Home,70-74,May,males,due to COVID-19,13
+England and Wales,Home,70-74,May,females,due to COVID-19,16
+England and Wales,Home,70-74,June,persons,due to COVID-19,7
+England and Wales,Home,70-74,June,males,due to COVID-19,5
+England and Wales,Home,70-74,June,females,due to COVID-19,2
+England and Wales,Home,75-79,March,persons,all causes,1858
+England and Wales,Home,75-79,March,males,all causes,1071
+England and Wales,Home,75-79,March,females,all causes,787
+England and Wales,Home,75-79,April,persons,all causes,2327
+England and Wales,Home,75-79,April,males,all causes,1366
+England and Wales,Home,75-79,April,females,all causes,961
+England and Wales,Home,75-79,May,persons,all causes,1889
+England and Wales,Home,75-79,May,males,all causes,1078
+England and Wales,Home,75-79,May,females,all causes,811
+England and Wales,Home,75-79,June,persons,all causes,1638
+England and Wales,Home,75-79,June,males,all causes,970
+England and Wales,Home,75-79,June,females,all causes,668
+England and Wales,Home,75-79,March,persons,due to COVID-19,45
+England and Wales,Home,75-79,March,males,due to COVID-19,29
+England and Wales,Home,75-79,March,females,due to COVID-19,16
+England and Wales,Home,75-79,April,persons,due to COVID-19,137
+England and Wales,Home,75-79,April,males,due to COVID-19,88
+England and Wales,Home,75-79,April,females,due to COVID-19,49
+England and Wales,Home,75-79,May,persons,due to COVID-19,31
+England and Wales,Home,75-79,May,males,due to COVID-19,15
+England and Wales,Home,75-79,May,females,due to COVID-19,16
+England and Wales,Home,75-79,June,persons,due to COVID-19,11
+England and Wales,Home,75-79,June,males,due to COVID-19,9
+England and Wales,Home,75-79,June,females,due to COVID-19,2
+England and Wales,Home,80-84,March,persons,all causes,2064
+England and Wales,Home,80-84,March,males,all causes,1164
+England and Wales,Home,80-84,March,females,all causes,900
+England and Wales,Home,80-84,April,persons,all causes,2746
+England and Wales,Home,80-84,April,males,all causes,1534
+England and Wales,Home,80-84,April,females,all causes,1212
+England and Wales,Home,80-84,May,persons,all causes,2176
+England and Wales,Home,80-84,May,males,all causes,1184
+England and Wales,Home,80-84,May,females,all causes,992
+England and Wales,Home,80-84,June,persons,all causes,1837
+England and Wales,Home,80-84,June,males,all causes,1006
+England and Wales,Home,80-84,June,females,all causes,831
+England and Wales,Home,80-84,March,persons,due to COVID-19,31
+England and Wales,Home,80-84,March,males,due to COVID-19,21
+England and Wales,Home,80-84,March,females,due to COVID-19,10
+England and Wales,Home,80-84,April,persons,due to COVID-19,189
+England and Wales,Home,80-84,April,males,due to COVID-19,115
+England and Wales,Home,80-84,April,females,due to COVID-19,74
+England and Wales,Home,80-84,May,persons,due to COVID-19,47
+England and Wales,Home,80-84,May,males,due to COVID-19,28
+England and Wales,Home,80-84,May,females,due to COVID-19,19
+England and Wales,Home,80-84,June,persons,due to COVID-19,18
+England and Wales,Home,80-84,June,males,due to COVID-19,9
+England and Wales,Home,80-84,June,females,due to COVID-19,9
+England and Wales,Home,85-89,March,persons,all causes,2007
+England and Wales,Home,85-89,March,males,all causes,1046
+England and Wales,Home,85-89,March,females,all causes,961
+England and Wales,Home,85-89,April,persons,all causes,2851
+England and Wales,Home,85-89,April,males,all causes,1454
+England and Wales,Home,85-89,April,females,all causes,1397
+England and Wales,Home,85-89,May,persons,all causes,2145
+England and Wales,Home,85-89,May,males,all causes,1050
+England and Wales,Home,85-89,May,females,all causes,1095
+England and Wales,Home,85-89,June,persons,all causes,1735
+England and Wales,Home,85-89,June,males,all causes,873
+England and Wales,Home,85-89,June,females,all causes,862
+England and Wales,Home,85-89,March,persons,due to COVID-19,22
+England and Wales,Home,85-89,March,males,due to COVID-19,11
+England and Wales,Home,85-89,March,females,due to COVID-19,11
+England and Wales,Home,85-89,April,persons,due to COVID-19,211
+England and Wales,Home,85-89,April,males,due to COVID-19,115
+England and Wales,Home,85-89,April,females,due to COVID-19,96
+England and Wales,Home,85-89,May,persons,due to COVID-19,63
+England and Wales,Home,85-89,May,males,due to COVID-19,29
+England and Wales,Home,85-89,May,females,due to COVID-19,34
+England and Wales,Home,85-89,June,persons,due to COVID-19,8
+England and Wales,Home,85-89,June,males,due to COVID-19,4
+England and Wales,Home,85-89,June,females,due to COVID-19,4
+England and Wales,Home,90+,March,persons,all causes,2040
+England and Wales,Home,90+,March,males,all causes,831
+England and Wales,Home,90+,March,females,all causes,1209
+England and Wales,Home,90+,April,persons,all causes,2926
+England and Wales,Home,90+,April,males,all causes,1218
+England and Wales,Home,90+,April,females,all causes,1708
+England and Wales,Home,90+,May,persons,all causes,2151
+England and Wales,Home,90+,May,males,all causes,876
+England and Wales,Home,90+,May,females,all causes,1275
+England and Wales,Home,90+,June,persons,all causes,1813
+England and Wales,Home,90+,June,males,all causes,708
+England and Wales,Home,90+,June,females,all causes,1105
+England and Wales,Home,90+,March,persons,due to COVID-19,24
+England and Wales,Home,90+,March,males,due to COVID-19,16
+England and Wales,Home,90+,March,females,due to COVID-19,8
+England and Wales,Home,90+,April,persons,due to COVID-19,198
+England and Wales,Home,90+,April,males,due to COVID-19,83
+England and Wales,Home,90+,April,females,due to COVID-19,115
+England and Wales,Home,90+,May,persons,due to COVID-19,64
+England and Wales,Home,90+,May,males,due to COVID-19,25
+England and Wales,Home,90+,May,females,due to COVID-19,39
+England and Wales,Home,90+,June,persons,due to COVID-19,13
+England and Wales,Home,90+,June,males,due to COVID-19,7
+England and Wales,Home,90+,June,females,due to COVID-19,6
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,all causes,3596
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,males,all causes,2099
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,females,all causes,1497
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,all causes,5074
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,males,all causes,3130
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,females,all causes,1944
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,all causes,2890
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,males,all causes,1686
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,females,all causes,1204
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,all causes,2146
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,males,all causes,1214
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,females,all causes,932
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,due to COVID-19,514
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,males,due to COVID-19,328
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,females,due to COVID-19,186
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,due to COVID-19,2769
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,males,due to COVID-19,1844
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,females,due to COVID-19,925
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,due to COVID-19,691
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,males,due to COVID-19,449
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,females,due to COVID-19,242
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,due to COVID-19,170
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,males,due to COVID-19,111
+England and Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,females,due to COVID-19,59
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,persons,all causes,1686
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,males,all causes,1015
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,females,all causes,671
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,persons,all causes,2355
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,males,all causes,1497
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,females,all causes,858
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,persons,all causes,1332
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,males,all causes,748
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,females,all causes,584
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,persons,all causes,1065
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,males,all causes,622
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,females,all causes,443
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,persons,due to COVID-19,267
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,males,due to COVID-19,179
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,March,females,due to COVID-19,88
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,persons,due to COVID-19,1381
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,males,due to COVID-19,932
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,April,females,due to COVID-19,449
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,persons,due to COVID-19,363
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,males,due to COVID-19,220
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,May,females,due to COVID-19,143
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,persons,due to COVID-19,91
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,males,due to COVID-19,62
+England and Wales,"Hospital (acute or community, not psychiatric)",65-69,June,females,due to COVID-19,29
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,persons,all causes,2728
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,males,all causes,1663
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,females,all causes,1065
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,persons,all causes,3606
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,males,all causes,2282
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,females,all causes,1324
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,persons,all causes,2057
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,males,all causes,1215
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,females,all causes,842
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,persons,all causes,1587
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,males,all causes,868
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,females,all causes,719
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,persons,due to COVID-19,459
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,males,due to COVID-19,315
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,March,females,due to COVID-19,144
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,persons,due to COVID-19,2109
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,males,due to COVID-19,1416
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,April,females,due to COVID-19,693
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,persons,due to COVID-19,571
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,males,due to COVID-19,383
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,May,females,due to COVID-19,188
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,persons,due to COVID-19,165
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,males,due to COVID-19,104
+England and Wales,"Hospital (acute or community, not psychiatric)",70-74,June,females,due to COVID-19,61
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,persons,all causes,3469
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,males,all causes,2014
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,females,all causes,1455
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,persons,all causes,4784
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,males,all causes,2917
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,females,all causes,1867
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,persons,all causes,2587
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,males,all causes,1492
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,females,all causes,1095
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,persons,all causes,1898
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,males,all causes,1068
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,females,all causes,830
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,persons,due to COVID-19,612
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,males,due to COVID-19,401
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,March,females,due to COVID-19,211
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,persons,due to COVID-19,2831
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,males,due to COVID-19,1797
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,April,females,due to COVID-19,1034
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,persons,due to COVID-19,758
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,males,due to COVID-19,481
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,May,females,due to COVID-19,277
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,persons,due to COVID-19,206
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,males,due to COVID-19,114
+England and Wales,"Hospital (acute or community, not psychiatric)",75-79,June,females,due to COVID-19,92
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,persons,all causes,4216
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,males,all causes,2360
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,females,all causes,1856
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,persons,all causes,5855
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,males,all causes,3430
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,females,all causes,2425
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,persons,all causes,3293
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,males,all causes,1810
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,females,all causes,1483
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,persons,all causes,2562
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,males,all causes,1402
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,females,all causes,1160
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,persons,due to COVID-19,779
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,males,due to COVID-19,508
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,March,females,due to COVID-19,271
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,persons,due to COVID-19,3615
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,males,due to COVID-19,2201
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,April,females,due to COVID-19,1414
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,persons,due to COVID-19,1062
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,males,due to COVID-19,622
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,May,females,due to COVID-19,440
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,persons,due to COVID-19,317
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,males,due to COVID-19,198
+England and Wales,"Hospital (acute or community, not psychiatric)",80-84,June,females,due to COVID-19,119
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,persons,all causes,4334
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,males,all causes,2288
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,females,all causes,2046
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,persons,all causes,5733
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,males,all causes,3209
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,females,all causes,2524
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,persons,all causes,3367
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,males,all causes,1680
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,females,all causes,1687
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,persons,all causes,2527
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,males,all causes,1252
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,females,all causes,1275
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,persons,due to COVID-19,688
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,males,due to COVID-19,416
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,March,females,due to COVID-19,272
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,persons,due to COVID-19,3378
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,males,due to COVID-19,2020
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,April,females,due to COVID-19,1358
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,persons,due to COVID-19,1150
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,males,due to COVID-19,605
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,May,females,due to COVID-19,545
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,persons,due to COVID-19,327
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,males,due to COVID-19,183
+England and Wales,"Hospital (acute or community, not psychiatric)",85-89,June,females,due to COVID-19,144
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,persons,all causes,4175
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,males,all causes,1796
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,females,all causes,2379
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,persons,all causes,4782
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,males,all causes,2167
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,females,all causes,2615
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,persons,all causes,3077
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,males,all causes,1372
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,females,all causes,1705
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,persons,all causes,2270
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,males,all causes,929
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,females,all causes,1341
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,persons,due to COVID-19,555
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,males,due to COVID-19,283
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,March,females,due to COVID-19,272
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,persons,due to COVID-19,2765
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,males,due to COVID-19,1362
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,April,females,due to COVID-19,1403
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,persons,due to COVID-19,1016
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,males,due to COVID-19,469
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,May,females,due to COVID-19,547
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,persons,due to COVID-19,281
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,males,due to COVID-19,141
+England and Wales,"Hospital (acute or community, not psychiatric)",90+,June,females,due to COVID-19,140
+England and Wales,Hospice,Under 65,March,persons,all causes,658
+England and Wales,Hospice,Under 65,March,males,all causes,315
+England and Wales,Hospice,Under 65,March,females,all causes,343
+England and Wales,Hospice,Under 65,April,persons,all causes,522
+England and Wales,Hospice,Under 65,April,males,all causes,229
+England and Wales,Hospice,Under 65,April,females,all causes,293
+England and Wales,Hospice,Under 65,May,persons,all causes,466
+England and Wales,Hospice,Under 65,May,males,all causes,223
+England and Wales,Hospice,Under 65,May,females,all causes,243
+England and Wales,Hospice,Under 65,June,persons,all causes,465
+England and Wales,Hospice,Under 65,June,males,all causes,216
+England and Wales,Hospice,Under 65,June,females,all causes,249
+England and Wales,Hospice,Under 65,March,persons,due to COVID-19,6
+England and Wales,Hospice,Under 65,March,males,due to COVID-19,1
+England and Wales,Hospice,Under 65,March,females,due to COVID-19,5
+England and Wales,Hospice,Under 65,April,persons,due to COVID-19,28
+England and Wales,Hospice,Under 65,April,males,due to COVID-19,9
+England and Wales,Hospice,Under 65,April,females,due to COVID-19,19
+England and Wales,Hospice,Under 65,May,persons,due to COVID-19,15
+England and Wales,Hospice,Under 65,May,males,due to COVID-19,10
+England and Wales,Hospice,Under 65,May,females,due to COVID-19,5
+England and Wales,Hospice,Under 65,June,persons,due to COVID-19,2
+England and Wales,Hospice,Under 65,June,males,due to COVID-19,2
+England and Wales,Hospice,Under 65,June,females,due to COVID-19,0
+England and Wales,Hospice,65-69,March,persons,all causes,294
+England and Wales,Hospice,65-69,March,males,all causes,162
+England and Wales,Hospice,65-69,March,females,all causes,132
+England and Wales,Hospice,65-69,April,persons,all causes,246
+England and Wales,Hospice,65-69,April,males,all causes,134
+England and Wales,Hospice,65-69,April,females,all causes,112
+England and Wales,Hospice,65-69,May,persons,all causes,230
+England and Wales,Hospice,65-69,May,males,all causes,131
+England and Wales,Hospice,65-69,May,females,all causes,99
+England and Wales,Hospice,65-69,June,persons,all causes,212
+England and Wales,Hospice,65-69,June,males,all causes,117
+England and Wales,Hospice,65-69,June,females,all causes,95
+England and Wales,Hospice,65-69,March,persons,due to COVID-19,2
+England and Wales,Hospice,65-69,March,males,due to COVID-19,0
+England and Wales,Hospice,65-69,March,females,due to COVID-19,2
+England and Wales,Hospice,65-69,April,persons,due to COVID-19,20
+England and Wales,Hospice,65-69,April,males,due to COVID-19,10
+England and Wales,Hospice,65-69,April,females,due to COVID-19,10
+England and Wales,Hospice,65-69,May,persons,due to COVID-19,9
+England and Wales,Hospice,65-69,May,males,due to COVID-19,5
+England and Wales,Hospice,65-69,May,females,due to COVID-19,4
+England and Wales,Hospice,65-69,June,persons,due to COVID-19,2
+England and Wales,Hospice,65-69,June,males,due to COVID-19,1
+England and Wales,Hospice,65-69,June,females,due to COVID-19,1
+England and Wales,Hospice,70-74,March,persons,all causes,364
+England and Wales,Hospice,70-74,March,males,all causes,190
+England and Wales,Hospice,70-74,March,females,all causes,174
+England and Wales,Hospice,70-74,April,persons,all causes,353
+England and Wales,Hospice,70-74,April,males,all causes,187
+England and Wales,Hospice,70-74,April,females,all causes,166
+England and Wales,Hospice,70-74,May,persons,all causes,337
+England and Wales,Hospice,70-74,May,males,all causes,186
+England and Wales,Hospice,70-74,May,females,all causes,151
+England and Wales,Hospice,70-74,June,persons,all causes,330
+England and Wales,Hospice,70-74,June,males,all causes,163
+England and Wales,Hospice,70-74,June,females,all causes,167
+England and Wales,Hospice,70-74,March,persons,due to COVID-19,1
+England and Wales,Hospice,70-74,March,males,due to COVID-19,1
+England and Wales,Hospice,70-74,March,females,due to COVID-19,0
+England and Wales,Hospice,70-74,April,persons,due to COVID-19,35
+England and Wales,Hospice,70-74,April,males,due to COVID-19,18
+England and Wales,Hospice,70-74,April,females,due to COVID-19,17
+England and Wales,Hospice,70-74,May,persons,due to COVID-19,22
+England and Wales,Hospice,70-74,May,males,due to COVID-19,15
+England and Wales,Hospice,70-74,May,females,due to COVID-19,7
+England and Wales,Hospice,70-74,June,persons,due to COVID-19,3
+England and Wales,Hospice,70-74,June,males,due to COVID-19,2
+England and Wales,Hospice,70-74,June,females,due to COVID-19,1
+England and Wales,Hospice,75-79,March,persons,all causes,345
+England and Wales,Hospice,75-79,March,males,all causes,175
+England and Wales,Hospice,75-79,March,females,all causes,170
+England and Wales,Hospice,75-79,April,persons,all causes,325
+England and Wales,Hospice,75-79,April,males,all causes,191
+England and Wales,Hospice,75-79,April,females,all causes,134
+England and Wales,Hospice,75-79,May,persons,all causes,319
+England and Wales,Hospice,75-79,May,males,all causes,167
+England and Wales,Hospice,75-79,May,females,all causes,152
+England and Wales,Hospice,75-79,June,persons,all causes,318
+England and Wales,Hospice,75-79,June,males,all causes,167
+England and Wales,Hospice,75-79,June,females,all causes,151
+England and Wales,Hospice,75-79,March,persons,due to COVID-19,3
+England and Wales,Hospice,75-79,March,males,due to COVID-19,1
+England and Wales,Hospice,75-79,March,females,due to COVID-19,2
+England and Wales,Hospice,75-79,April,persons,due to COVID-19,27
+England and Wales,Hospice,75-79,April,males,due to COVID-19,17
+England and Wales,Hospice,75-79,April,females,due to COVID-19,10
+England and Wales,Hospice,75-79,May,persons,due to COVID-19,17
+England and Wales,Hospice,75-79,May,males,due to COVID-19,8
+England and Wales,Hospice,75-79,May,females,due to COVID-19,9
+England and Wales,Hospice,75-79,June,persons,due to COVID-19,6
+England and Wales,Hospice,75-79,June,males,due to COVID-19,5
+England and Wales,Hospice,75-79,June,females,due to COVID-19,1
+England and Wales,Hospice,80-84,March,persons,all causes,345
+England and Wales,Hospice,80-84,March,males,all causes,172
+England and Wales,Hospice,80-84,March,females,all causes,173
+England and Wales,Hospice,80-84,April,persons,all causes,314
+England and Wales,Hospice,80-84,April,males,all causes,171
+England and Wales,Hospice,80-84,April,females,all causes,143
+England and Wales,Hospice,80-84,May,persons,all causes,273
+England and Wales,Hospice,80-84,May,males,all causes,145
+England and Wales,Hospice,80-84,May,females,all causes,128
+England and Wales,Hospice,80-84,June,persons,all causes,261
+England and Wales,Hospice,80-84,June,males,all causes,128
+England and Wales,Hospice,80-84,June,females,all causes,133
+England and Wales,Hospice,80-84,March,persons,due to COVID-19,3
+England and Wales,Hospice,80-84,March,males,due to COVID-19,1
+England and Wales,Hospice,80-84,March,females,due to COVID-19,2
+England and Wales,Hospice,80-84,April,persons,due to COVID-19,53
+England and Wales,Hospice,80-84,April,males,due to COVID-19,37
+England and Wales,Hospice,80-84,April,females,due to COVID-19,16
+England and Wales,Hospice,80-84,May,persons,due to COVID-19,24
+England and Wales,Hospice,80-84,May,males,due to COVID-19,14
+England and Wales,Hospice,80-84,May,females,due to COVID-19,10
+England and Wales,Hospice,80-84,June,persons,due to COVID-19,4
+England and Wales,Hospice,80-84,June,males,due to COVID-19,3
+England and Wales,Hospice,80-84,June,females,due to COVID-19,1
+England and Wales,Hospice,85-89,March,persons,all causes,204
+England and Wales,Hospice,85-89,March,males,all causes,112
+England and Wales,Hospice,85-89,March,females,all causes,92
+England and Wales,Hospice,85-89,April,persons,all causes,267
+England and Wales,Hospice,85-89,April,males,all causes,124
+England and Wales,Hospice,85-89,April,females,all causes,143
+England and Wales,Hospice,85-89,May,persons,all causes,239
+England and Wales,Hospice,85-89,May,males,all causes,116
+England and Wales,Hospice,85-89,May,females,all causes,123
+England and Wales,Hospice,85-89,June,persons,all causes,215
+England and Wales,Hospice,85-89,June,males,all causes,114
+England and Wales,Hospice,85-89,June,females,all causes,101
+England and Wales,Hospice,85-89,March,persons,due to COVID-19,0
+England and Wales,Hospice,85-89,March,males,due to COVID-19,0
+England and Wales,Hospice,85-89,March,females,due to COVID-19,0
+England and Wales,Hospice,85-89,April,persons,due to COVID-19,40
+England and Wales,Hospice,85-89,April,males,due to COVID-19,21
+England and Wales,Hospice,85-89,April,females,due to COVID-19,19
+England and Wales,Hospice,85-89,May,persons,due to COVID-19,21
+England and Wales,Hospice,85-89,May,males,due to COVID-19,12
+England and Wales,Hospice,85-89,May,females,due to COVID-19,9
+England and Wales,Hospice,85-89,June,persons,due to COVID-19,8
+England and Wales,Hospice,85-89,June,males,due to COVID-19,2
+England and Wales,Hospice,85-89,June,females,due to COVID-19,6
+England and Wales,Hospice,90+,March,persons,all causes,156
+England and Wales,Hospice,90+,March,males,all causes,77
+England and Wales,Hospice,90+,March,females,all causes,79
+England and Wales,Hospice,90+,April,persons,all causes,199
+England and Wales,Hospice,90+,April,males,all causes,81
+England and Wales,Hospice,90+,April,females,all causes,118
+England and Wales,Hospice,90+,May,persons,all causes,167
+England and Wales,Hospice,90+,May,males,all causes,74
+England and Wales,Hospice,90+,May,females,all causes,93
+England and Wales,Hospice,90+,June,persons,all causes,141
+England and Wales,Hospice,90+,June,males,all causes,61
+England and Wales,Hospice,90+,June,females,all causes,80
+England and Wales,Hospice,90+,March,persons,due to COVID-19,3
+England and Wales,Hospice,90+,March,males,due to COVID-19,1
+England and Wales,Hospice,90+,March,females,due to COVID-19,2
+England and Wales,Hospice,90+,April,persons,due to COVID-19,43
+England and Wales,Hospice,90+,April,males,due to COVID-19,18
+England and Wales,Hospice,90+,April,females,due to COVID-19,25
+England and Wales,Hospice,90+,May,persons,due to COVID-19,25
+England and Wales,Hospice,90+,May,males,due to COVID-19,11
+England and Wales,Hospice,90+,May,females,due to COVID-19,14
+England and Wales,Hospice,90+,June,persons,due to COVID-19,5
+England and Wales,Hospice,90+,June,males,due to COVID-19,1
+England and Wales,Hospice,90+,June,females,due to COVID-19,4
+England and Wales,Care home,Under 65,March,persons,all causes,253
+England and Wales,Care home,Under 65,March,males,all causes,151
+England and Wales,Care home,Under 65,March,females,all causes,102
+England and Wales,Care home,Under 65,April,persons,all causes,382
+England and Wales,Care home,Under 65,April,males,all causes,220
+England and Wales,Care home,Under 65,April,females,all causes,162
+England and Wales,Care home,Under 65,May,persons,all causes,223
+England and Wales,Care home,Under 65,May,males,all causes,132
+England and Wales,Care home,Under 65,May,females,all causes,91
+England and Wales,Care home,Under 65,June,persons,all causes,132
+England and Wales,Care home,Under 65,June,males,all causes,69
+England and Wales,Care home,Under 65,June,females,all causes,63
+England and Wales,Care home,Under 65,March,persons,due to COVID-19,10
+England and Wales,Care home,Under 65,March,males,due to COVID-19,7
+England and Wales,Care home,Under 65,March,females,due to COVID-19,3
+England and Wales,Care home,Under 65,April,persons,due to COVID-19,92
+England and Wales,Care home,Under 65,April,males,due to COVID-19,56
+England and Wales,Care home,Under 65,April,females,due to COVID-19,36
+England and Wales,Care home,Under 65,May,persons,due to COVID-19,42
+England and Wales,Care home,Under 65,May,males,due to COVID-19,23
+England and Wales,Care home,Under 65,May,females,due to COVID-19,19
+England and Wales,Care home,Under 65,June,persons,due to COVID-19,11
+England and Wales,Care home,Under 65,June,males,due to COVID-19,6
+England and Wales,Care home,Under 65,June,females,due to COVID-19,5
+England and Wales,Care home,65-69,March,persons,all causes,262
+England and Wales,Care home,65-69,March,males,all causes,146
+England and Wales,Care home,65-69,March,females,all causes,116
+England and Wales,Care home,65-69,April,persons,all causes,472
+England and Wales,Care home,65-69,April,males,all causes,283
+England and Wales,Care home,65-69,April,females,all causes,189
+England and Wales,Care home,65-69,May,persons,all causes,219
+England and Wales,Care home,65-69,May,males,all causes,136
+England and Wales,Care home,65-69,May,females,all causes,83
+England and Wales,Care home,65-69,June,persons,all causes,135
+England and Wales,Care home,65-69,June,males,all causes,87
+England and Wales,Care home,65-69,June,females,all causes,48
+England and Wales,Care home,65-69,March,persons,due to COVID-19,5
+England and Wales,Care home,65-69,March,males,due to COVID-19,5
+England and Wales,Care home,65-69,March,females,due to COVID-19,0
+England and Wales,Care home,65-69,April,persons,due to COVID-19,156
+England and Wales,Care home,65-69,April,males,due to COVID-19,99
+England and Wales,Care home,65-69,April,females,due to COVID-19,57
+England and Wales,Care home,65-69,May,persons,due to COVID-19,51
+England and Wales,Care home,65-69,May,males,due to COVID-19,35
+England and Wales,Care home,65-69,May,females,due to COVID-19,16
+England and Wales,Care home,65-69,June,persons,due to COVID-19,11
+England and Wales,Care home,65-69,June,males,due to COVID-19,7
+England and Wales,Care home,65-69,June,females,due to COVID-19,4
+England and Wales,Care home,70-74,March,persons,all causes,558
+England and Wales,Care home,70-74,March,males,all causes,298
+England and Wales,Care home,70-74,March,females,all causes,260
+England and Wales,Care home,70-74,April,persons,all causes,1281
+England and Wales,Care home,70-74,April,males,all causes,684
+England and Wales,Care home,70-74,April,females,all causes,597
+England and Wales,Care home,70-74,May,persons,all causes,592
+England and Wales,Care home,70-74,May,males,all causes,308
+England and Wales,Care home,70-74,May,females,all causes,284
+England and Wales,Care home,70-74,June,persons,all causes,370
+England and Wales,Care home,70-74,June,males,all causes,204
+England and Wales,Care home,70-74,June,females,all causes,166
+England and Wales,Care home,70-74,March,persons,due to COVID-19,18
+England and Wales,Care home,70-74,March,males,due to COVID-19,13
+England and Wales,Care home,70-74,March,females,due to COVID-19,5
+England and Wales,Care home,70-74,April,persons,due to COVID-19,423
+England and Wales,Care home,70-74,April,males,due to COVID-19,238
+England and Wales,Care home,70-74,April,females,due to COVID-19,185
+England and Wales,Care home,70-74,May,persons,due to COVID-19,188
+England and Wales,Care home,70-74,May,males,due to COVID-19,97
+England and Wales,Care home,70-74,May,females,due to COVID-19,91
+England and Wales,Care home,70-74,June,persons,due to COVID-19,37
+England and Wales,Care home,70-74,June,males,due to COVID-19,23
+England and Wales,Care home,70-74,June,females,due to COVID-19,14
+England and Wales,Care home,75-79,March,persons,all causes,1064
+England and Wales,Care home,75-79,March,males,all causes,560
+England and Wales,Care home,75-79,March,females,all causes,504
+England and Wales,Care home,75-79,April,persons,all causes,2586
+England and Wales,Care home,75-79,April,males,all causes,1366
+England and Wales,Care home,75-79,April,females,all causes,1220
+England and Wales,Care home,75-79,May,persons,all causes,1271
+England and Wales,Care home,75-79,May,males,all causes,651
+England and Wales,Care home,75-79,May,females,all causes,620
+England and Wales,Care home,75-79,June,persons,all causes,641
+England and Wales,Care home,75-79,June,males,all causes,312
+England and Wales,Care home,75-79,June,females,all causes,329
+England and Wales,Care home,75-79,March,persons,due to COVID-19,26
+England and Wales,Care home,75-79,March,males,due to COVID-19,20
+England and Wales,Care home,75-79,March,females,due to COVID-19,6
+England and Wales,Care home,75-79,April,persons,due to COVID-19,893
+England and Wales,Care home,75-79,April,males,due to COVID-19,513
+England and Wales,Care home,75-79,April,females,due to COVID-19,380
+England and Wales,Care home,75-79,May,persons,due to COVID-19,467
+England and Wales,Care home,75-79,May,males,due to COVID-19,252
+England and Wales,Care home,75-79,May,females,due to COVID-19,215
+England and Wales,Care home,75-79,June,persons,due to COVID-19,78
+England and Wales,Care home,75-79,June,males,due to COVID-19,39
+England and Wales,Care home,75-79,June,females,due to COVID-19,39
+England and Wales,Care home,80-84,March,persons,all causes,2011
+England and Wales,Care home,80-84,March,males,all causes,949
+England and Wales,Care home,80-84,March,females,all causes,1062
+England and Wales,Care home,80-84,April,persons,all causes,4946
+England and Wales,Care home,80-84,April,males,all causes,2366
+England and Wales,Care home,80-84,April,females,all causes,2580
+England and Wales,Care home,80-84,May,persons,all causes,2457
+England and Wales,Care home,80-84,May,males,all causes,1067
+England and Wales,Care home,80-84,May,females,all causes,1390
+England and Wales,Care home,80-84,June,persons,all causes,1287
+England and Wales,Care home,80-84,June,males,all causes,557
+England and Wales,Care home,80-84,June,females,all causes,730
+England and Wales,Care home,80-84,March,persons,due to COVID-19,52
+England and Wales,Care home,80-84,March,males,due to COVID-19,27
+England and Wales,Care home,80-84,March,females,due to COVID-19,25
+England and Wales,Care home,80-84,April,persons,due to COVID-19,1658
+England and Wales,Care home,80-84,April,males,due to COVID-19,850
+England and Wales,Care home,80-84,April,females,due to COVID-19,808
+England and Wales,Care home,80-84,May,persons,due to COVID-19,847
+England and Wales,Care home,80-84,May,males,due to COVID-19,408
+England and Wales,Care home,80-84,May,females,due to COVID-19,439
+England and Wales,Care home,80-84,June,persons,due to COVID-19,148
+England and Wales,Care home,80-84,June,males,due to COVID-19,67
+England and Wales,Care home,80-84,June,females,due to COVID-19,81
+England and Wales,Care home,85-89,March,persons,all causes,3104
+England and Wales,Care home,85-89,March,males,all causes,1260
+England and Wales,Care home,85-89,March,females,all causes,1844
+England and Wales,Care home,85-89,April,persons,all causes,7064
+England and Wales,Care home,85-89,April,males,all causes,2837
+England and Wales,Care home,85-89,April,females,all causes,4227
+England and Wales,Care home,85-89,May,persons,all causes,3639
+England and Wales,Care home,85-89,May,males,all causes,1363
+England and Wales,Care home,85-89,May,females,all causes,2276
+England and Wales,Care home,85-89,June,persons,all causes,1949
+England and Wales,Care home,85-89,June,males,all causes,713
+England and Wales,Care home,85-89,June,females,all causes,1236
+England and Wales,Care home,85-89,March,persons,due to COVID-19,82
+England and Wales,Care home,85-89,March,males,due to COVID-19,37
+England and Wales,Care home,85-89,March,females,due to COVID-19,45
+England and Wales,Care home,85-89,April,persons,due to COVID-19,2148
+England and Wales,Care home,85-89,April,males,due to COVID-19,965
+England and Wales,Care home,85-89,April,females,due to COVID-19,1183
+England and Wales,Care home,85-89,May,persons,due to COVID-19,1177
+England and Wales,Care home,85-89,May,males,due to COVID-19,465
+England and Wales,Care home,85-89,May,females,due to COVID-19,712
+England and Wales,Care home,85-89,June,persons,due to COVID-19,216
+England and Wales,Care home,85-89,June,males,due to COVID-19,79
+England and Wales,Care home,85-89,June,females,due to COVID-19,137
+England and Wales,Care home,90+,March,persons,all causes,5102
+England and Wales,Care home,90+,March,males,all causes,1485
+England and Wales,Care home,90+,March,females,all causes,3617
+England and Wales,Care home,90+,April,persons,all causes,10898
+England and Wales,Care home,90+,April,males,all causes,3234
+England and Wales,Care home,90+,April,females,all causes,7664
+England and Wales,Care home,90+,May,persons,all causes,6132
+England and Wales,Care home,90+,May,males,all causes,1576
+England and Wales,Care home,90+,May,females,all causes,4556
+England and Wales,Care home,90+,June,persons,all causes,3444
+England and Wales,Care home,90+,June,males,all causes,914
+England and Wales,Care home,90+,June,females,all causes,2530
+England and Wales,Care home,90+,March,persons,due to COVID-19,73
+England and Wales,Care home,90+,March,males,due to COVID-19,29
+England and Wales,Care home,90+,March,females,due to COVID-19,44
+England and Wales,Care home,90+,April,persons,due to COVID-19,3040
+England and Wales,Care home,90+,April,males,due to COVID-19,1078
+England and Wales,Care home,90+,April,females,due to COVID-19,1962
+England and Wales,Care home,90+,May,persons,due to COVID-19,1764
+England and Wales,Care home,90+,May,males,due to COVID-19,515
+England and Wales,Care home,90+,May,females,due to COVID-19,1249
+England and Wales,Care home,90+,June,persons,due to COVID-19,354
+England and Wales,Care home,90+,June,males,due to COVID-19,102
+England and Wales,Care home,90+,June,females,due to COVID-19,252
+England and Wales,Other,Under 65,March,persons,all causes,30
+England and Wales,Other,Under 65,March,males,all causes,20
+England and Wales,Other,Under 65,March,females,all causes,10
+England and Wales,Other,Under 65,April,persons,all causes,58
+England and Wales,Other,Under 65,April,males,all causes,37
+England and Wales,Other,Under 65,April,females,all causes,21
+England and Wales,Other,Under 65,May,persons,all causes,26
+England and Wales,Other,Under 65,May,males,all causes,15
+England and Wales,Other,Under 65,May,females,all causes,11
+England and Wales,Other,Under 65,June,persons,all causes,16
+England and Wales,Other,Under 65,June,males,all causes,12
+England and Wales,Other,Under 65,June,females,all causes,4
+England and Wales,Other,Under 65,March,persons,due to COVID-19,2
+England and Wales,Other,Under 65,March,males,due to COVID-19,2
+England and Wales,Other,Under 65,March,females,due to COVID-19,0
+England and Wales,Other,Under 65,April,persons,due to COVID-19,14
+England and Wales,Other,Under 65,April,males,due to COVID-19,10
+England and Wales,Other,Under 65,April,females,due to COVID-19,4
+England and Wales,Other,Under 65,May,persons,due to COVID-19,5
+England and Wales,Other,Under 65,May,males,due to COVID-19,3
+England and Wales,Other,Under 65,May,females,due to COVID-19,2
+England and Wales,Other,Under 65,June,persons,due to COVID-19,0
+England and Wales,Other,Under 65,June,males,due to COVID-19,0
+England and Wales,Other,Under 65,June,females,due to COVID-19,0
+England and Wales,Other,65-69,March,persons,all causes,9
+England and Wales,Other,65-69,March,males,all causes,5
+England and Wales,Other,65-69,March,females,all causes,4
+England and Wales,Other,65-69,April,persons,all causes,12
+England and Wales,Other,65-69,April,males,all causes,8
+England and Wales,Other,65-69,April,females,all causes,4
+England and Wales,Other,65-69,May,persons,all causes,9
+England and Wales,Other,65-69,May,males,all causes,5
+England and Wales,Other,65-69,May,females,all causes,4
+England and Wales,Other,65-69,June,persons,all causes,4
+England and Wales,Other,65-69,June,males,all causes,2
+England and Wales,Other,65-69,June,females,all causes,2
+England and Wales,Other,65-69,March,persons,due to COVID-19,1
+England and Wales,Other,65-69,March,males,due to COVID-19,0
+England and Wales,Other,65-69,March,females,due to COVID-19,1
+England and Wales,Other,65-69,April,persons,due to COVID-19,6
+England and Wales,Other,65-69,April,males,due to COVID-19,5
+England and Wales,Other,65-69,April,females,due to COVID-19,1
+England and Wales,Other,65-69,May,persons,due to COVID-19,3
+England and Wales,Other,65-69,May,males,due to COVID-19,1
+England and Wales,Other,65-69,May,females,due to COVID-19,2
+England and Wales,Other,65-69,June,persons,due to COVID-19,1
+England and Wales,Other,65-69,June,males,due to COVID-19,1
+England and Wales,Other,65-69,June,females,due to COVID-19,0
+England and Wales,Other,70-74,March,persons,all causes,11
+England and Wales,Other,70-74,March,males,all causes,4
+England and Wales,Other,70-74,March,females,all causes,7
+England and Wales,Other,70-74,April,persons,all causes,30
+England and Wales,Other,70-74,April,males,all causes,19
+England and Wales,Other,70-74,April,females,all causes,11
+England and Wales,Other,70-74,May,persons,all causes,19
+England and Wales,Other,70-74,May,males,all causes,14
+England and Wales,Other,70-74,May,females,all causes,5
+England and Wales,Other,70-74,June,persons,all causes,10
+England and Wales,Other,70-74,June,males,all causes,9
+England and Wales,Other,70-74,June,females,all causes,1
+England and Wales,Other,70-74,March,persons,due to COVID-19,2
+England and Wales,Other,70-74,March,males,due to COVID-19,1
+England and Wales,Other,70-74,March,females,due to COVID-19,1
+England and Wales,Other,70-74,April,persons,due to COVID-19,9
+England and Wales,Other,70-74,April,males,due to COVID-19,4
+England and Wales,Other,70-74,April,females,due to COVID-19,5
+England and Wales,Other,70-74,May,persons,due to COVID-19,5
+England and Wales,Other,70-74,May,males,due to COVID-19,5
+England and Wales,Other,70-74,May,females,due to COVID-19,0
+England and Wales,Other,70-74,June,persons,due to COVID-19,1
+England and Wales,Other,70-74,June,males,due to COVID-19,1
+England and Wales,Other,70-74,June,females,due to COVID-19,0
+England and Wales,Other,75-79,March,persons,all causes,15
+England and Wales,Other,75-79,March,males,all causes,9
+England and Wales,Other,75-79,March,females,all causes,6
+England and Wales,Other,75-79,April,persons,all causes,41
+England and Wales,Other,75-79,April,males,all causes,28
+England and Wales,Other,75-79,April,females,all causes,13
+England and Wales,Other,75-79,May,persons,all causes,19
+England and Wales,Other,75-79,May,males,all causes,14
+England and Wales,Other,75-79,May,females,all causes,5
+England and Wales,Other,75-79,June,persons,all causes,11
+England and Wales,Other,75-79,June,males,all causes,3
+England and Wales,Other,75-79,June,females,all causes,8
+England and Wales,Other,75-79,March,persons,due to COVID-19,0
+England and Wales,Other,75-79,March,males,due to COVID-19,0
+England and Wales,Other,75-79,March,females,due to COVID-19,0
+England and Wales,Other,75-79,April,persons,due to COVID-19,17
+England and Wales,Other,75-79,April,males,due to COVID-19,14
+England and Wales,Other,75-79,April,females,due to COVID-19,3
+England and Wales,Other,75-79,May,persons,due to COVID-19,6
+England and Wales,Other,75-79,May,males,due to COVID-19,4
+England and Wales,Other,75-79,May,females,due to COVID-19,2
+England and Wales,Other,75-79,June,persons,due to COVID-19,1
+England and Wales,Other,75-79,June,males,due to COVID-19,0
+England and Wales,Other,75-79,June,females,due to COVID-19,1
+England and Wales,Other,80-84,March,persons,all causes,17
+England and Wales,Other,80-84,March,males,all causes,11
+England and Wales,Other,80-84,March,females,all causes,6
+England and Wales,Other,80-84,April,persons,all causes,69
+England and Wales,Other,80-84,April,males,all causes,30
+England and Wales,Other,80-84,April,females,all causes,39
+England and Wales,Other,80-84,May,persons,all causes,27
+England and Wales,Other,80-84,May,males,all causes,18
+England and Wales,Other,80-84,May,females,all causes,9
+England and Wales,Other,80-84,June,persons,all causes,15
+England and Wales,Other,80-84,June,males,all causes,7
+England and Wales,Other,80-84,June,females,all causes,8
+England and Wales,Other,80-84,March,persons,due to COVID-19,0
+England and Wales,Other,80-84,March,males,due to COVID-19,0
+England and Wales,Other,80-84,March,females,due to COVID-19,0
+England and Wales,Other,80-84,April,persons,due to COVID-19,29
+England and Wales,Other,80-84,April,males,due to COVID-19,16
+England and Wales,Other,80-84,April,females,due to COVID-19,13
+England and Wales,Other,80-84,May,persons,due to COVID-19,5
+England and Wales,Other,80-84,May,males,due to COVID-19,2
+England and Wales,Other,80-84,May,females,due to COVID-19,3
+England and Wales,Other,80-84,June,persons,due to COVID-19,0
+England and Wales,Other,80-84,June,males,due to COVID-19,0
+England and Wales,Other,80-84,June,females,due to COVID-19,0
+England and Wales,Other,85-89,March,persons,all causes,28
+England and Wales,Other,85-89,March,males,all causes,9
+England and Wales,Other,85-89,March,females,all causes,19
+England and Wales,Other,85-89,April,persons,all causes,92
+England and Wales,Other,85-89,April,males,all causes,41
+England and Wales,Other,85-89,April,females,all causes,51
+England and Wales,Other,85-89,May,persons,all causes,37
+England and Wales,Other,85-89,May,males,all causes,19
+England and Wales,Other,85-89,May,females,all causes,18
+England and Wales,Other,85-89,June,persons,all causes,23
+England and Wales,Other,85-89,June,males,all causes,9
+England and Wales,Other,85-89,June,females,all causes,14
+England and Wales,Other,85-89,March,persons,due to COVID-19,0
+England and Wales,Other,85-89,March,males,due to COVID-19,0
+England and Wales,Other,85-89,March,females,due to COVID-19,0
+England and Wales,Other,85-89,April,persons,due to COVID-19,31
+England and Wales,Other,85-89,April,males,due to COVID-19,17
+England and Wales,Other,85-89,April,females,due to COVID-19,14
+England and Wales,Other,85-89,May,persons,due to COVID-19,12
+England and Wales,Other,85-89,May,males,due to COVID-19,8
+England and Wales,Other,85-89,May,females,due to COVID-19,4
+England and Wales,Other,85-89,June,persons,due to COVID-19,0
+England and Wales,Other,85-89,June,males,due to COVID-19,0
+England and Wales,Other,85-89,June,females,due to COVID-19,0
+England and Wales,Other,90+,March,persons,all causes,55
+England and Wales,Other,90+,March,males,all causes,21
+England and Wales,Other,90+,March,females,all causes,34
+England and Wales,Other,90+,April,persons,all causes,122
+England and Wales,Other,90+,April,males,all causes,55
+England and Wales,Other,90+,April,females,all causes,67
+England and Wales,Other,90+,May,persons,all causes,60
+England and Wales,Other,90+,May,males,all causes,16
+England and Wales,Other,90+,May,females,all causes,44
+England and Wales,Other,90+,June,persons,all causes,39
+England and Wales,Other,90+,June,males,all causes,13
+England and Wales,Other,90+,June,females,all causes,26
+England and Wales,Other,90+,March,persons,due to COVID-19,1
+England and Wales,Other,90+,March,males,due to COVID-19,0
+England and Wales,Other,90+,March,females,due to COVID-19,1
+England and Wales,Other,90+,April,persons,due to COVID-19,32
+England and Wales,Other,90+,April,males,due to COVID-19,19
+England and Wales,Other,90+,April,females,due to COVID-19,13
+England and Wales,Other,90+,May,persons,due to COVID-19,14
+England and Wales,Other,90+,May,males,due to COVID-19,4
+England and Wales,Other,90+,May,females,due to COVID-19,10
+England and Wales,Other,90+,June,persons,due to COVID-19,4
+England and Wales,Other,90+,June,males,due to COVID-19,2
+England and Wales,Other,90+,June,females,due to COVID-19,2
+England and Wales,Elsewhere,Under 65,March,persons,all causes,254
+England and Wales,Elsewhere,Under 65,March,males,all causes,192
+England and Wales,Elsewhere,Under 65,March,females,all causes,62
+England and Wales,Elsewhere,Under 65,April,persons,all causes,254
+England and Wales,Elsewhere,Under 65,April,males,all causes,176
+England and Wales,Elsewhere,Under 65,April,females,all causes,78
+England and Wales,Elsewhere,Under 65,May,persons,all causes,242
+England and Wales,Elsewhere,Under 65,May,males,all causes,154
+England and Wales,Elsewhere,Under 65,May,females,all causes,88
+England and Wales,Elsewhere,Under 65,June,persons,all causes,131
+England and Wales,Elsewhere,Under 65,June,males,all causes,77
+England and Wales,Elsewhere,Under 65,June,females,all causes,54
+England and Wales,Elsewhere,Under 65,March,persons,due to COVID-19,7
+England and Wales,Elsewhere,Under 65,March,males,due to COVID-19,5
+England and Wales,Elsewhere,Under 65,March,females,due to COVID-19,2
+England and Wales,Elsewhere,Under 65,April,persons,due to COVID-19,33
+England and Wales,Elsewhere,Under 65,April,males,due to COVID-19,22
+England and Wales,Elsewhere,Under 65,April,females,due to COVID-19,11
+England and Wales,Elsewhere,Under 65,May,persons,due to COVID-19,8
+England and Wales,Elsewhere,Under 65,May,males,due to COVID-19,4
+England and Wales,Elsewhere,Under 65,May,females,due to COVID-19,4
+England and Wales,Elsewhere,Under 65,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,Under 65,June,males,due to COVID-19,0
+England and Wales,Elsewhere,Under 65,June,females,due to COVID-19,0
+England and Wales,Elsewhere,65-69,March,persons,all causes,74
+England and Wales,Elsewhere,65-69,March,males,all causes,52
+England and Wales,Elsewhere,65-69,March,females,all causes,22
+England and Wales,Elsewhere,65-69,April,persons,all causes,71
+England and Wales,Elsewhere,65-69,April,males,all causes,48
+England and Wales,Elsewhere,65-69,April,females,all causes,23
+England and Wales,Elsewhere,65-69,May,persons,all causes,51
+England and Wales,Elsewhere,65-69,May,males,all causes,30
+England and Wales,Elsewhere,65-69,May,females,all causes,21
+England and Wales,Elsewhere,65-69,June,persons,all causes,51
+England and Wales,Elsewhere,65-69,June,males,all causes,27
+England and Wales,Elsewhere,65-69,June,females,all causes,24
+England and Wales,Elsewhere,65-69,March,persons,due to COVID-19,4
+England and Wales,Elsewhere,65-69,March,males,due to COVID-19,3
+England and Wales,Elsewhere,65-69,March,females,due to COVID-19,1
+England and Wales,Elsewhere,65-69,April,persons,due to COVID-19,6
+England and Wales,Elsewhere,65-69,April,males,due to COVID-19,5
+England and Wales,Elsewhere,65-69,April,females,due to COVID-19,1
+England and Wales,Elsewhere,65-69,May,persons,due to COVID-19,1
+England and Wales,Elsewhere,65-69,May,males,due to COVID-19,1
+England and Wales,Elsewhere,65-69,May,females,due to COVID-19,0
+England and Wales,Elsewhere,65-69,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,65-69,June,males,due to COVID-19,0
+England and Wales,Elsewhere,65-69,June,females,due to COVID-19,0
+England and Wales,Elsewhere,70-74,March,persons,all causes,70
+England and Wales,Elsewhere,70-74,March,males,all causes,38
+England and Wales,Elsewhere,70-74,March,females,all causes,32
+England and Wales,Elsewhere,70-74,April,persons,all causes,108
+England and Wales,Elsewhere,70-74,April,males,all causes,64
+England and Wales,Elsewhere,70-74,April,females,all causes,44
+England and Wales,Elsewhere,70-74,May,persons,all causes,92
+England and Wales,Elsewhere,70-74,May,males,all causes,47
+England and Wales,Elsewhere,70-74,May,females,all causes,45
+England and Wales,Elsewhere,70-74,June,persons,all causes,70
+England and Wales,Elsewhere,70-74,June,males,all causes,46
+England and Wales,Elsewhere,70-74,June,females,all causes,24
+England and Wales,Elsewhere,70-74,March,persons,due to COVID-19,1
+England and Wales,Elsewhere,70-74,March,males,due to COVID-19,0
+England and Wales,Elsewhere,70-74,March,females,due to COVID-19,1
+England and Wales,Elsewhere,70-74,April,persons,due to COVID-19,12
+England and Wales,Elsewhere,70-74,April,males,due to COVID-19,7
+England and Wales,Elsewhere,70-74,April,females,due to COVID-19,5
+England and Wales,Elsewhere,70-74,May,persons,due to COVID-19,1
+England and Wales,Elsewhere,70-74,May,males,due to COVID-19,1
+England and Wales,Elsewhere,70-74,May,females,due to COVID-19,0
+England and Wales,Elsewhere,70-74,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,70-74,June,males,due to COVID-19,0
+England and Wales,Elsewhere,70-74,June,females,due to COVID-19,0
+England and Wales,Elsewhere,75-79,March,persons,all causes,83
+England and Wales,Elsewhere,75-79,March,males,all causes,41
+England and Wales,Elsewhere,75-79,March,females,all causes,42
+England and Wales,Elsewhere,75-79,April,persons,all causes,114
+England and Wales,Elsewhere,75-79,April,males,all causes,49
+England and Wales,Elsewhere,75-79,April,females,all causes,65
+England and Wales,Elsewhere,75-79,May,persons,all causes,88
+England and Wales,Elsewhere,75-79,May,males,all causes,37
+England and Wales,Elsewhere,75-79,May,females,all causes,51
+England and Wales,Elsewhere,75-79,June,persons,all causes,72
+England and Wales,Elsewhere,75-79,June,males,all causes,30
+England and Wales,Elsewhere,75-79,June,females,all causes,42
+England and Wales,Elsewhere,75-79,March,persons,due to COVID-19,1
+England and Wales,Elsewhere,75-79,March,males,due to COVID-19,1
+England and Wales,Elsewhere,75-79,March,females,due to COVID-19,0
+England and Wales,Elsewhere,75-79,April,persons,due to COVID-19,13
+England and Wales,Elsewhere,75-79,April,males,due to COVID-19,7
+England and Wales,Elsewhere,75-79,April,females,due to COVID-19,6
+England and Wales,Elsewhere,75-79,May,persons,due to COVID-19,2
+England and Wales,Elsewhere,75-79,May,males,due to COVID-19,0
+England and Wales,Elsewhere,75-79,May,females,due to COVID-19,2
+England and Wales,Elsewhere,75-79,June,persons,due to COVID-19,1
+England and Wales,Elsewhere,75-79,June,males,due to COVID-19,0
+England and Wales,Elsewhere,75-79,June,females,due to COVID-19,1
+England and Wales,Elsewhere,80-84,March,persons,all causes,92
+England and Wales,Elsewhere,80-84,March,males,all causes,44
+England and Wales,Elsewhere,80-84,March,females,all causes,48
+England and Wales,Elsewhere,80-84,April,persons,all causes,159
+England and Wales,Elsewhere,80-84,April,males,all causes,59
+England and Wales,Elsewhere,80-84,April,females,all causes,100
+England and Wales,Elsewhere,80-84,May,persons,all causes,120
+England and Wales,Elsewhere,80-84,May,males,all causes,59
+England and Wales,Elsewhere,80-84,May,females,all causes,61
+England and Wales,Elsewhere,80-84,June,persons,all causes,85
+England and Wales,Elsewhere,80-84,June,males,all causes,45
+England and Wales,Elsewhere,80-84,June,females,all causes,40
+England and Wales,Elsewhere,80-84,March,persons,due to COVID-19,7
+England and Wales,Elsewhere,80-84,March,males,due to COVID-19,2
+England and Wales,Elsewhere,80-84,March,females,due to COVID-19,5
+England and Wales,Elsewhere,80-84,April,persons,due to COVID-19,18
+England and Wales,Elsewhere,80-84,April,males,due to COVID-19,7
+England and Wales,Elsewhere,80-84,April,females,due to COVID-19,11
+England and Wales,Elsewhere,80-84,May,persons,due to COVID-19,4
+England and Wales,Elsewhere,80-84,May,males,due to COVID-19,2
+England and Wales,Elsewhere,80-84,May,females,due to COVID-19,2
+England and Wales,Elsewhere,80-84,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,80-84,June,males,due to COVID-19,0
+England and Wales,Elsewhere,80-84,June,females,due to COVID-19,0
+England and Wales,Elsewhere,85-89,March,persons,all causes,96
+England and Wales,Elsewhere,85-89,March,males,all causes,50
+England and Wales,Elsewhere,85-89,March,females,all causes,46
+England and Wales,Elsewhere,85-89,April,persons,all causes,157
+England and Wales,Elsewhere,85-89,April,males,all causes,62
+England and Wales,Elsewhere,85-89,April,females,all causes,95
+England and Wales,Elsewhere,85-89,May,persons,all causes,108
+England and Wales,Elsewhere,85-89,May,males,all causes,41
+England and Wales,Elsewhere,85-89,May,females,all causes,67
+England and Wales,Elsewhere,85-89,June,persons,all causes,74
+England and Wales,Elsewhere,85-89,June,males,all causes,29
+England and Wales,Elsewhere,85-89,June,females,all causes,45
+England and Wales,Elsewhere,85-89,March,persons,due to COVID-19,7
+England and Wales,Elsewhere,85-89,March,males,due to COVID-19,4
+England and Wales,Elsewhere,85-89,March,females,due to COVID-19,3
+England and Wales,Elsewhere,85-89,April,persons,due to COVID-19,11
+England and Wales,Elsewhere,85-89,April,males,due to COVID-19,6
+England and Wales,Elsewhere,85-89,April,females,due to COVID-19,5
+England and Wales,Elsewhere,85-89,May,persons,due to COVID-19,5
+England and Wales,Elsewhere,85-89,May,males,due to COVID-19,1
+England and Wales,Elsewhere,85-89,May,females,due to COVID-19,4
+England and Wales,Elsewhere,85-89,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,85-89,June,males,due to COVID-19,0
+England and Wales,Elsewhere,85-89,June,females,due to COVID-19,0
+England and Wales,Elsewhere,90+,March,persons,all causes,91
+England and Wales,Elsewhere,90+,March,males,all causes,39
+England and Wales,Elsewhere,90+,March,females,all causes,52
+England and Wales,Elsewhere,90+,April,persons,all causes,160
+England and Wales,Elsewhere,90+,April,males,all causes,45
+England and Wales,Elsewhere,90+,April,females,all causes,115
+England and Wales,Elsewhere,90+,May,persons,all causes,123
+England and Wales,Elsewhere,90+,May,males,all causes,35
+England and Wales,Elsewhere,90+,May,females,all causes,88
+England and Wales,Elsewhere,90+,June,persons,all causes,98
+England and Wales,Elsewhere,90+,June,males,all causes,35
+England and Wales,Elsewhere,90+,June,females,all causes,63
+England and Wales,Elsewhere,90+,March,persons,due to COVID-19,4
+England and Wales,Elsewhere,90+,March,males,due to COVID-19,2
+England and Wales,Elsewhere,90+,March,females,due to COVID-19,2
+England and Wales,Elsewhere,90+,April,persons,due to COVID-19,13
+England and Wales,Elsewhere,90+,April,males,due to COVID-19,3
+England and Wales,Elsewhere,90+,April,females,due to COVID-19,10
+England and Wales,Elsewhere,90+,May,persons,due to COVID-19,4
+England and Wales,Elsewhere,90+,May,males,due to COVID-19,1
+England and Wales,Elsewhere,90+,May,females,due to COVID-19,3
+England and Wales,Elsewhere,90+,June,persons,due to COVID-19,0
+England and Wales,Elsewhere,90+,June,males,due to COVID-19,0
+England and Wales,Elsewhere,90+,June,females,due to COVID-19,0
+England,Home,Under 65,March,persons,all causes,2187
+England,Home,Under 65,March,males,all causes,1387
+England,Home,Under 65,March,females,all causes,800
+England,Home,Under 65,April,persons,all causes,2760
+England,Home,Under 65,April,males,all causes,1737
+England,Home,Under 65,April,females,all causes,1023
+England,Home,Under 65,May,persons,all causes,2036
+England,Home,Under 65,May,males,all causes,1229
+England,Home,Under 65,May,females,all causes,807
+England,Home,Under 65,June,persons,all causes,1604
+England,Home,Under 65,June,males,all causes,971
+England,Home,Under 65,June,females,all causes,633
+England,Home,Under 65,March,persons,due to COVID-19,99
+England,Home,Under 65,March,males,due to COVID-19,58
+England,Home,Under 65,March,females,due to COVID-19,41
+England,Home,Under 65,April,persons,due to COVID-19,323
+England,Home,Under 65,April,males,due to COVID-19,229
+England,Home,Under 65,April,females,due to COVID-19,94
+England,Home,Under 65,May,persons,due to COVID-19,55
+England,Home,Under 65,May,males,due to COVID-19,37
+England,Home,Under 65,May,females,due to COVID-19,18
+England,Home,Under 65,June,persons,due to COVID-19,11
+England,Home,Under 65,June,males,due to COVID-19,9
+England,Home,Under 65,June,females,due to COVID-19,2
+England,Home,65-69,March,persons,all causes,1002
+England,Home,65-69,March,males,all causes,626
+England,Home,65-69,March,females,all causes,376
+England,Home,65-69,April,persons,all causes,1311
+England,Home,65-69,April,males,all causes,806
+England,Home,65-69,April,females,all causes,505
+England,Home,65-69,May,persons,all causes,1036
+England,Home,65-69,May,males,all causes,618
+England,Home,65-69,May,females,all causes,418
+England,Home,65-69,June,persons,all causes,819
+England,Home,65-69,June,males,all causes,505
+England,Home,65-69,June,females,all causes,314
+England,Home,65-69,March,persons,due to COVID-19,27
+England,Home,65-69,March,males,due to COVID-19,18
+England,Home,65-69,March,females,due to COVID-19,9
+England,Home,65-69,April,persons,due to COVID-19,115
+England,Home,65-69,April,males,due to COVID-19,83
+England,Home,65-69,April,females,due to COVID-19,32
+England,Home,65-69,May,persons,due to COVID-19,15
+England,Home,65-69,May,males,due to COVID-19,10
+England,Home,65-69,May,females,due to COVID-19,5
+England,Home,65-69,June,persons,due to COVID-19,7
+England,Home,65-69,June,males,due to COVID-19,3
+England,Home,65-69,June,females,due to COVID-19,4
+England,Home,70-74,March,persons,all causes,1550
+England,Home,70-74,March,males,all causes,937
+England,Home,70-74,March,females,all causes,613
+England,Home,70-74,April,persons,all causes,1908
+England,Home,70-74,April,males,all causes,1154
+England,Home,70-74,April,females,all causes,754
+England,Home,70-74,May,persons,all causes,1487
+England,Home,70-74,May,males,all causes,845
+England,Home,70-74,May,females,all causes,642
+England,Home,70-74,June,persons,all causes,1328
+England,Home,70-74,June,males,all causes,751
+England,Home,70-74,June,females,all causes,577
+England,Home,70-74,March,persons,due to COVID-19,34
+England,Home,70-74,March,males,due to COVID-19,24
+England,Home,70-74,March,females,due to COVID-19,10
+England,Home,70-74,April,persons,due to COVID-19,115
+England,Home,70-74,April,males,due to COVID-19,76
+England,Home,70-74,April,females,due to COVID-19,39
+England,Home,70-74,May,persons,due to COVID-19,28
+England,Home,70-74,May,males,due to COVID-19,13
+England,Home,70-74,May,females,due to COVID-19,15
+England,Home,70-74,June,persons,due to COVID-19,7
+England,Home,70-74,June,males,due to COVID-19,5
+England,Home,70-74,June,females,due to COVID-19,2
+England,Home,75-79,March,persons,all causes,1733
+England,Home,75-79,March,males,all causes,991
+England,Home,75-79,March,females,all causes,742
+England,Home,75-79,April,persons,all causes,2174
+England,Home,75-79,April,males,all causes,1267
+England,Home,75-79,April,females,all causes,907
+England,Home,75-79,May,persons,all causes,1762
+England,Home,75-79,May,males,all causes,1008
+England,Home,75-79,May,females,all causes,754
+England,Home,75-79,June,persons,all causes,1526
+England,Home,75-79,June,males,all causes,896
+England,Home,75-79,June,females,all causes,630
+England,Home,75-79,March,persons,due to COVID-19,44
+England,Home,75-79,March,males,due to COVID-19,28
+England,Home,75-79,March,females,due to COVID-19,16
+England,Home,75-79,April,persons,due to COVID-19,134
+England,Home,75-79,April,males,due to COVID-19,85
+England,Home,75-79,April,females,due to COVID-19,49
+England,Home,75-79,May,persons,due to COVID-19,30
+England,Home,75-79,May,males,due to COVID-19,15
+England,Home,75-79,May,females,due to COVID-19,15
+England,Home,75-79,June,persons,due to COVID-19,11
+England,Home,75-79,June,males,due to COVID-19,9
+England,Home,75-79,June,females,due to COVID-19,2
+England,Home,80-84,March,persons,all causes,1902
+England,Home,80-84,March,males,all causes,1068
+England,Home,80-84,March,females,all causes,834
+England,Home,80-84,April,persons,all causes,2584
+England,Home,80-84,April,males,all causes,1457
+England,Home,80-84,April,females,all causes,1127
+England,Home,80-84,May,persons,all causes,2040
+England,Home,80-84,May,males,all causes,1108
+England,Home,80-84,May,females,all causes,932
+England,Home,80-84,June,persons,all causes,1719
+England,Home,80-84,June,males,all causes,934
+England,Home,80-84,June,females,all causes,785
+England,Home,80-84,March,persons,due to COVID-19,31
+England,Home,80-84,March,males,due to COVID-19,21
+England,Home,80-84,March,females,due to COVID-19,10
+England,Home,80-84,April,persons,due to COVID-19,179
+England,Home,80-84,April,males,due to COVID-19,110
+England,Home,80-84,April,females,due to COVID-19,69
+England,Home,80-84,May,persons,due to COVID-19,45
+England,Home,80-84,May,males,due to COVID-19,26
+England,Home,80-84,May,females,due to COVID-19,19
+England,Home,80-84,June,persons,due to COVID-19,17
+England,Home,80-84,June,males,due to COVID-19,9
+England,Home,80-84,June,females,due to COVID-19,8
+England,Home,85-89,March,persons,all causes,1877
+England,Home,85-89,March,males,all causes,973
+England,Home,85-89,March,females,all causes,904
+England,Home,85-89,April,persons,all causes,2668
+England,Home,85-89,April,males,all causes,1361
+England,Home,85-89,April,females,all causes,1307
+England,Home,85-89,May,persons,all causes,2028
+England,Home,85-89,May,males,all causes,983
+England,Home,85-89,May,females,all causes,1045
+England,Home,85-89,June,persons,all causes,1630
+England,Home,85-89,June,males,all causes,821
+England,Home,85-89,June,females,all causes,809
+England,Home,85-89,March,persons,due to COVID-19,20
+England,Home,85-89,March,males,due to COVID-19,9
+England,Home,85-89,March,females,due to COVID-19,11
+England,Home,85-89,April,persons,due to COVID-19,195
+England,Home,85-89,April,males,due to COVID-19,105
+England,Home,85-89,April,females,due to COVID-19,90
+England,Home,85-89,May,persons,due to COVID-19,57
+England,Home,85-89,May,males,due to COVID-19,25
+England,Home,85-89,May,females,due to COVID-19,32
+England,Home,85-89,June,persons,due to COVID-19,6
+England,Home,85-89,June,males,due to COVID-19,4
+England,Home,85-89,June,females,due to COVID-19,2
+England,Home,90+,March,persons,all causes,1936
+England,Home,90+,March,males,all causes,790
+England,Home,90+,March,females,all causes,1146
+England,Home,90+,April,persons,all causes,2762
+England,Home,90+,April,males,all causes,1145
+England,Home,90+,April,females,all causes,1617
+England,Home,90+,May,persons,all causes,2013
+England,Home,90+,May,males,all causes,815
+England,Home,90+,May,females,all causes,1198
+England,Home,90+,June,persons,all causes,1710
+England,Home,90+,June,males,all causes,673
+England,Home,90+,June,females,all causes,1037
+England,Home,90+,March,persons,due to COVID-19,23
+England,Home,90+,March,males,due to COVID-19,15
+England,Home,90+,March,females,due to COVID-19,8
+England,Home,90+,April,persons,due to COVID-19,183
+England,Home,90+,April,males,due to COVID-19,75
+England,Home,90+,April,females,due to COVID-19,108
+England,Home,90+,May,persons,due to COVID-19,58
+England,Home,90+,May,males,due to COVID-19,22
+England,Home,90+,May,females,due to COVID-19,36
+England,Home,90+,June,persons,due to COVID-19,10
+England,Home,90+,June,males,due to COVID-19,4
+England,Home,90+,June,females,due to COVID-19,6
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,all causes,3357
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,males,all causes,1970
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,females,all causes,1387
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,all causes,4812
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,males,all causes,2972
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,females,all causes,1840
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,all causes,2698
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,males,all causes,1580
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,females,all causes,1118
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,all causes,1985
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,males,all causes,1132
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,females,all causes,853
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,due to COVID-19,499
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,males,due to COVID-19,317
+England,"Hospital (acute or community, not psychiatric)",Under 65,March,females,due to COVID-19,182
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,due to COVID-19,2641
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,males,due to COVID-19,1763
+England,"Hospital (acute or community, not psychiatric)",Under 65,April,females,due to COVID-19,878
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,due to COVID-19,646
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,males,due to COVID-19,423
+England,"Hospital (acute or community, not psychiatric)",Under 65,May,females,due to COVID-19,223
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,due to COVID-19,164
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,males,due to COVID-19,107
+England,"Hospital (acute or community, not psychiatric)",Under 65,June,females,due to COVID-19,57
+England,"Hospital (acute or community, not psychiatric)",65-69,March,persons,all causes,1561
+England,"Hospital (acute or community, not psychiatric)",65-69,March,males,all causes,938
+England,"Hospital (acute or community, not psychiatric)",65-69,March,females,all causes,623
+England,"Hospital (acute or community, not psychiatric)",65-69,April,persons,all causes,2205
+England,"Hospital (acute or community, not psychiatric)",65-69,April,males,all causes,1408
+England,"Hospital (acute or community, not psychiatric)",65-69,April,females,all causes,797
+England,"Hospital (acute or community, not psychiatric)",65-69,May,persons,all causes,1229
+England,"Hospital (acute or community, not psychiatric)",65-69,May,males,all causes,687
+England,"Hospital (acute or community, not psychiatric)",65-69,May,females,all causes,542
+England,"Hospital (acute or community, not psychiatric)",65-69,June,persons,all causes,991
+England,"Hospital (acute or community, not psychiatric)",65-69,June,males,all causes,573
+England,"Hospital (acute or community, not psychiatric)",65-69,June,females,all causes,418
+England,"Hospital (acute or community, not psychiatric)",65-69,March,persons,due to COVID-19,254
+England,"Hospital (acute or community, not psychiatric)",65-69,March,males,due to COVID-19,171
+England,"Hospital (acute or community, not psychiatric)",65-69,March,females,due to COVID-19,83
+England,"Hospital (acute or community, not psychiatric)",65-69,April,persons,due to COVID-19,1309
+England,"Hospital (acute or community, not psychiatric)",65-69,April,males,due to COVID-19,881
+England,"Hospital (acute or community, not psychiatric)",65-69,April,females,due to COVID-19,428
+England,"Hospital (acute or community, not psychiatric)",65-69,May,persons,due to COVID-19,336
+England,"Hospital (acute or community, not psychiatric)",65-69,May,males,due to COVID-19,202
+England,"Hospital (acute or community, not psychiatric)",65-69,May,females,due to COVID-19,134
+England,"Hospital (acute or community, not psychiatric)",65-69,June,persons,due to COVID-19,83
+England,"Hospital (acute or community, not psychiatric)",65-69,June,males,due to COVID-19,56
+England,"Hospital (acute or community, not psychiatric)",65-69,June,females,due to COVID-19,27
+England,"Hospital (acute or community, not psychiatric)",70-74,March,persons,all causes,2540
+England,"Hospital (acute or community, not psychiatric)",70-74,March,males,all causes,1560
+England,"Hospital (acute or community, not psychiatric)",70-74,March,females,all causes,980
+England,"Hospital (acute or community, not psychiatric)",70-74,April,persons,all causes,3377
+England,"Hospital (acute or community, not psychiatric)",70-74,April,males,all causes,2142
+England,"Hospital (acute or community, not psychiatric)",70-74,April,females,all causes,1235
+England,"Hospital (acute or community, not psychiatric)",70-74,May,persons,all causes,1896
+England,"Hospital (acute or community, not psychiatric)",70-74,May,males,all causes,1123
+England,"Hospital (acute or community, not psychiatric)",70-74,May,females,all causes,773
+England,"Hospital (acute or community, not psychiatric)",70-74,June,persons,all causes,1475
+England,"Hospital (acute or community, not psychiatric)",70-74,June,males,all causes,808
+England,"Hospital (acute or community, not psychiatric)",70-74,June,females,all causes,667
+England,"Hospital (acute or community, not psychiatric)",70-74,March,persons,due to COVID-19,439
+England,"Hospital (acute or community, not psychiatric)",70-74,March,males,due to COVID-19,304
+England,"Hospital (acute or community, not psychiatric)",70-74,March,females,due to COVID-19,135
+England,"Hospital (acute or community, not psychiatric)",70-74,April,persons,due to COVID-19,1993
+England,"Hospital (acute or community, not psychiatric)",70-74,April,males,due to COVID-19,1337
+England,"Hospital (acute or community, not psychiatric)",70-74,April,females,due to COVID-19,656
+England,"Hospital (acute or community, not psychiatric)",70-74,May,persons,due to COVID-19,529
+England,"Hospital (acute or community, not psychiatric)",70-74,May,males,due to COVID-19,359
+England,"Hospital (acute or community, not psychiatric)",70-74,May,females,due to COVID-19,170
+England,"Hospital (acute or community, not psychiatric)",70-74,June,persons,due to COVID-19,155
+England,"Hospital (acute or community, not psychiatric)",70-74,June,males,due to COVID-19,98
+England,"Hospital (acute or community, not psychiatric)",70-74,June,females,due to COVID-19,57
+England,"Hospital (acute or community, not psychiatric)",75-79,March,persons,all causes,3221
+England,"Hospital (acute or community, not psychiatric)",75-79,March,males,all causes,1874
+England,"Hospital (acute or community, not psychiatric)",75-79,March,females,all causes,1347
+England,"Hospital (acute or community, not psychiatric)",75-79,April,persons,all causes,4481
+England,"Hospital (acute or community, not psychiatric)",75-79,April,males,all causes,2732
+England,"Hospital (acute or community, not psychiatric)",75-79,April,females,all causes,1749
+England,"Hospital (acute or community, not psychiatric)",75-79,May,persons,all causes,2419
+England,"Hospital (acute or community, not psychiatric)",75-79,May,males,all causes,1406
+England,"Hospital (acute or community, not psychiatric)",75-79,May,females,all causes,1013
+England,"Hospital (acute or community, not psychiatric)",75-79,June,persons,all causes,1730
+England,"Hospital (acute or community, not psychiatric)",75-79,June,males,all causes,969
+England,"Hospital (acute or community, not psychiatric)",75-79,June,females,all causes,761
+England,"Hospital (acute or community, not psychiatric)",75-79,March,persons,due to COVID-19,586
+England,"Hospital (acute or community, not psychiatric)",75-79,March,males,due to COVID-19,387
+England,"Hospital (acute or community, not psychiatric)",75-79,March,females,due to COVID-19,199
+England,"Hospital (acute or community, not psychiatric)",75-79,April,persons,due to COVID-19,2683
+England,"Hospital (acute or community, not psychiatric)",75-79,April,males,due to COVID-19,1697
+England,"Hospital (acute or community, not psychiatric)",75-79,April,females,due to COVID-19,986
+England,"Hospital (acute or community, not psychiatric)",75-79,May,persons,due to COVID-19,717
+England,"Hospital (acute or community, not psychiatric)",75-79,May,males,due to COVID-19,458
+England,"Hospital (acute or community, not psychiatric)",75-79,May,females,due to COVID-19,259
+England,"Hospital (acute or community, not psychiatric)",75-79,June,persons,due to COVID-19,193
+England,"Hospital (acute or community, not psychiatric)",75-79,June,males,due to COVID-19,105
+England,"Hospital (acute or community, not psychiatric)",75-79,June,females,due to COVID-19,88
+England,"Hospital (acute or community, not psychiatric)",80-84,March,persons,all causes,3918
+England,"Hospital (acute or community, not psychiatric)",80-84,March,males,all causes,2200
+England,"Hospital (acute or community, not psychiatric)",80-84,March,females,all causes,1718
+England,"Hospital (acute or community, not psychiatric)",80-84,April,persons,all causes,5524
+England,"Hospital (acute or community, not psychiatric)",80-84,April,males,all causes,3225
+England,"Hospital (acute or community, not psychiatric)",80-84,April,females,all causes,2299
+England,"Hospital (acute or community, not psychiatric)",80-84,May,persons,all causes,3062
+England,"Hospital (acute or community, not psychiatric)",80-84,May,males,all causes,1697
+England,"Hospital (acute or community, not psychiatric)",80-84,May,females,all causes,1365
+England,"Hospital (acute or community, not psychiatric)",80-84,June,persons,all causes,2374
+England,"Hospital (acute or community, not psychiatric)",80-84,June,males,all causes,1303
+England,"Hospital (acute or community, not psychiatric)",80-84,June,females,all causes,1071
+England,"Hospital (acute or community, not psychiatric)",80-84,March,persons,due to COVID-19,746
+England,"Hospital (acute or community, not psychiatric)",80-84,March,males,due to COVID-19,488
+England,"Hospital (acute or community, not psychiatric)",80-84,March,females,due to COVID-19,258
+England,"Hospital (acute or community, not psychiatric)",80-84,April,persons,due to COVID-19,3454
+England,"Hospital (acute or community, not psychiatric)",80-84,April,males,due to COVID-19,2100
+England,"Hospital (acute or community, not psychiatric)",80-84,April,females,due to COVID-19,1354
+England,"Hospital (acute or community, not psychiatric)",80-84,May,persons,due to COVID-19,996
+England,"Hospital (acute or community, not psychiatric)",80-84,May,males,due to COVID-19,585
+England,"Hospital (acute or community, not psychiatric)",80-84,May,females,due to COVID-19,411
+England,"Hospital (acute or community, not psychiatric)",80-84,June,persons,due to COVID-19,300
+England,"Hospital (acute or community, not psychiatric)",80-84,June,males,due to COVID-19,187
+England,"Hospital (acute or community, not psychiatric)",80-84,June,females,due to COVID-19,113
+England,"Hospital (acute or community, not psychiatric)",85-89,March,persons,all causes,4049
+England,"Hospital (acute or community, not psychiatric)",85-89,March,males,all causes,2156
+England,"Hospital (acute or community, not psychiatric)",85-89,March,females,all causes,1893
+England,"Hospital (acute or community, not psychiatric)",85-89,April,persons,all causes,5387
+England,"Hospital (acute or community, not psychiatric)",85-89,April,males,all causes,3027
+England,"Hospital (acute or community, not psychiatric)",85-89,April,females,all causes,2360
+England,"Hospital (acute or community, not psychiatric)",85-89,May,persons,all causes,3117
+England,"Hospital (acute or community, not psychiatric)",85-89,May,males,all causes,1570
+England,"Hospital (acute or community, not psychiatric)",85-89,May,females,all causes,1547
+England,"Hospital (acute or community, not psychiatric)",85-89,June,persons,all causes,2342
+England,"Hospital (acute or community, not psychiatric)",85-89,June,males,all causes,1167
+England,"Hospital (acute or community, not psychiatric)",85-89,June,females,all causes,1175
+England,"Hospital (acute or community, not psychiatric)",85-89,March,persons,due to COVID-19,668
+England,"Hospital (acute or community, not psychiatric)",85-89,March,males,due to COVID-19,406
+England,"Hospital (acute or community, not psychiatric)",85-89,March,females,due to COVID-19,262
+England,"Hospital (acute or community, not psychiatric)",85-89,April,persons,due to COVID-19,3225
+England,"Hospital (acute or community, not psychiatric)",85-89,April,males,due to COVID-19,1928
+England,"Hospital (acute or community, not psychiatric)",85-89,April,females,due to COVID-19,1297
+England,"Hospital (acute or community, not psychiatric)",85-89,May,persons,due to COVID-19,1083
+England,"Hospital (acute or community, not psychiatric)",85-89,May,males,due to COVID-19,572
+England,"Hospital (acute or community, not psychiatric)",85-89,May,females,due to COVID-19,511
+England,"Hospital (acute or community, not psychiatric)",85-89,June,persons,due to COVID-19,306
+England,"Hospital (acute or community, not psychiatric)",85-89,June,males,due to COVID-19,172
+England,"Hospital (acute or community, not psychiatric)",85-89,June,females,due to COVID-19,134
+England,"Hospital (acute or community, not psychiatric)",90+,March,persons,all causes,3908
+England,"Hospital (acute or community, not psychiatric)",90+,March,males,all causes,1678
+England,"Hospital (acute or community, not psychiatric)",90+,March,females,all causes,2230
+England,"Hospital (acute or community, not psychiatric)",90+,April,persons,all causes,4519
+England,"Hospital (acute or community, not psychiatric)",90+,April,males,all causes,2062
+England,"Hospital (acute or community, not psychiatric)",90+,April,females,all causes,2457
+England,"Hospital (acute or community, not psychiatric)",90+,May,persons,all causes,2867
+England,"Hospital (acute or community, not psychiatric)",90+,May,males,all causes,1280
+England,"Hospital (acute or community, not psychiatric)",90+,May,females,all causes,1587
+England,"Hospital (acute or community, not psychiatric)",90+,June,persons,all causes,2079
+England,"Hospital (acute or community, not psychiatric)",90+,June,males,all causes,855
+England,"Hospital (acute or community, not psychiatric)",90+,June,females,all causes,1224
+England,"Hospital (acute or community, not psychiatric)",90+,March,persons,due to COVID-19,535
+England,"Hospital (acute or community, not psychiatric)",90+,March,males,due to COVID-19,273
+England,"Hospital (acute or community, not psychiatric)",90+,March,females,due to COVID-19,262
+England,"Hospital (acute or community, not psychiatric)",90+,April,persons,due to COVID-19,2631
+England,"Hospital (acute or community, not psychiatric)",90+,April,males,due to COVID-19,1303
+England,"Hospital (acute or community, not psychiatric)",90+,April,females,due to COVID-19,1328
+England,"Hospital (acute or community, not psychiatric)",90+,May,persons,due to COVID-19,960
+England,"Hospital (acute or community, not psychiatric)",90+,May,males,due to COVID-19,447
+England,"Hospital (acute or community, not psychiatric)",90+,May,females,due to COVID-19,513
+England,"Hospital (acute or community, not psychiatric)",90+,June,persons,due to COVID-19,259
+England,"Hospital (acute or community, not psychiatric)",90+,June,males,due to COVID-19,133
+England,"Hospital (acute or community, not psychiatric)",90+,June,females,due to COVID-19,126
+England,Hospice,Under 65,March,persons,all causes,631
+England,Hospice,Under 65,March,males,all causes,303
+England,Hospice,Under 65,March,females,all causes,328
+England,Hospice,Under 65,April,persons,all causes,510
+England,Hospice,Under 65,April,males,all causes,223
+England,Hospice,Under 65,April,females,all causes,287
+England,Hospice,Under 65,May,persons,all causes,457
+England,Hospice,Under 65,May,males,all causes,216
+England,Hospice,Under 65,May,females,all causes,241
+England,Hospice,Under 65,June,persons,all causes,451
+England,Hospice,Under 65,June,males,all causes,208
+England,Hospice,Under 65,June,females,all causes,243
+England,Hospice,Under 65,March,persons,due to COVID-19,4
+England,Hospice,Under 65,March,males,due to COVID-19,1
+England,Hospice,Under 65,March,females,due to COVID-19,3
+England,Hospice,Under 65,April,persons,due to COVID-19,27
+England,Hospice,Under 65,April,males,due to COVID-19,8
+England,Hospice,Under 65,April,females,due to COVID-19,19
+England,Hospice,Under 65,May,persons,due to COVID-19,14
+England,Hospice,Under 65,May,males,due to COVID-19,9
+England,Hospice,Under 65,May,females,due to COVID-19,5
+England,Hospice,Under 65,June,persons,due to COVID-19,2
+England,Hospice,Under 65,June,males,due to COVID-19,2
+England,Hospice,Under 65,June,females,due to COVID-19,0
+England,Hospice,65-69,March,persons,all causes,283
+England,Hospice,65-69,March,males,all causes,156
+England,Hospice,65-69,March,females,all causes,127
+England,Hospice,65-69,April,persons,all causes,242
+England,Hospice,65-69,April,males,all causes,131
+England,Hospice,65-69,April,females,all causes,111
+England,Hospice,65-69,May,persons,all causes,225
+England,Hospice,65-69,May,males,all causes,128
+England,Hospice,65-69,May,females,all causes,97
+England,Hospice,65-69,June,persons,all causes,205
+England,Hospice,65-69,June,males,all causes,113
+England,Hospice,65-69,June,females,all causes,92
+England,Hospice,65-69,March,persons,due to COVID-19,2
+England,Hospice,65-69,March,males,due to COVID-19,0
+England,Hospice,65-69,March,females,due to COVID-19,2
+England,Hospice,65-69,April,persons,due to COVID-19,20
+England,Hospice,65-69,April,males,due to COVID-19,10
+England,Hospice,65-69,April,females,due to COVID-19,10
+England,Hospice,65-69,May,persons,due to COVID-19,9
+England,Hospice,65-69,May,males,due to COVID-19,5
+England,Hospice,65-69,May,females,due to COVID-19,4
+England,Hospice,65-69,June,persons,due to COVID-19,2
+England,Hospice,65-69,June,males,due to COVID-19,1
+England,Hospice,65-69,June,females,due to COVID-19,1
+England,Hospice,70-74,March,persons,all causes,352
+England,Hospice,70-74,March,males,all causes,185
+England,Hospice,70-74,March,females,all causes,167
+England,Hospice,70-74,April,persons,all causes,342
+England,Hospice,70-74,April,males,all causes,184
+England,Hospice,70-74,April,females,all causes,158
+England,Hospice,70-74,May,persons,all causes,333
+England,Hospice,70-74,May,males,all causes,184
+England,Hospice,70-74,May,females,all causes,149
+England,Hospice,70-74,June,persons,all causes,318
+England,Hospice,70-74,June,males,all causes,159
+England,Hospice,70-74,June,females,all causes,159
+England,Hospice,70-74,March,persons,due to COVID-19,1
+England,Hospice,70-74,March,males,due to COVID-19,1
+England,Hospice,70-74,March,females,due to COVID-19,0
+England,Hospice,70-74,April,persons,due to COVID-19,32
+England,Hospice,70-74,April,males,due to COVID-19,18
+England,Hospice,70-74,April,females,due to COVID-19,14
+England,Hospice,70-74,May,persons,due to COVID-19,22
+England,Hospice,70-74,May,males,due to COVID-19,15
+England,Hospice,70-74,May,females,due to COVID-19,7
+England,Hospice,70-74,June,persons,due to COVID-19,2
+England,Hospice,70-74,June,males,due to COVID-19,2
+England,Hospice,70-74,June,females,due to COVID-19,0
+England,Hospice,75-79,March,persons,all causes,334
+England,Hospice,75-79,March,males,all causes,170
+England,Hospice,75-79,March,females,all causes,164
+England,Hospice,75-79,April,persons,all causes,317
+England,Hospice,75-79,April,males,all causes,188
+England,Hospice,75-79,April,females,all causes,129
+England,Hospice,75-79,May,persons,all causes,311
+England,Hospice,75-79,May,males,all causes,162
+England,Hospice,75-79,May,females,all causes,149
+England,Hospice,75-79,June,persons,all causes,309
+England,Hospice,75-79,June,males,all causes,164
+England,Hospice,75-79,June,females,all causes,145
+England,Hospice,75-79,March,persons,due to COVID-19,3
+England,Hospice,75-79,March,males,due to COVID-19,1
+England,Hospice,75-79,March,females,due to COVID-19,2
+England,Hospice,75-79,April,persons,due to COVID-19,27
+England,Hospice,75-79,April,males,due to COVID-19,17
+England,Hospice,75-79,April,females,due to COVID-19,10
+England,Hospice,75-79,May,persons,due to COVID-19,15
+England,Hospice,75-79,May,males,due to COVID-19,6
+England,Hospice,75-79,May,females,due to COVID-19,9
+England,Hospice,75-79,June,persons,due to COVID-19,6
+England,Hospice,75-79,June,males,due to COVID-19,5
+England,Hospice,75-79,June,females,due to COVID-19,1
+England,Hospice,80-84,March,persons,all causes,338
+England,Hospice,80-84,March,males,all causes,170
+England,Hospice,80-84,March,females,all causes,168
+England,Hospice,80-84,April,persons,all causes,306
+England,Hospice,80-84,April,males,all causes,165
+England,Hospice,80-84,April,females,all causes,141
+England,Hospice,80-84,May,persons,all causes,266
+England,Hospice,80-84,May,males,all causes,142
+England,Hospice,80-84,May,females,all causes,124
+England,Hospice,80-84,June,persons,all causes,258
+England,Hospice,80-84,June,males,all causes,127
+England,Hospice,80-84,June,females,all causes,131
+England,Hospice,80-84,March,persons,due to COVID-19,3
+England,Hospice,80-84,March,males,due to COVID-19,1
+England,Hospice,80-84,March,females,due to COVID-19,2
+England,Hospice,80-84,April,persons,due to COVID-19,51
+England,Hospice,80-84,April,males,due to COVID-19,35
+England,Hospice,80-84,April,females,due to COVID-19,16
+England,Hospice,80-84,May,persons,due to COVID-19,24
+England,Hospice,80-84,May,males,due to COVID-19,14
+England,Hospice,80-84,May,females,due to COVID-19,10
+England,Hospice,80-84,June,persons,due to COVID-19,4
+England,Hospice,80-84,June,males,due to COVID-19,3
+England,Hospice,80-84,June,females,due to COVID-19,1
+England,Hospice,85-89,March,persons,all causes,202
+England,Hospice,85-89,March,males,all causes,112
+England,Hospice,85-89,March,females,all causes,90
+England,Hospice,85-89,April,persons,all causes,266
+England,Hospice,85-89,April,males,all causes,123
+England,Hospice,85-89,April,females,all causes,143
+England,Hospice,85-89,May,persons,all causes,233
+England,Hospice,85-89,May,males,all causes,112
+England,Hospice,85-89,May,females,all causes,121
+England,Hospice,85-89,June,persons,all causes,213
+England,Hospice,85-89,June,males,all causes,112
+England,Hospice,85-89,June,females,all causes,101
+England,Hospice,85-89,March,persons,due to COVID-19,0
+England,Hospice,85-89,March,males,due to COVID-19,0
+England,Hospice,85-89,March,females,due to COVID-19,0
+England,Hospice,85-89,April,persons,due to COVID-19,40
+England,Hospice,85-89,April,males,due to COVID-19,21
+England,Hospice,85-89,April,females,due to COVID-19,19
+England,Hospice,85-89,May,persons,due to COVID-19,21
+England,Hospice,85-89,May,males,due to COVID-19,12
+England,Hospice,85-89,May,females,due to COVID-19,9
+England,Hospice,85-89,June,persons,due to COVID-19,8
+England,Hospice,85-89,June,males,due to COVID-19,2
+England,Hospice,85-89,June,females,due to COVID-19,6
+England,Hospice,90+,March,persons,all causes,153
+England,Hospice,90+,March,males,all causes,75
+England,Hospice,90+,March,females,all causes,78
+England,Hospice,90+,April,persons,all causes,198
+England,Hospice,90+,April,males,all causes,80
+England,Hospice,90+,April,females,all causes,118
+England,Hospice,90+,May,persons,all causes,166
+England,Hospice,90+,May,males,all causes,73
+England,Hospice,90+,May,females,all causes,93
+England,Hospice,90+,June,persons,all causes,140
+England,Hospice,90+,June,males,all causes,61
+England,Hospice,90+,June,females,all causes,79
+England,Hospice,90+,March,persons,due to COVID-19,3
+England,Hospice,90+,March,males,due to COVID-19,1
+England,Hospice,90+,March,females,due to COVID-19,2
+England,Hospice,90+,April,persons,due to COVID-19,43
+England,Hospice,90+,April,males,due to COVID-19,18
+England,Hospice,90+,April,females,due to COVID-19,25
+England,Hospice,90+,May,persons,due to COVID-19,25
+England,Hospice,90+,May,males,due to COVID-19,11
+England,Hospice,90+,May,females,due to COVID-19,14
+England,Hospice,90+,June,persons,due to COVID-19,5
+England,Hospice,90+,June,males,due to COVID-19,1
+England,Hospice,90+,June,females,due to COVID-19,4
+England,Care home,Under 65,March,persons,all causes,239
+England,Care home,Under 65,March,males,all causes,142
+England,Care home,Under 65,March,females,all causes,97
+England,Care home,Under 65,April,persons,all causes,371
+England,Care home,Under 65,April,males,all causes,215
+England,Care home,Under 65,April,females,all causes,156
+England,Care home,Under 65,May,persons,all causes,212
+England,Care home,Under 65,May,males,all causes,123
+England,Care home,Under 65,May,females,all causes,89
+England,Care home,Under 65,June,persons,all causes,124
+England,Care home,Under 65,June,males,all causes,66
+England,Care home,Under 65,June,females,all causes,58
+England,Care home,Under 65,March,persons,due to COVID-19,8
+England,Care home,Under 65,March,males,due to COVID-19,6
+England,Care home,Under 65,March,females,due to COVID-19,2
+England,Care home,Under 65,April,persons,due to COVID-19,89
+England,Care home,Under 65,April,males,due to COVID-19,54
+England,Care home,Under 65,April,females,due to COVID-19,35
+England,Care home,Under 65,May,persons,due to COVID-19,41
+England,Care home,Under 65,May,males,due to COVID-19,22
+England,Care home,Under 65,May,females,due to COVID-19,19
+England,Care home,Under 65,June,persons,due to COVID-19,11
+England,Care home,Under 65,June,males,due to COVID-19,6
+England,Care home,Under 65,June,females,due to COVID-19,5
+England,Care home,65-69,March,persons,all causes,251
+England,Care home,65-69,March,males,all causes,139
+England,Care home,65-69,March,females,all causes,112
+England,Care home,65-69,April,persons,all causes,441
+England,Care home,65-69,April,males,all causes,266
+England,Care home,65-69,April,females,all causes,175
+England,Care home,65-69,May,persons,all causes,210
+England,Care home,65-69,May,males,all causes,132
+England,Care home,65-69,May,females,all causes,78
+England,Care home,65-69,June,persons,all causes,126
+England,Care home,65-69,June,males,all causes,83
+England,Care home,65-69,June,females,all causes,43
+England,Care home,65-69,March,persons,due to COVID-19,5
+England,Care home,65-69,March,males,due to COVID-19,5
+England,Care home,65-69,March,females,due to COVID-19,0
+England,Care home,65-69,April,persons,due to COVID-19,143
+England,Care home,65-69,April,males,due to COVID-19,92
+England,Care home,65-69,April,females,due to COVID-19,51
+England,Care home,65-69,May,persons,due to COVID-19,49
+England,Care home,65-69,May,males,due to COVID-19,35
+England,Care home,65-69,May,females,due to COVID-19,14
+England,Care home,65-69,June,persons,due to COVID-19,10
+England,Care home,65-69,June,males,due to COVID-19,6
+England,Care home,65-69,June,females,due to COVID-19,4
+England,Care home,70-74,March,persons,all causes,535
+England,Care home,70-74,March,males,all causes,291
+England,Care home,70-74,March,females,all causes,244
+England,Care home,70-74,April,persons,all causes,1224
+England,Care home,70-74,April,males,all causes,652
+England,Care home,70-74,April,females,all causes,572
+England,Care home,70-74,May,persons,all causes,567
+England,Care home,70-74,May,males,all causes,294
+England,Care home,70-74,May,females,all causes,273
+England,Care home,70-74,June,persons,all causes,356
+England,Care home,70-74,June,males,all causes,194
+England,Care home,70-74,June,females,all causes,162
+England,Care home,70-74,March,persons,due to COVID-19,18
+England,Care home,70-74,March,males,due to COVID-19,13
+England,Care home,70-74,March,females,due to COVID-19,5
+England,Care home,70-74,April,persons,due to COVID-19,398
+England,Care home,70-74,April,males,due to COVID-19,222
+England,Care home,70-74,April,females,due to COVID-19,176
+England,Care home,70-74,May,persons,due to COVID-19,182
+England,Care home,70-74,May,males,due to COVID-19,92
+England,Care home,70-74,May,females,due to COVID-19,90
+England,Care home,70-74,June,persons,due to COVID-19,36
+England,Care home,70-74,June,males,due to COVID-19,22
+England,Care home,70-74,June,females,due to COVID-19,14
+England,Care home,75-79,March,persons,all causes,1016
+England,Care home,75-79,March,males,all causes,534
+England,Care home,75-79,March,females,all causes,482
+England,Care home,75-79,April,persons,all causes,2484
+England,Care home,75-79,April,males,all causes,1311
+England,Care home,75-79,April,females,all causes,1173
+England,Care home,75-79,May,persons,all causes,1207
+England,Care home,75-79,May,males,all causes,625
+England,Care home,75-79,May,females,all causes,582
+England,Care home,75-79,June,persons,all causes,610
+England,Care home,75-79,June,males,all causes,302
+England,Care home,75-79,June,females,all causes,308
+England,Care home,75-79,March,persons,due to COVID-19,23
+England,Care home,75-79,March,males,due to COVID-19,19
+England,Care home,75-79,March,females,due to COVID-19,4
+England,Care home,75-79,April,persons,due to COVID-19,855
+England,Care home,75-79,April,males,due to COVID-19,491
+England,Care home,75-79,April,females,due to COVID-19,364
+England,Care home,75-79,May,persons,due to COVID-19,440
+England,Care home,75-79,May,males,due to COVID-19,241
+England,Care home,75-79,May,females,due to COVID-19,199
+England,Care home,75-79,June,persons,due to COVID-19,75
+England,Care home,75-79,June,males,due to COVID-19,37
+England,Care home,75-79,June,females,due to COVID-19,38
+England,Care home,80-84,March,persons,all causes,1921
+England,Care home,80-84,March,males,all causes,908
+England,Care home,80-84,March,females,all causes,1013
+England,Care home,80-84,April,persons,all causes,4724
+England,Care home,80-84,April,males,all causes,2265
+England,Care home,80-84,April,females,all causes,2459
+England,Care home,80-84,May,persons,all causes,2342
+England,Care home,80-84,May,males,all causes,1015
+England,Care home,80-84,May,females,all causes,1327
+England,Care home,80-84,June,persons,all causes,1219
+England,Care home,80-84,June,males,all causes,525
+England,Care home,80-84,June,females,all causes,694
+England,Care home,80-84,March,persons,due to COVID-19,51
+England,Care home,80-84,March,males,due to COVID-19,26
+England,Care home,80-84,March,females,due to COVID-19,25
+England,Care home,80-84,April,persons,due to COVID-19,1586
+England,Care home,80-84,April,males,due to COVID-19,807
+England,Care home,80-84,April,females,due to COVID-19,779
+England,Care home,80-84,May,persons,due to COVID-19,811
+England,Care home,80-84,May,males,due to COVID-19,389
+England,Care home,80-84,May,females,due to COVID-19,422
+England,Care home,80-84,June,persons,due to COVID-19,142
+England,Care home,80-84,June,males,due to COVID-19,64
+England,Care home,80-84,June,females,due to COVID-19,78
+England,Care home,85-89,March,persons,all causes,2976
+England,Care home,85-89,March,males,all causes,1208
+England,Care home,85-89,March,females,all causes,1768
+England,Care home,85-89,April,persons,all causes,6778
+England,Care home,85-89,April,males,all causes,2749
+England,Care home,85-89,April,females,all causes,4029
+England,Care home,85-89,May,persons,all causes,3469
+England,Care home,85-89,May,males,all causes,1303
+England,Care home,85-89,May,females,all causes,2166
+England,Care home,85-89,June,persons,all causes,1839
+England,Care home,85-89,June,males,all causes,678
+England,Care home,85-89,June,females,all causes,1161
+England,Care home,85-89,March,persons,due to COVID-19,81
+England,Care home,85-89,March,males,due to COVID-19,36
+England,Care home,85-89,March,females,due to COVID-19,45
+England,Care home,85-89,April,persons,due to COVID-19,2042
+England,Care home,85-89,April,males,due to COVID-19,929
+England,Care home,85-89,April,females,due to COVID-19,1113
+England,Care home,85-89,May,persons,due to COVID-19,1118
+England,Care home,85-89,May,males,due to COVID-19,440
+England,Care home,85-89,May,females,due to COVID-19,678
+England,Care home,85-89,June,persons,due to COVID-19,207
+England,Care home,85-89,June,males,due to COVID-19,77
+England,Care home,85-89,June,females,due to COVID-19,130
+England,Care home,90+,March,persons,all causes,4857
+England,Care home,90+,March,males,all causes,1413
+England,Care home,90+,March,females,all causes,3444
+England,Care home,90+,April,persons,all causes,10432
+England,Care home,90+,April,males,all causes,3121
+England,Care home,90+,April,females,all causes,7311
+England,Care home,90+,May,persons,all causes,5840
+England,Care home,90+,May,males,all causes,1503
+England,Care home,90+,May,females,all causes,4337
+England,Care home,90+,June,persons,all causes,3254
+England,Care home,90+,June,males,all causes,867
+England,Care home,90+,June,females,all causes,2387
+England,Care home,90+,March,persons,due to COVID-19,71
+England,Care home,90+,March,males,due to COVID-19,27
+England,Care home,90+,March,females,due to COVID-19,44
+England,Care home,90+,April,persons,due to COVID-19,2889
+England,Care home,90+,April,males,due to COVID-19,1028
+England,Care home,90+,April,females,due to COVID-19,1861
+England,Care home,90+,May,persons,due to COVID-19,1689
+England,Care home,90+,May,males,due to COVID-19,491
+England,Care home,90+,May,females,due to COVID-19,1198
+England,Care home,90+,June,persons,due to COVID-19,347
+England,Care home,90+,June,males,due to COVID-19,101
+England,Care home,90+,June,females,due to COVID-19,246
+England,Other,Under 65,March,persons,all causes,29
+England,Other,Under 65,March,males,all causes,19
+England,Other,Under 65,March,females,all causes,10
+England,Other,Under 65,April,persons,all causes,57
+England,Other,Under 65,April,males,all causes,36
+England,Other,Under 65,April,females,all causes,21
+England,Other,Under 65,May,persons,all causes,25
+England,Other,Under 65,May,males,all causes,15
+England,Other,Under 65,May,females,all causes,10
+England,Other,Under 65,June,persons,all causes,13
+England,Other,Under 65,June,males,all causes,10
+England,Other,Under 65,June,females,all causes,3
+England,Other,Under 65,March,persons,due to COVID-19,2
+England,Other,Under 65,March,males,due to COVID-19,2
+England,Other,Under 65,March,females,due to COVID-19,0
+England,Other,Under 65,April,persons,due to COVID-19,14
+England,Other,Under 65,April,males,due to COVID-19,10
+England,Other,Under 65,April,females,due to COVID-19,4
+England,Other,Under 65,May,persons,due to COVID-19,4
+England,Other,Under 65,May,males,due to COVID-19,3
+England,Other,Under 65,May,females,due to COVID-19,1
+England,Other,Under 65,June,persons,due to COVID-19,0
+England,Other,Under 65,June,males,due to COVID-19,0
+England,Other,Under 65,June,females,due to COVID-19,0
+England,Other,65-69,March,persons,all causes,9
+England,Other,65-69,March,males,all causes,5
+England,Other,65-69,March,females,all causes,4
+England,Other,65-69,April,persons,all causes,10
+England,Other,65-69,April,males,all causes,7
+England,Other,65-69,April,females,all causes,3
+England,Other,65-69,May,persons,all causes,9
+England,Other,65-69,May,males,all causes,5
+England,Other,65-69,May,females,all causes,4
+England,Other,65-69,June,persons,all causes,3
+England,Other,65-69,June,males,all causes,1
+England,Other,65-69,June,females,all causes,2
+England,Other,65-69,March,persons,due to COVID-19,1
+England,Other,65-69,March,males,due to COVID-19,0
+England,Other,65-69,March,females,due to COVID-19,1
+England,Other,65-69,April,persons,due to COVID-19,5
+England,Other,65-69,April,males,due to COVID-19,4
+England,Other,65-69,April,females,due to COVID-19,1
+England,Other,65-69,May,persons,due to COVID-19,3
+England,Other,65-69,May,males,due to COVID-19,1
+England,Other,65-69,May,females,due to COVID-19,2
+England,Other,65-69,June,persons,due to COVID-19,1
+England,Other,65-69,June,males,due to COVID-19,1
+England,Other,65-69,June,females,due to COVID-19,0
+England,Other,70-74,March,persons,all causes,11
+England,Other,70-74,March,males,all causes,4
+England,Other,70-74,March,females,all causes,7
+England,Other,70-74,April,persons,all causes,28
+England,Other,70-74,April,males,all causes,17
+England,Other,70-74,April,females,all causes,11
+England,Other,70-74,May,persons,all causes,18
+England,Other,70-74,May,males,all causes,13
+England,Other,70-74,May,females,all causes,5
+England,Other,70-74,June,persons,all causes,8
+England,Other,70-74,June,males,all causes,7
+England,Other,70-74,June,females,all causes,1
+England,Other,70-74,March,persons,due to COVID-19,2
+England,Other,70-74,March,males,due to COVID-19,1
+England,Other,70-74,March,females,due to COVID-19,1
+England,Other,70-74,April,persons,due to COVID-19,8
+England,Other,70-74,April,males,due to COVID-19,3
+England,Other,70-74,April,females,due to COVID-19,5
+England,Other,70-74,May,persons,due to COVID-19,5
+England,Other,70-74,May,males,due to COVID-19,5
+England,Other,70-74,May,females,due to COVID-19,0
+England,Other,70-74,June,persons,due to COVID-19,0
+England,Other,70-74,June,males,due to COVID-19,0
+England,Other,70-74,June,females,due to COVID-19,0
+England,Other,75-79,March,persons,all causes,15
+England,Other,75-79,March,males,all causes,9
+England,Other,75-79,March,females,all causes,6
+England,Other,75-79,April,persons,all causes,39
+England,Other,75-79,April,males,all causes,26
+England,Other,75-79,April,females,all causes,13
+England,Other,75-79,May,persons,all causes,19
+England,Other,75-79,May,males,all causes,14
+England,Other,75-79,May,females,all causes,5
+England,Other,75-79,June,persons,all causes,10
+England,Other,75-79,June,males,all causes,3
+England,Other,75-79,June,females,all causes,7
+England,Other,75-79,March,persons,due to COVID-19,0
+England,Other,75-79,March,males,due to COVID-19,0
+England,Other,75-79,March,females,due to COVID-19,0
+England,Other,75-79,April,persons,due to COVID-19,16
+England,Other,75-79,April,males,due to COVID-19,13
+England,Other,75-79,April,females,due to COVID-19,3
+England,Other,75-79,May,persons,due to COVID-19,6
+England,Other,75-79,May,males,due to COVID-19,4
+England,Other,75-79,May,females,due to COVID-19,2
+England,Other,75-79,June,persons,due to COVID-19,1
+England,Other,75-79,June,males,due to COVID-19,0
+England,Other,75-79,June,females,due to COVID-19,1
+England,Other,80-84,March,persons,all causes,16
+England,Other,80-84,March,males,all causes,11
+England,Other,80-84,March,females,all causes,5
+England,Other,80-84,April,persons,all causes,65
+England,Other,80-84,April,males,all causes,28
+England,Other,80-84,April,females,all causes,37
+England,Other,80-84,May,persons,all causes,24
+England,Other,80-84,May,males,all causes,17
+England,Other,80-84,May,females,all causes,7
+England,Other,80-84,June,persons,all causes,14
+England,Other,80-84,June,males,all causes,7
+England,Other,80-84,June,females,all causes,7
+England,Other,80-84,March,persons,due to COVID-19,0
+England,Other,80-84,March,males,due to COVID-19,0
+England,Other,80-84,March,females,due to COVID-19,0
+England,Other,80-84,April,persons,due to COVID-19,26
+England,Other,80-84,April,males,due to COVID-19,15
+England,Other,80-84,April,females,due to COVID-19,11
+England,Other,80-84,May,persons,due to COVID-19,4
+England,Other,80-84,May,males,due to COVID-19,2
+England,Other,80-84,May,females,due to COVID-19,2
+England,Other,80-84,June,persons,due to COVID-19,0
+England,Other,80-84,June,males,due to COVID-19,0
+England,Other,80-84,June,females,due to COVID-19,0
+England,Other,85-89,March,persons,all causes,26
+England,Other,85-89,March,males,all causes,8
+England,Other,85-89,March,females,all causes,18
+England,Other,85-89,April,persons,all causes,89
+England,Other,85-89,April,males,all causes,39
+England,Other,85-89,April,females,all causes,50
+England,Other,85-89,May,persons,all causes,35
+England,Other,85-89,May,males,all causes,19
+England,Other,85-89,May,females,all causes,16
+England,Other,85-89,June,persons,all causes,21
+England,Other,85-89,June,males,all causes,7
+England,Other,85-89,June,females,all causes,14
+England,Other,85-89,March,persons,due to COVID-19,0
+England,Other,85-89,March,males,due to COVID-19,0
+England,Other,85-89,March,females,due to COVID-19,0
+England,Other,85-89,April,persons,due to COVID-19,29
+England,Other,85-89,April,males,due to COVID-19,15
+England,Other,85-89,April,females,due to COVID-19,14
+England,Other,85-89,May,persons,due to COVID-19,12
+England,Other,85-89,May,males,due to COVID-19,8
+England,Other,85-89,May,females,due to COVID-19,4
+England,Other,85-89,June,persons,due to COVID-19,0
+England,Other,85-89,June,males,due to COVID-19,0
+England,Other,85-89,June,females,due to COVID-19,0
+England,Other,90+,March,persons,all causes,54
+England,Other,90+,March,males,all causes,20
+England,Other,90+,March,females,all causes,34
+England,Other,90+,April,persons,all causes,114
+England,Other,90+,April,males,all causes,51
+England,Other,90+,April,females,all causes,63
+England,Other,90+,May,persons,all causes,58
+England,Other,90+,May,males,all causes,16
+England,Other,90+,May,females,all causes,42
+England,Other,90+,June,persons,all causes,37
+England,Other,90+,June,males,all causes,12
+England,Other,90+,June,females,all causes,25
+England,Other,90+,March,persons,due to COVID-19,1
+England,Other,90+,March,males,due to COVID-19,0
+England,Other,90+,March,females,due to COVID-19,1
+England,Other,90+,April,persons,due to COVID-19,28
+England,Other,90+,April,males,due to COVID-19,16
+England,Other,90+,April,females,due to COVID-19,12
+England,Other,90+,May,persons,due to COVID-19,12
+England,Other,90+,May,males,due to COVID-19,4
+England,Other,90+,May,females,due to COVID-19,8
+England,Other,90+,June,persons,due to COVID-19,4
+England,Other,90+,June,males,due to COVID-19,2
+England,Other,90+,June,females,due to COVID-19,2
+England,Elsewhere,Under 65,March,persons,all causes,228
+England,Elsewhere,Under 65,March,males,all causes,170
+England,Elsewhere,Under 65,March,females,all causes,58
+England,Elsewhere,Under 65,April,persons,all causes,226
+England,Elsewhere,Under 65,April,males,all causes,155
+England,Elsewhere,Under 65,April,females,all causes,71
+England,Elsewhere,Under 65,May,persons,all causes,227
+England,Elsewhere,Under 65,May,males,all causes,144
+England,Elsewhere,Under 65,May,females,all causes,83
+England,Elsewhere,Under 65,June,persons,all causes,120
+England,Elsewhere,Under 65,June,males,all causes,69
+England,Elsewhere,Under 65,June,females,all causes,51
+England,Elsewhere,Under 65,March,persons,due to COVID-19,6
+England,Elsewhere,Under 65,March,males,due to COVID-19,4
+England,Elsewhere,Under 65,March,females,due to COVID-19,2
+England,Elsewhere,Under 65,April,persons,due to COVID-19,32
+England,Elsewhere,Under 65,April,males,due to COVID-19,22
+England,Elsewhere,Under 65,April,females,due to COVID-19,10
+England,Elsewhere,Under 65,May,persons,due to COVID-19,7
+England,Elsewhere,Under 65,May,males,due to COVID-19,4
+England,Elsewhere,Under 65,May,females,due to COVID-19,3
+England,Elsewhere,Under 65,June,persons,due to COVID-19,0
+England,Elsewhere,Under 65,June,males,due to COVID-19,0
+England,Elsewhere,Under 65,June,females,due to COVID-19,0
+England,Elsewhere,65-69,March,persons,all causes,67
+England,Elsewhere,65-69,March,males,all causes,46
+England,Elsewhere,65-69,March,females,all causes,21
+England,Elsewhere,65-69,April,persons,all causes,66
+England,Elsewhere,65-69,April,males,all causes,44
+England,Elsewhere,65-69,April,females,all causes,22
+England,Elsewhere,65-69,May,persons,all causes,47
+England,Elsewhere,65-69,May,males,all causes,29
+England,Elsewhere,65-69,May,females,all causes,18
+England,Elsewhere,65-69,June,persons,all causes,49
+England,Elsewhere,65-69,June,males,all causes,26
+England,Elsewhere,65-69,June,females,all causes,23
+England,Elsewhere,65-69,March,persons,due to COVID-19,4
+England,Elsewhere,65-69,March,males,due to COVID-19,3
+England,Elsewhere,65-69,March,females,due to COVID-19,1
+England,Elsewhere,65-69,April,persons,due to COVID-19,5
+England,Elsewhere,65-69,April,males,due to COVID-19,4
+England,Elsewhere,65-69,April,females,due to COVID-19,1
+England,Elsewhere,65-69,May,persons,due to COVID-19,0
+England,Elsewhere,65-69,May,males,due to COVID-19,0
+England,Elsewhere,65-69,May,females,due to COVID-19,0
+England,Elsewhere,65-69,June,persons,due to COVID-19,0
+England,Elsewhere,65-69,June,males,due to COVID-19,0
+England,Elsewhere,65-69,June,females,due to COVID-19,0
+England,Elsewhere,70-74,March,persons,all causes,62
+England,Elsewhere,70-74,March,males,all causes,35
+England,Elsewhere,70-74,March,females,all causes,27
+England,Elsewhere,70-74,April,persons,all causes,100
+England,Elsewhere,70-74,April,males,all causes,58
+England,Elsewhere,70-74,April,females,all causes,42
+England,Elsewhere,70-74,May,persons,all causes,86
+England,Elsewhere,70-74,May,males,all causes,43
+England,Elsewhere,70-74,May,females,all causes,43
+England,Elsewhere,70-74,June,persons,all causes,65
+England,Elsewhere,70-74,June,males,all causes,43
+England,Elsewhere,70-74,June,females,all causes,22
+England,Elsewhere,70-74,March,persons,due to COVID-19,1
+England,Elsewhere,70-74,March,males,due to COVID-19,0
+England,Elsewhere,70-74,March,females,due to COVID-19,1
+England,Elsewhere,70-74,April,persons,due to COVID-19,12
+England,Elsewhere,70-74,April,males,due to COVID-19,7
+England,Elsewhere,70-74,April,females,due to COVID-19,5
+England,Elsewhere,70-74,May,persons,due to COVID-19,1
+England,Elsewhere,70-74,May,males,due to COVID-19,1
+England,Elsewhere,70-74,May,females,due to COVID-19,0
+England,Elsewhere,70-74,June,persons,due to COVID-19,0
+England,Elsewhere,70-74,June,males,due to COVID-19,0
+England,Elsewhere,70-74,June,females,due to COVID-19,0
+England,Elsewhere,75-79,March,persons,all causes,77
+England,Elsewhere,75-79,March,males,all causes,38
+England,Elsewhere,75-79,March,females,all causes,39
+England,Elsewhere,75-79,April,persons,all causes,105
+England,Elsewhere,75-79,April,males,all causes,46
+England,Elsewhere,75-79,April,females,all causes,59
+England,Elsewhere,75-79,May,persons,all causes,79
+England,Elsewhere,75-79,May,males,all causes,35
+England,Elsewhere,75-79,May,females,all causes,44
+England,Elsewhere,75-79,June,persons,all causes,67
+England,Elsewhere,75-79,June,males,all causes,26
+England,Elsewhere,75-79,June,females,all causes,41
+England,Elsewhere,75-79,March,persons,due to COVID-19,1
+England,Elsewhere,75-79,March,males,due to COVID-19,1
+England,Elsewhere,75-79,March,females,due to COVID-19,0
+England,Elsewhere,75-79,April,persons,due to COVID-19,13
+England,Elsewhere,75-79,April,males,due to COVID-19,7
+England,Elsewhere,75-79,April,females,due to COVID-19,6
+England,Elsewhere,75-79,May,persons,due to COVID-19,1
+England,Elsewhere,75-79,May,males,due to COVID-19,0
+England,Elsewhere,75-79,May,females,due to COVID-19,1
+England,Elsewhere,75-79,June,persons,due to COVID-19,1
+England,Elsewhere,75-79,June,males,due to COVID-19,0
+England,Elsewhere,75-79,June,females,due to COVID-19,1
+England,Elsewhere,80-84,March,persons,all causes,81
+England,Elsewhere,80-84,March,males,all causes,37
+England,Elsewhere,80-84,March,females,all causes,44
+England,Elsewhere,80-84,April,persons,all causes,149
+England,Elsewhere,80-84,April,males,all causes,56
+England,Elsewhere,80-84,April,females,all causes,93
+England,Elsewhere,80-84,May,persons,all causes,114
+England,Elsewhere,80-84,May,males,all causes,56
+England,Elsewhere,80-84,May,females,all causes,58
+England,Elsewhere,80-84,June,persons,all causes,77
+England,Elsewhere,80-84,June,males,all causes,40
+England,Elsewhere,80-84,June,females,all causes,37
+England,Elsewhere,80-84,March,persons,due to COVID-19,7
+England,Elsewhere,80-84,March,males,due to COVID-19,2
+England,Elsewhere,80-84,March,females,due to COVID-19,5
+England,Elsewhere,80-84,April,persons,due to COVID-19,17
+England,Elsewhere,80-84,April,males,due to COVID-19,7
+England,Elsewhere,80-84,April,females,due to COVID-19,10
+England,Elsewhere,80-84,May,persons,due to COVID-19,4
+England,Elsewhere,80-84,May,males,due to COVID-19,2
+England,Elsewhere,80-84,May,females,due to COVID-19,2
+England,Elsewhere,80-84,June,persons,due to COVID-19,0
+England,Elsewhere,80-84,June,males,due to COVID-19,0
+England,Elsewhere,80-84,June,females,due to COVID-19,0
+England,Elsewhere,85-89,March,persons,all causes,87
+England,Elsewhere,85-89,March,males,all causes,45
+England,Elsewhere,85-89,March,females,all causes,42
+England,Elsewhere,85-89,April,persons,all causes,150
+England,Elsewhere,85-89,April,males,all causes,61
+England,Elsewhere,85-89,April,females,all causes,89
+England,Elsewhere,85-89,May,persons,all causes,102
+England,Elsewhere,85-89,May,males,all causes,40
+England,Elsewhere,85-89,May,females,all causes,62
+England,Elsewhere,85-89,June,persons,all causes,68
+England,Elsewhere,85-89,June,males,all causes,25
+England,Elsewhere,85-89,June,females,all causes,43
+England,Elsewhere,85-89,March,persons,due to COVID-19,6
+England,Elsewhere,85-89,March,males,due to COVID-19,3
+England,Elsewhere,85-89,March,females,due to COVID-19,3
+England,Elsewhere,85-89,April,persons,due to COVID-19,11
+England,Elsewhere,85-89,April,males,due to COVID-19,6
+England,Elsewhere,85-89,April,females,due to COVID-19,5
+England,Elsewhere,85-89,May,persons,due to COVID-19,5
+England,Elsewhere,85-89,May,males,due to COVID-19,1
+England,Elsewhere,85-89,May,females,due to COVID-19,4
+England,Elsewhere,85-89,June,persons,due to COVID-19,0
+England,Elsewhere,85-89,June,males,due to COVID-19,0
+England,Elsewhere,85-89,June,females,due to COVID-19,0
+England,Elsewhere,90+,March,persons,all causes,87
+England,Elsewhere,90+,March,males,all causes,38
+England,Elsewhere,90+,March,females,all causes,49
+England,Elsewhere,90+,April,persons,all causes,149
+England,Elsewhere,90+,April,males,all causes,42
+England,Elsewhere,90+,April,females,all causes,107
+England,Elsewhere,90+,May,persons,all causes,113
+England,Elsewhere,90+,May,males,all causes,32
+England,Elsewhere,90+,May,females,all causes,81
+England,Elsewhere,90+,June,persons,all causes,89
+England,Elsewhere,90+,June,males,all causes,30
+England,Elsewhere,90+,June,females,all causes,59
+England,Elsewhere,90+,March,persons,due to COVID-19,4
+England,Elsewhere,90+,March,males,due to COVID-19,2
+England,Elsewhere,90+,March,females,due to COVID-19,2
+England,Elsewhere,90+,April,persons,due to COVID-19,13
+England,Elsewhere,90+,April,males,due to COVID-19,3
+England,Elsewhere,90+,April,females,due to COVID-19,10
+England,Elsewhere,90+,May,persons,due to COVID-19,4
+England,Elsewhere,90+,May,males,due to COVID-19,1
+England,Elsewhere,90+,May,females,due to COVID-19,3
+England,Elsewhere,90+,June,persons,due to COVID-19,0
+England,Elsewhere,90+,June,males,due to COVID-19,0
+England,Elsewhere,90+,June,females,due to COVID-19,0
+Wales,Home,Under 65,March,persons,all causes,153
+Wales,Home,Under 65,March,males,all causes,97
+Wales,Home,Under 65,March,females,all causes,56
+Wales,Home,Under 65,April,persons,all causes,192
+Wales,Home,Under 65,April,males,all causes,111
+Wales,Home,Under 65,April,females,all causes,81
+Wales,Home,Under 65,May,persons,all causes,142
+Wales,Home,Under 65,May,males,all causes,90
+Wales,Home,Under 65,May,females,all causes,52
+Wales,Home,Under 65,June,persons,all causes,131
+Wales,Home,Under 65,June,males,all causes,66
+Wales,Home,Under 65,June,females,all causes,65
+Wales,Home,Under 65,March,persons,due to COVID-19,5
+Wales,Home,Under 65,March,males,due to COVID-19,4
+Wales,Home,Under 65,March,females,due to COVID-19,1
+Wales,Home,Under 65,April,persons,due to COVID-19,15
+Wales,Home,Under 65,April,males,due to COVID-19,11
+Wales,Home,Under 65,April,females,due to COVID-19,4
+Wales,Home,Under 65,May,persons,due to COVID-19,1
+Wales,Home,Under 65,May,males,due to COVID-19,1
+Wales,Home,Under 65,May,females,due to COVID-19,0
+Wales,Home,Under 65,June,persons,due to COVID-19,0
+Wales,Home,Under 65,June,males,due to COVID-19,0
+Wales,Home,Under 65,June,females,due to COVID-19,0
+Wales,Home,65-69,March,persons,all causes,79
+Wales,Home,65-69,March,males,all causes,47
+Wales,Home,65-69,March,females,all causes,32
+Wales,Home,65-69,April,persons,all causes,101
+Wales,Home,65-69,April,males,all causes,59
+Wales,Home,65-69,April,females,all causes,42
+Wales,Home,65-69,May,persons,all causes,81
+Wales,Home,65-69,May,males,all causes,54
+Wales,Home,65-69,May,females,all causes,27
+Wales,Home,65-69,June,persons,all causes,65
+Wales,Home,65-69,June,males,all causes,36
+Wales,Home,65-69,June,females,all causes,29
+Wales,Home,65-69,March,persons,due to COVID-19,2
+Wales,Home,65-69,March,males,due to COVID-19,0
+Wales,Home,65-69,March,females,due to COVID-19,2
+Wales,Home,65-69,April,persons,due to COVID-19,4
+Wales,Home,65-69,April,males,due to COVID-19,3
+Wales,Home,65-69,April,females,due to COVID-19,1
+Wales,Home,65-69,May,persons,due to COVID-19,1
+Wales,Home,65-69,May,males,due to COVID-19,1
+Wales,Home,65-69,May,females,due to COVID-19,0
+Wales,Home,65-69,June,persons,due to COVID-19,0
+Wales,Home,65-69,June,males,due to COVID-19,0
+Wales,Home,65-69,June,females,due to COVID-19,0
+Wales,Home,70-74,March,persons,all causes,127
+Wales,Home,70-74,March,males,all causes,73
+Wales,Home,70-74,March,females,all causes,54
+Wales,Home,70-74,April,persons,all causes,129
+Wales,Home,70-74,April,males,all causes,85
+Wales,Home,70-74,April,females,all causes,44
+Wales,Home,70-74,May,persons,all causes,111
+Wales,Home,70-74,May,males,all causes,67
+Wales,Home,70-74,May,females,all causes,44
+Wales,Home,70-74,June,persons,all causes,109
+Wales,Home,70-74,June,males,all causes,61
+Wales,Home,70-74,June,females,all causes,48
+Wales,Home,70-74,March,persons,due to COVID-19,2
+Wales,Home,70-74,March,males,due to COVID-19,0
+Wales,Home,70-74,March,females,due to COVID-19,2
+Wales,Home,70-74,April,persons,due to COVID-19,9
+Wales,Home,70-74,April,males,due to COVID-19,5
+Wales,Home,70-74,April,females,due to COVID-19,4
+Wales,Home,70-74,May,persons,due to COVID-19,1
+Wales,Home,70-74,May,males,due to COVID-19,0
+Wales,Home,70-74,May,females,due to COVID-19,1
+Wales,Home,70-74,June,persons,due to COVID-19,0
+Wales,Home,70-74,June,males,due to COVID-19,0
+Wales,Home,70-74,June,females,due to COVID-19,0
+Wales,Home,75-79,March,persons,all causes,125
+Wales,Home,75-79,March,males,all causes,80
+Wales,Home,75-79,March,females,all causes,45
+Wales,Home,75-79,April,persons,all causes,153
+Wales,Home,75-79,April,males,all causes,99
+Wales,Home,75-79,April,females,all causes,54
+Wales,Home,75-79,May,persons,all causes,127
+Wales,Home,75-79,May,males,all causes,70
+Wales,Home,75-79,May,females,all causes,57
+Wales,Home,75-79,June,persons,all causes,111
+Wales,Home,75-79,June,males,all causes,73
+Wales,Home,75-79,June,females,all causes,38
+Wales,Home,75-79,March,persons,due to COVID-19,1
+Wales,Home,75-79,March,males,due to COVID-19,1
+Wales,Home,75-79,March,females,due to COVID-19,0
+Wales,Home,75-79,April,persons,due to COVID-19,3
+Wales,Home,75-79,April,males,due to COVID-19,3
+Wales,Home,75-79,April,females,due to COVID-19,0
+Wales,Home,75-79,May,persons,due to COVID-19,1
+Wales,Home,75-79,May,males,due to COVID-19,0
+Wales,Home,75-79,May,females,due to COVID-19,1
+Wales,Home,75-79,June,persons,due to COVID-19,0
+Wales,Home,75-79,June,males,due to COVID-19,0
+Wales,Home,75-79,June,females,due to COVID-19,0
+Wales,Home,80-84,March,persons,all causes,162
+Wales,Home,80-84,March,males,all causes,96
+Wales,Home,80-84,March,females,all causes,66
+Wales,Home,80-84,April,persons,all causes,162
+Wales,Home,80-84,April,males,all causes,77
+Wales,Home,80-84,April,females,all causes,85
+Wales,Home,80-84,May,persons,all causes,136
+Wales,Home,80-84,May,males,all causes,76
+Wales,Home,80-84,May,females,all causes,60
+Wales,Home,80-84,June,persons,all causes,117
+Wales,Home,80-84,June,males,all causes,71
+Wales,Home,80-84,June,females,all causes,46
+Wales,Home,80-84,March,persons,due to COVID-19,0
+Wales,Home,80-84,March,males,due to COVID-19,0
+Wales,Home,80-84,March,females,due to COVID-19,0
+Wales,Home,80-84,April,persons,due to COVID-19,10
+Wales,Home,80-84,April,males,due to COVID-19,5
+Wales,Home,80-84,April,females,due to COVID-19,5
+Wales,Home,80-84,May,persons,due to COVID-19,2
+Wales,Home,80-84,May,males,due to COVID-19,2
+Wales,Home,80-84,May,females,due to COVID-19,0
+Wales,Home,80-84,June,persons,due to COVID-19,1
+Wales,Home,80-84,June,males,due to COVID-19,0
+Wales,Home,80-84,June,females,due to COVID-19,1
+Wales,Home,85-89,March,persons,all causes,130
+Wales,Home,85-89,March,males,all causes,73
+Wales,Home,85-89,March,females,all causes,57
+Wales,Home,85-89,April,persons,all causes,182
+Wales,Home,85-89,April,males,all causes,93
+Wales,Home,85-89,April,females,all causes,89
+Wales,Home,85-89,May,persons,all causes,117
+Wales,Home,85-89,May,males,all causes,67
+Wales,Home,85-89,May,females,all causes,50
+Wales,Home,85-89,June,persons,all causes,102
+Wales,Home,85-89,June,males,all causes,51
+Wales,Home,85-89,June,females,all causes,51
+Wales,Home,85-89,March,persons,due to COVID-19,2
+Wales,Home,85-89,March,males,due to COVID-19,2
+Wales,Home,85-89,March,females,due to COVID-19,0
+Wales,Home,85-89,April,persons,due to COVID-19,15
+Wales,Home,85-89,April,males,due to COVID-19,10
+Wales,Home,85-89,April,females,due to COVID-19,5
+Wales,Home,85-89,May,persons,due to COVID-19,6
+Wales,Home,85-89,May,males,due to COVID-19,4
+Wales,Home,85-89,May,females,due to COVID-19,2
+Wales,Home,85-89,June,persons,due to COVID-19,2
+Wales,Home,85-89,June,males,due to COVID-19,0
+Wales,Home,85-89,June,females,due to COVID-19,2
+Wales,Home,90+,March,persons,all causes,104
+Wales,Home,90+,March,males,all causes,41
+Wales,Home,90+,March,females,all causes,63
+Wales,Home,90+,April,persons,all causes,164
+Wales,Home,90+,April,males,all causes,73
+Wales,Home,90+,April,females,all causes,91
+Wales,Home,90+,May,persons,all causes,138
+Wales,Home,90+,May,males,all causes,61
+Wales,Home,90+,May,females,all causes,77
+Wales,Home,90+,June,persons,all causes,103
+Wales,Home,90+,June,males,all causes,35
+Wales,Home,90+,June,females,all causes,68
+Wales,Home,90+,March,persons,due to COVID-19,1
+Wales,Home,90+,March,males,due to COVID-19,1
+Wales,Home,90+,March,females,due to COVID-19,0
+Wales,Home,90+,April,persons,due to COVID-19,15
+Wales,Home,90+,April,males,due to COVID-19,8
+Wales,Home,90+,April,females,due to COVID-19,7
+Wales,Home,90+,May,persons,due to COVID-19,6
+Wales,Home,90+,May,males,due to COVID-19,3
+Wales,Home,90+,May,females,due to COVID-19,3
+Wales,Home,90+,June,persons,due to COVID-19,3
+Wales,Home,90+,June,males,due to COVID-19,3
+Wales,Home,90+,June,females,due to COVID-19,0
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,all causes,220
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,males,all causes,117
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,females,all causes,103
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,all causes,241
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,males,all causes,146
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,females,all causes,95
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,all causes,184
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,males,all causes,103
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,females,all causes,81
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,all causes,152
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,males,all causes,77
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,females,all causes,75
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,persons,due to COVID-19,13
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,males,due to COVID-19,9
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,March,females,due to COVID-19,4
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,persons,due to COVID-19,119
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,males,due to COVID-19,76
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,April,females,due to COVID-19,43
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,persons,due to COVID-19,41
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,males,due to COVID-19,24
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,May,females,due to COVID-19,17
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,persons,due to COVID-19,6
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,males,due to COVID-19,4
+Wales,"Hospital (acute or community, not psychiatric)",Under 65,June,females,due to COVID-19,2
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,persons,all causes,111
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,males,all causes,68
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,females,all causes,43
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,persons,all causes,143
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,males,all causes,84
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,females,all causes,59
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,persons,all causes,98
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,males,all causes,57
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,females,all causes,41
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,persons,all causes,72
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,males,all causes,47
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,females,all causes,25
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,persons,due to COVID-19,8
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,males,due to COVID-19,3
+Wales,"Hospital (acute or community, not psychiatric)",65-69,March,females,due to COVID-19,5
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,persons,due to COVID-19,67
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,males,due to COVID-19,47
+Wales,"Hospital (acute or community, not psychiatric)",65-69,April,females,due to COVID-19,20
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,persons,due to COVID-19,23
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,males,due to COVID-19,15
+Wales,"Hospital (acute or community, not psychiatric)",65-69,May,females,due to COVID-19,8
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,persons,due to COVID-19,8
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,males,due to COVID-19,6
+Wales,"Hospital (acute or community, not psychiatric)",65-69,June,females,due to COVID-19,2
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,persons,all causes,181
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,males,all causes,101
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,females,all causes,80
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,persons,all causes,214
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,males,all causes,130
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,females,all causes,84
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,persons,all causes,159
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,males,all causes,90
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,females,all causes,69
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,persons,all causes,111
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,males,all causes,60
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,females,all causes,51
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,persons,due to COVID-19,19
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,males,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",70-74,March,females,due to COVID-19,9
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,persons,due to COVID-19,103
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,males,due to COVID-19,70
+Wales,"Hospital (acute or community, not psychiatric)",70-74,April,females,due to COVID-19,33
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,persons,due to COVID-19,41
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,males,due to COVID-19,23
+Wales,"Hospital (acute or community, not psychiatric)",70-74,May,females,due to COVID-19,18
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,persons,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,males,due to COVID-19,6
+Wales,"Hospital (acute or community, not psychiatric)",70-74,June,females,due to COVID-19,4
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,persons,all causes,244
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,males,all causes,138
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,females,all causes,106
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,persons,all causes,301
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,males,all causes,183
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,females,all causes,118
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,persons,all causes,168
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,males,all causes,86
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,females,all causes,82
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,persons,all causes,162
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,males,all causes,95
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,females,all causes,67
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,persons,due to COVID-19,24
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,males,due to COVID-19,13
+Wales,"Hospital (acute or community, not psychiatric)",75-79,March,females,due to COVID-19,11
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,persons,due to COVID-19,146
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,males,due to COVID-19,98
+Wales,"Hospital (acute or community, not psychiatric)",75-79,April,females,due to COVID-19,48
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,persons,due to COVID-19,41
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,males,due to COVID-19,23
+Wales,"Hospital (acute or community, not psychiatric)",75-79,May,females,due to COVID-19,18
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,persons,due to COVID-19,12
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,males,due to COVID-19,9
+Wales,"Hospital (acute or community, not psychiatric)",75-79,June,females,due to COVID-19,3
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,persons,all causes,293
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,males,all causes,157
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,females,all causes,136
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,persons,all causes,320
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,males,all causes,201
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,females,all causes,119
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,persons,all causes,229
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,males,all causes,112
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,females,all causes,117
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,persons,all causes,185
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,males,all causes,98
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,females,all causes,87
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,persons,due to COVID-19,32
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,males,due to COVID-19,19
+Wales,"Hospital (acute or community, not psychiatric)",80-84,March,females,due to COVID-19,13
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,persons,due to COVID-19,154
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,males,due to COVID-19,98
+Wales,"Hospital (acute or community, not psychiatric)",80-84,April,females,due to COVID-19,56
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,persons,due to COVID-19,66
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,males,due to COVID-19,37
+Wales,"Hospital (acute or community, not psychiatric)",80-84,May,females,due to COVID-19,29
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,persons,due to COVID-19,17
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,males,due to COVID-19,11
+Wales,"Hospital (acute or community, not psychiatric)",80-84,June,females,due to COVID-19,6
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,persons,all causes,282
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,males,all causes,130
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,females,all causes,152
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,persons,all causes,342
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,males,all causes,181
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,females,all causes,161
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,persons,all causes,246
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,males,all causes,107
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,females,all causes,139
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,persons,all causes,183
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,males,all causes,83
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,females,all causes,100
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,persons,due to COVID-19,20
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,males,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",85-89,March,females,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,persons,due to COVID-19,151
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,males,due to COVID-19,91
+Wales,"Hospital (acute or community, not psychiatric)",85-89,April,females,due to COVID-19,60
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,persons,due to COVID-19,67
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,males,due to COVID-19,33
+Wales,"Hospital (acute or community, not psychiatric)",85-89,May,females,due to COVID-19,34
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,persons,due to COVID-19,21
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,males,due to COVID-19,11
+Wales,"Hospital (acute or community, not psychiatric)",85-89,June,females,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,persons,all causes,264
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,males,all causes,116
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,females,all causes,148
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,persons,all causes,259
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,males,all causes,104
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,females,all causes,155
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,persons,all causes,210
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,males,all causes,92
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,females,all causes,118
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,persons,all causes,191
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,males,all causes,74
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,females,all causes,117
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,persons,due to COVID-19,20
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,males,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",90+,March,females,due to COVID-19,10
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,persons,due to COVID-19,131
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,males,due to COVID-19,58
+Wales,"Hospital (acute or community, not psychiatric)",90+,April,females,due to COVID-19,73
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,persons,due to COVID-19,56
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,males,due to COVID-19,22
+Wales,"Hospital (acute or community, not psychiatric)",90+,May,females,due to COVID-19,34
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,persons,due to COVID-19,22
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,males,due to COVID-19,8
+Wales,"Hospital (acute or community, not psychiatric)",90+,June,females,due to COVID-19,14
+Wales,Hospice,Under 65,March,persons,all causes,26
+Wales,Hospice,Under 65,March,males,all causes,11
+Wales,Hospice,Under 65,March,females,all causes,15
+Wales,Hospice,Under 65,April,persons,all causes,10
+Wales,Hospice,Under 65,April,males,all causes,5
+Wales,Hospice,Under 65,April,females,all causes,5
+Wales,Hospice,Under 65,May,persons,all causes,9
+Wales,Hospice,Under 65,May,males,all causes,7
+Wales,Hospice,Under 65,May,females,all causes,2
+Wales,Hospice,Under 65,June,persons,all causes,14
+Wales,Hospice,Under 65,June,males,all causes,8
+Wales,Hospice,Under 65,June,females,all causes,6
+Wales,Hospice,Under 65,March,persons,due to COVID-19,2
+Wales,Hospice,Under 65,March,males,due to COVID-19,0
+Wales,Hospice,Under 65,March,females,due to COVID-19,2
+Wales,Hospice,Under 65,April,persons,due to COVID-19,1
+Wales,Hospice,Under 65,April,males,due to COVID-19,1
+Wales,Hospice,Under 65,April,females,due to COVID-19,0
+Wales,Hospice,Under 65,May,persons,due to COVID-19,1
+Wales,Hospice,Under 65,May,males,due to COVID-19,1
+Wales,Hospice,Under 65,May,females,due to COVID-19,0
+Wales,Hospice,Under 65,June,persons,due to COVID-19,0
+Wales,Hospice,Under 65,June,males,due to COVID-19,0
+Wales,Hospice,Under 65,June,females,due to COVID-19,0
+Wales,Hospice,65-69,March,persons,all causes,11
+Wales,Hospice,65-69,March,males,all causes,6
+Wales,Hospice,65-69,March,females,all causes,5
+Wales,Hospice,65-69,April,persons,all causes,4
+Wales,Hospice,65-69,April,males,all causes,3
+Wales,Hospice,65-69,April,females,all causes,1
+Wales,Hospice,65-69,May,persons,all causes,5
+Wales,Hospice,65-69,May,males,all causes,3
+Wales,Hospice,65-69,May,females,all causes,2
+Wales,Hospice,65-69,June,persons,all causes,7
+Wales,Hospice,65-69,June,males,all causes,4
+Wales,Hospice,65-69,June,females,all causes,3
+Wales,Hospice,65-69,March,persons,due to COVID-19,0
+Wales,Hospice,65-69,March,males,due to COVID-19,0
+Wales,Hospice,65-69,March,females,due to COVID-19,0
+Wales,Hospice,65-69,April,persons,due to COVID-19,0
+Wales,Hospice,65-69,April,males,due to COVID-19,0
+Wales,Hospice,65-69,April,females,due to COVID-19,0
+Wales,Hospice,65-69,May,persons,due to COVID-19,0
+Wales,Hospice,65-69,May,males,due to COVID-19,0
+Wales,Hospice,65-69,May,females,due to COVID-19,0
+Wales,Hospice,65-69,June,persons,due to COVID-19,0
+Wales,Hospice,65-69,June,males,due to COVID-19,0
+Wales,Hospice,65-69,June,females,due to COVID-19,0
+Wales,Hospice,70-74,March,persons,all causes,12
+Wales,Hospice,70-74,March,males,all causes,5
+Wales,Hospice,70-74,March,females,all causes,7
+Wales,Hospice,70-74,April,persons,all causes,11
+Wales,Hospice,70-74,April,males,all causes,3
+Wales,Hospice,70-74,April,females,all causes,8
+Wales,Hospice,70-74,May,persons,all causes,4
+Wales,Hospice,70-74,May,males,all causes,2
+Wales,Hospice,70-74,May,females,all causes,2
+Wales,Hospice,70-74,June,persons,all causes,10
+Wales,Hospice,70-74,June,males,all causes,3
+Wales,Hospice,70-74,June,females,all causes,7
+Wales,Hospice,70-74,March,persons,due to COVID-19,0
+Wales,Hospice,70-74,March,males,due to COVID-19,0
+Wales,Hospice,70-74,March,females,due to COVID-19,0
+Wales,Hospice,70-74,April,persons,due to COVID-19,3
+Wales,Hospice,70-74,April,males,due to COVID-19,0
+Wales,Hospice,70-74,April,females,due to COVID-19,3
+Wales,Hospice,70-74,May,persons,due to COVID-19,0
+Wales,Hospice,70-74,May,males,due to COVID-19,0
+Wales,Hospice,70-74,May,females,due to COVID-19,0
+Wales,Hospice,70-74,June,persons,due to COVID-19,1
+Wales,Hospice,70-74,June,males,due to COVID-19,0
+Wales,Hospice,70-74,June,females,due to COVID-19,1
+Wales,Hospice,75-79,March,persons,all causes,11
+Wales,Hospice,75-79,March,males,all causes,5
+Wales,Hospice,75-79,March,females,all causes,6
+Wales,Hospice,75-79,April,persons,all causes,6
+Wales,Hospice,75-79,April,males,all causes,2
+Wales,Hospice,75-79,April,females,all causes,4
+Wales,Hospice,75-79,May,persons,all causes,7
+Wales,Hospice,75-79,May,males,all causes,4
+Wales,Hospice,75-79,May,females,all causes,3
+Wales,Hospice,75-79,June,persons,all causes,8
+Wales,Hospice,75-79,June,males,all causes,3
+Wales,Hospice,75-79,June,females,all causes,5
+Wales,Hospice,75-79,March,persons,due to COVID-19,0
+Wales,Hospice,75-79,March,males,due to COVID-19,0
+Wales,Hospice,75-79,March,females,due to COVID-19,0
+Wales,Hospice,75-79,April,persons,due to COVID-19,0
+Wales,Hospice,75-79,April,males,due to COVID-19,0
+Wales,Hospice,75-79,April,females,due to COVID-19,0
+Wales,Hospice,75-79,May,persons,due to COVID-19,2
+Wales,Hospice,75-79,May,males,due to COVID-19,2
+Wales,Hospice,75-79,May,females,due to COVID-19,0
+Wales,Hospice,75-79,June,persons,due to COVID-19,0
+Wales,Hospice,75-79,June,males,due to COVID-19,0
+Wales,Hospice,75-79,June,females,due to COVID-19,0
+Wales,Hospice,80-84,March,persons,all causes,6
+Wales,Hospice,80-84,March,males,all causes,1
+Wales,Hospice,80-84,March,females,all causes,5
+Wales,Hospice,80-84,April,persons,all causes,8
+Wales,Hospice,80-84,April,males,all causes,6
+Wales,Hospice,80-84,April,females,all causes,2
+Wales,Hospice,80-84,May,persons,all causes,7
+Wales,Hospice,80-84,May,males,all causes,3
+Wales,Hospice,80-84,May,females,all causes,4
+Wales,Hospice,80-84,June,persons,all causes,3
+Wales,Hospice,80-84,June,males,all causes,1
+Wales,Hospice,80-84,June,females,all causes,2
+Wales,Hospice,80-84,March,persons,due to COVID-19,0
+Wales,Hospice,80-84,March,males,due to COVID-19,0
+Wales,Hospice,80-84,March,females,due to COVID-19,0
+Wales,Hospice,80-84,April,persons,due to COVID-19,2
+Wales,Hospice,80-84,April,males,due to COVID-19,2
+Wales,Hospice,80-84,April,females,due to COVID-19,0
+Wales,Hospice,80-84,May,persons,due to COVID-19,0
+Wales,Hospice,80-84,May,males,due to COVID-19,0
+Wales,Hospice,80-84,May,females,due to COVID-19,0
+Wales,Hospice,80-84,June,persons,due to COVID-19,0
+Wales,Hospice,80-84,June,males,due to COVID-19,0
+Wales,Hospice,80-84,June,females,due to COVID-19,0
+Wales,Hospice,85-89,March,persons,all causes,2
+Wales,Hospice,85-89,March,males,all causes,0
+Wales,Hospice,85-89,March,females,all causes,2
+Wales,Hospice,85-89,April,persons,all causes,1
+Wales,Hospice,85-89,April,males,all causes,1
+Wales,Hospice,85-89,April,females,all causes,0
+Wales,Hospice,85-89,May,persons,all causes,6
+Wales,Hospice,85-89,May,males,all causes,4
+Wales,Hospice,85-89,May,females,all causes,2
+Wales,Hospice,85-89,June,persons,all causes,2
+Wales,Hospice,85-89,June,males,all causes,2
+Wales,Hospice,85-89,June,females,all causes,0
+Wales,Hospice,85-89,March,persons,due to COVID-19,0
+Wales,Hospice,85-89,March,males,due to COVID-19,0
+Wales,Hospice,85-89,March,females,due to COVID-19,0
+Wales,Hospice,85-89,April,persons,due to COVID-19,0
+Wales,Hospice,85-89,April,males,due to COVID-19,0
+Wales,Hospice,85-89,April,females,due to COVID-19,0
+Wales,Hospice,85-89,May,persons,due to COVID-19,0
+Wales,Hospice,85-89,May,males,due to COVID-19,0
+Wales,Hospice,85-89,May,females,due to COVID-19,0
+Wales,Hospice,85-89,June,persons,due to COVID-19,0
+Wales,Hospice,85-89,June,males,due to COVID-19,0
+Wales,Hospice,85-89,June,females,due to COVID-19,0
+Wales,Hospice,90+,March,persons,all causes,3
+Wales,Hospice,90+,March,males,all causes,2
+Wales,Hospice,90+,March,females,all causes,1
+Wales,Hospice,90+,April,persons,all causes,1
+Wales,Hospice,90+,April,males,all causes,1
+Wales,Hospice,90+,April,females,all causes,0
+Wales,Hospice,90+,May,persons,all causes,1
+Wales,Hospice,90+,May,males,all causes,1
+Wales,Hospice,90+,May,females,all causes,0
+Wales,Hospice,90+,June,persons,all causes,1
+Wales,Hospice,90+,June,males,all causes,0
+Wales,Hospice,90+,June,females,all causes,1
+Wales,Hospice,90+,March,persons,due to COVID-19,0
+Wales,Hospice,90+,March,males,due to COVID-19,0
+Wales,Hospice,90+,March,females,due to COVID-19,0
+Wales,Hospice,90+,April,persons,due to COVID-19,0
+Wales,Hospice,90+,April,males,due to COVID-19,0
+Wales,Hospice,90+,April,females,due to COVID-19,0
+Wales,Hospice,90+,May,persons,due to COVID-19,0
+Wales,Hospice,90+,May,males,due to COVID-19,0
+Wales,Hospice,90+,May,females,due to COVID-19,0
+Wales,Hospice,90+,June,persons,due to COVID-19,0
+Wales,Hospice,90+,June,males,due to COVID-19,0
+Wales,Hospice,90+,June,females,due to COVID-19,0
+Wales,Care home,Under 65,March,persons,all causes,12
+Wales,Care home,Under 65,March,males,all causes,8
+Wales,Care home,Under 65,March,females,all causes,4
+Wales,Care home,Under 65,April,persons,all causes,11
+Wales,Care home,Under 65,April,males,all causes,5
+Wales,Care home,Under 65,April,females,all causes,6
+Wales,Care home,Under 65,May,persons,all causes,10
+Wales,Care home,Under 65,May,males,all causes,8
+Wales,Care home,Under 65,May,females,all causes,2
+Wales,Care home,Under 65,June,persons,all causes,6
+Wales,Care home,Under 65,June,males,all causes,2
+Wales,Care home,Under 65,June,females,all causes,4
+Wales,Care home,Under 65,March,persons,due to COVID-19,1
+Wales,Care home,Under 65,March,males,due to COVID-19,0
+Wales,Care home,Under 65,March,females,due to COVID-19,1
+Wales,Care home,Under 65,April,persons,due to COVID-19,3
+Wales,Care home,Under 65,April,males,due to COVID-19,2
+Wales,Care home,Under 65,April,females,due to COVID-19,1
+Wales,Care home,Under 65,May,persons,due to COVID-19,1
+Wales,Care home,Under 65,May,males,due to COVID-19,1
+Wales,Care home,Under 65,May,females,due to COVID-19,0
+Wales,Care home,Under 65,June,persons,due to COVID-19,0
+Wales,Care home,Under 65,June,males,due to COVID-19,0
+Wales,Care home,Under 65,June,females,due to COVID-19,0
+Wales,Care home,65-69,March,persons,all causes,11
+Wales,Care home,65-69,March,males,all causes,7
+Wales,Care home,65-69,March,females,all causes,4
+Wales,Care home,65-69,April,persons,all causes,30
+Wales,Care home,65-69,April,males,all causes,16
+Wales,Care home,65-69,April,females,all causes,14
+Wales,Care home,65-69,May,persons,all causes,9
+Wales,Care home,65-69,May,males,all causes,4
+Wales,Care home,65-69,May,females,all causes,5
+Wales,Care home,65-69,June,persons,all causes,9
+Wales,Care home,65-69,June,males,all causes,4
+Wales,Care home,65-69,June,females,all causes,5
+Wales,Care home,65-69,March,persons,due to COVID-19,0
+Wales,Care home,65-69,March,males,due to COVID-19,0
+Wales,Care home,65-69,March,females,due to COVID-19,0
+Wales,Care home,65-69,April,persons,due to COVID-19,12
+Wales,Care home,65-69,April,males,due to COVID-19,6
+Wales,Care home,65-69,April,females,due to COVID-19,6
+Wales,Care home,65-69,May,persons,due to COVID-19,2
+Wales,Care home,65-69,May,males,due to COVID-19,0
+Wales,Care home,65-69,May,females,due to COVID-19,2
+Wales,Care home,65-69,June,persons,due to COVID-19,1
+Wales,Care home,65-69,June,males,due to COVID-19,1
+Wales,Care home,65-69,June,females,due to COVID-19,0
+Wales,Care home,70-74,March,persons,all causes,22
+Wales,Care home,70-74,March,males,all causes,7
+Wales,Care home,70-74,March,females,all causes,15
+Wales,Care home,70-74,April,persons,all causes,56
+Wales,Care home,70-74,April,males,all causes,32
+Wales,Care home,70-74,April,females,all causes,24
+Wales,Care home,70-74,May,persons,all causes,24
+Wales,Care home,70-74,May,males,all causes,14
+Wales,Care home,70-74,May,females,all causes,10
+Wales,Care home,70-74,June,persons,all causes,14
+Wales,Care home,70-74,June,males,all causes,10
+Wales,Care home,70-74,June,females,all causes,4
+Wales,Care home,70-74,March,persons,due to COVID-19,0
+Wales,Care home,70-74,March,males,due to COVID-19,0
+Wales,Care home,70-74,March,females,due to COVID-19,0
+Wales,Care home,70-74,April,persons,due to COVID-19,24
+Wales,Care home,70-74,April,males,due to COVID-19,16
+Wales,Care home,70-74,April,females,due to COVID-19,8
+Wales,Care home,70-74,May,persons,due to COVID-19,6
+Wales,Care home,70-74,May,males,due to COVID-19,5
+Wales,Care home,70-74,May,females,due to COVID-19,1
+Wales,Care home,70-74,June,persons,due to COVID-19,1
+Wales,Care home,70-74,June,males,due to COVID-19,1
+Wales,Care home,70-74,June,females,due to COVID-19,0
+Wales,Care home,75-79,March,persons,all causes,47
+Wales,Care home,75-79,March,males,all causes,26
+Wales,Care home,75-79,March,females,all causes,21
+Wales,Care home,75-79,April,persons,all causes,102
+Wales,Care home,75-79,April,males,all causes,55
+Wales,Care home,75-79,April,females,all causes,47
+Wales,Care home,75-79,May,persons,all causes,64
+Wales,Care home,75-79,May,males,all causes,26
+Wales,Care home,75-79,May,females,all causes,38
+Wales,Care home,75-79,June,persons,all causes,31
+Wales,Care home,75-79,June,males,all causes,10
+Wales,Care home,75-79,June,females,all causes,21
+Wales,Care home,75-79,March,persons,due to COVID-19,3
+Wales,Care home,75-79,March,males,due to COVID-19,1
+Wales,Care home,75-79,March,females,due to COVID-19,2
+Wales,Care home,75-79,April,persons,due to COVID-19,38
+Wales,Care home,75-79,April,males,due to COVID-19,22
+Wales,Care home,75-79,April,females,due to COVID-19,16
+Wales,Care home,75-79,May,persons,due to COVID-19,27
+Wales,Care home,75-79,May,males,due to COVID-19,11
+Wales,Care home,75-79,May,females,due to COVID-19,16
+Wales,Care home,75-79,June,persons,due to COVID-19,3
+Wales,Care home,75-79,June,males,due to COVID-19,2
+Wales,Care home,75-79,June,females,due to COVID-19,1
+Wales,Care home,80-84,March,persons,all causes,89
+Wales,Care home,80-84,March,males,all causes,41
+Wales,Care home,80-84,March,females,all causes,48
+Wales,Care home,80-84,April,persons,all causes,220
+Wales,Care home,80-84,April,males,all causes,100
+Wales,Care home,80-84,April,females,all causes,120
+Wales,Care home,80-84,May,persons,all causes,115
+Wales,Care home,80-84,May,males,all causes,52
+Wales,Care home,80-84,May,females,all causes,63
+Wales,Care home,80-84,June,persons,all causes,67
+Wales,Care home,80-84,June,males,all causes,32
+Wales,Care home,80-84,June,females,all causes,35
+Wales,Care home,80-84,March,persons,due to COVID-19,1
+Wales,Care home,80-84,March,males,due to COVID-19,1
+Wales,Care home,80-84,March,females,due to COVID-19,0
+Wales,Care home,80-84,April,persons,due to COVID-19,71
+Wales,Care home,80-84,April,males,due to COVID-19,42
+Wales,Care home,80-84,April,females,due to COVID-19,29
+Wales,Care home,80-84,May,persons,due to COVID-19,36
+Wales,Care home,80-84,May,males,due to COVID-19,19
+Wales,Care home,80-84,May,females,due to COVID-19,17
+Wales,Care home,80-84,June,persons,due to COVID-19,6
+Wales,Care home,80-84,June,males,due to COVID-19,3
+Wales,Care home,80-84,June,females,due to COVID-19,3
+Wales,Care home,85-89,March,persons,all causes,127
+Wales,Care home,85-89,March,males,all causes,51
+Wales,Care home,85-89,March,females,all causes,76
+Wales,Care home,85-89,April,persons,all causes,283
+Wales,Care home,85-89,April,males,all causes,86
+Wales,Care home,85-89,April,females,all causes,197
+Wales,Care home,85-89,May,persons,all causes,170
+Wales,Care home,85-89,May,males,all causes,60
+Wales,Care home,85-89,May,females,all causes,110
+Wales,Care home,85-89,June,persons,all causes,109
+Wales,Care home,85-89,June,males,all causes,35
+Wales,Care home,85-89,June,females,all causes,74
+Wales,Care home,85-89,March,persons,due to COVID-19,1
+Wales,Care home,85-89,March,males,due to COVID-19,1
+Wales,Care home,85-89,March,females,due to COVID-19,0
+Wales,Care home,85-89,April,persons,due to COVID-19,106
+Wales,Care home,85-89,April,males,due to COVID-19,36
+Wales,Care home,85-89,April,females,due to COVID-19,70
+Wales,Care home,85-89,May,persons,due to COVID-19,59
+Wales,Care home,85-89,May,males,due to COVID-19,25
+Wales,Care home,85-89,May,females,due to COVID-19,34
+Wales,Care home,85-89,June,persons,due to COVID-19,9
+Wales,Care home,85-89,June,males,due to COVID-19,2
+Wales,Care home,85-89,June,females,due to COVID-19,7
+Wales,Care home,90+,March,persons,all causes,245
+Wales,Care home,90+,March,males,all causes,72
+Wales,Care home,90+,March,females,all causes,173
+Wales,Care home,90+,April,persons,all causes,466
+Wales,Care home,90+,April,males,all causes,113
+Wales,Care home,90+,April,females,all causes,353
+Wales,Care home,90+,May,persons,all causes,289
+Wales,Care home,90+,May,males,all causes,73
+Wales,Care home,90+,May,females,all causes,216
+Wales,Care home,90+,June,persons,all causes,187
+Wales,Care home,90+,June,males,all causes,47
+Wales,Care home,90+,June,females,all causes,140
+Wales,Care home,90+,March,persons,due to COVID-19,2
+Wales,Care home,90+,March,males,due to COVID-19,2
+Wales,Care home,90+,March,females,due to COVID-19,0
+Wales,Care home,90+,April,persons,due to COVID-19,151
+Wales,Care home,90+,April,males,due to COVID-19,50
+Wales,Care home,90+,April,females,due to COVID-19,101
+Wales,Care home,90+,May,persons,due to COVID-19,74
+Wales,Care home,90+,May,males,due to COVID-19,24
+Wales,Care home,90+,May,females,due to COVID-19,50
+Wales,Care home,90+,June,persons,due to COVID-19,7
+Wales,Care home,90+,June,males,due to COVID-19,1
+Wales,Care home,90+,June,females,due to COVID-19,6
+Wales,Other,Under 65,March,persons,all causes,1
+Wales,Other,Under 65,March,males,all causes,1
+Wales,Other,Under 65,March,females,all causes,0
+Wales,Other,Under 65,April,persons,all causes,1
+Wales,Other,Under 65,April,males,all causes,1
+Wales,Other,Under 65,April,females,all causes,0
+Wales,Other,Under 65,May,persons,all causes,1
+Wales,Other,Under 65,May,males,all causes,0
+Wales,Other,Under 65,May,females,all causes,1
+Wales,Other,Under 65,June,persons,all causes,1
+Wales,Other,Under 65,June,males,all causes,1
+Wales,Other,Under 65,June,females,all causes,0
+Wales,Other,Under 65,March,persons,due to COVID-19,0
+Wales,Other,Under 65,March,males,due to COVID-19,0
+Wales,Other,Under 65,March,females,due to COVID-19,0
+Wales,Other,Under 65,April,persons,due to COVID-19,0
+Wales,Other,Under 65,April,males,due to COVID-19,0
+Wales,Other,Under 65,April,females,due to COVID-19,0
+Wales,Other,Under 65,May,persons,due to COVID-19,1
+Wales,Other,Under 65,May,males,due to COVID-19,0
+Wales,Other,Under 65,May,females,due to COVID-19,1
+Wales,Other,Under 65,June,persons,due to COVID-19,0
+Wales,Other,Under 65,June,males,due to COVID-19,0
+Wales,Other,Under 65,June,females,due to COVID-19,0
+Wales,Other,65-69,March,persons,all causes,0
+Wales,Other,65-69,March,males,all causes,0
+Wales,Other,65-69,March,females,all causes,0
+Wales,Other,65-69,April,persons,all causes,2
+Wales,Other,65-69,April,males,all causes,1
+Wales,Other,65-69,April,females,all causes,1
+Wales,Other,65-69,May,persons,all causes,0
+Wales,Other,65-69,May,males,all causes,0
+Wales,Other,65-69,May,females,all causes,0
+Wales,Other,65-69,June,persons,all causes,1
+Wales,Other,65-69,June,males,all causes,1
+Wales,Other,65-69,June,females,all causes,0
+Wales,Other,65-69,March,persons,due to COVID-19,0
+Wales,Other,65-69,March,males,due to COVID-19,0
+Wales,Other,65-69,March,females,due to COVID-19,0
+Wales,Other,65-69,April,persons,due to COVID-19,1
+Wales,Other,65-69,April,males,due to COVID-19,1
+Wales,Other,65-69,April,females,due to COVID-19,0
+Wales,Other,65-69,May,persons,due to COVID-19,0
+Wales,Other,65-69,May,males,due to COVID-19,0
+Wales,Other,65-69,May,females,due to COVID-19,0
+Wales,Other,65-69,June,persons,due to COVID-19,0
+Wales,Other,65-69,June,males,due to COVID-19,0
+Wales,Other,65-69,June,females,due to COVID-19,0
+Wales,Other,70-74,March,persons,all causes,0
+Wales,Other,70-74,March,males,all causes,0
+Wales,Other,70-74,March,females,all causes,0
+Wales,Other,70-74,April,persons,all causes,2
+Wales,Other,70-74,April,males,all causes,2
+Wales,Other,70-74,April,females,all causes,0
+Wales,Other,70-74,May,persons,all causes,1
+Wales,Other,70-74,May,males,all causes,1
+Wales,Other,70-74,May,females,all causes,0
+Wales,Other,70-74,June,persons,all causes,2
+Wales,Other,70-74,June,males,all causes,2
+Wales,Other,70-74,June,females,all causes,0
+Wales,Other,70-74,March,persons,due to COVID-19,0
+Wales,Other,70-74,March,males,due to COVID-19,0
+Wales,Other,70-74,March,females,due to COVID-19,0
+Wales,Other,70-74,April,persons,due to COVID-19,1
+Wales,Other,70-74,April,males,due to COVID-19,1
+Wales,Other,70-74,April,females,due to COVID-19,0
+Wales,Other,70-74,May,persons,due to COVID-19,0
+Wales,Other,70-74,May,males,due to COVID-19,0
+Wales,Other,70-74,May,females,due to COVID-19,0
+Wales,Other,70-74,June,persons,due to COVID-19,1
+Wales,Other,70-74,June,males,due to COVID-19,1
+Wales,Other,70-74,June,females,due to COVID-19,0
+Wales,Other,75-79,March,persons,all causes,0
+Wales,Other,75-79,March,males,all causes,0
+Wales,Other,75-79,March,females,all causes,0
+Wales,Other,75-79,April,persons,all causes,2
+Wales,Other,75-79,April,males,all causes,2
+Wales,Other,75-79,April,females,all causes,0
+Wales,Other,75-79,May,persons,all causes,0
+Wales,Other,75-79,May,males,all causes,0
+Wales,Other,75-79,May,females,all causes,0
+Wales,Other,75-79,June,persons,all causes,1
+Wales,Other,75-79,June,males,all causes,0
+Wales,Other,75-79,June,females,all causes,1
+Wales,Other,75-79,March,persons,due to COVID-19,0
+Wales,Other,75-79,March,males,due to COVID-19,0
+Wales,Other,75-79,March,females,due to COVID-19,0
+Wales,Other,75-79,April,persons,due to COVID-19,1
+Wales,Other,75-79,April,males,due to COVID-19,1
+Wales,Other,75-79,April,females,due to COVID-19,0
+Wales,Other,75-79,May,persons,due to COVID-19,0
+Wales,Other,75-79,May,males,due to COVID-19,0
+Wales,Other,75-79,May,females,due to COVID-19,0
+Wales,Other,75-79,June,persons,due to COVID-19,0
+Wales,Other,75-79,June,males,due to COVID-19,0
+Wales,Other,75-79,June,females,due to COVID-19,0
+Wales,Other,80-84,March,persons,all causes,1
+Wales,Other,80-84,March,males,all causes,0
+Wales,Other,80-84,March,females,all causes,1
+Wales,Other,80-84,April,persons,all causes,4
+Wales,Other,80-84,April,males,all causes,2
+Wales,Other,80-84,April,females,all causes,2
+Wales,Other,80-84,May,persons,all causes,3
+Wales,Other,80-84,May,males,all causes,1
+Wales,Other,80-84,May,females,all causes,2
+Wales,Other,80-84,June,persons,all causes,1
+Wales,Other,80-84,June,males,all causes,0
+Wales,Other,80-84,June,females,all causes,1
+Wales,Other,80-84,March,persons,due to COVID-19,0
+Wales,Other,80-84,March,males,due to COVID-19,0
+Wales,Other,80-84,March,females,due to COVID-19,0
+Wales,Other,80-84,April,persons,due to COVID-19,3
+Wales,Other,80-84,April,males,due to COVID-19,1
+Wales,Other,80-84,April,females,due to COVID-19,2
+Wales,Other,80-84,May,persons,due to COVID-19,1
+Wales,Other,80-84,May,males,due to COVID-19,0
+Wales,Other,80-84,May,females,due to COVID-19,1
+Wales,Other,80-84,June,persons,due to COVID-19,0
+Wales,Other,80-84,June,males,due to COVID-19,0
+Wales,Other,80-84,June,females,due to COVID-19,0
+Wales,Other,85-89,March,persons,all causes,2
+Wales,Other,85-89,March,males,all causes,1
+Wales,Other,85-89,March,females,all causes,1
+Wales,Other,85-89,April,persons,all causes,3
+Wales,Other,85-89,April,males,all causes,2
+Wales,Other,85-89,April,females,all causes,1
+Wales,Other,85-89,May,persons,all causes,2
+Wales,Other,85-89,May,males,all causes,0
+Wales,Other,85-89,May,females,all causes,2
+Wales,Other,85-89,June,persons,all causes,1
+Wales,Other,85-89,June,males,all causes,1
+Wales,Other,85-89,June,females,all causes,0
+Wales,Other,85-89,March,persons,due to COVID-19,0
+Wales,Other,85-89,March,males,due to COVID-19,0
+Wales,Other,85-89,March,females,due to COVID-19,0
+Wales,Other,85-89,April,persons,due to COVID-19,2
+Wales,Other,85-89,April,males,due to COVID-19,2
+Wales,Other,85-89,April,females,due to COVID-19,0
+Wales,Other,85-89,May,persons,due to COVID-19,0
+Wales,Other,85-89,May,males,due to COVID-19,0
+Wales,Other,85-89,May,females,due to COVID-19,0
+Wales,Other,85-89,June,persons,due to COVID-19,0
+Wales,Other,85-89,June,males,due to COVID-19,0
+Wales,Other,85-89,June,females,due to COVID-19,0
+Wales,Other,90+,March,persons,all causes,1
+Wales,Other,90+,March,males,all causes,1
+Wales,Other,90+,March,females,all causes,0
+Wales,Other,90+,April,persons,all causes,8
+Wales,Other,90+,April,males,all causes,4
+Wales,Other,90+,April,females,all causes,4
+Wales,Other,90+,May,persons,all causes,2
+Wales,Other,90+,May,males,all causes,0
+Wales,Other,90+,May,females,all causes,2
+Wales,Other,90+,June,persons,all causes,2
+Wales,Other,90+,June,males,all causes,1
+Wales,Other,90+,June,females,all causes,1
+Wales,Other,90+,March,persons,due to COVID-19,0
+Wales,Other,90+,March,males,due to COVID-19,0
+Wales,Other,90+,March,females,due to COVID-19,0
+Wales,Other,90+,April,persons,due to COVID-19,4
+Wales,Other,90+,April,males,due to COVID-19,3
+Wales,Other,90+,April,females,due to COVID-19,1
+Wales,Other,90+,May,persons,due to COVID-19,2
+Wales,Other,90+,May,males,due to COVID-19,0
+Wales,Other,90+,May,females,due to COVID-19,2
+Wales,Other,90+,June,persons,due to COVID-19,0
+Wales,Other,90+,June,males,due to COVID-19,0
+Wales,Other,90+,June,females,due to COVID-19,0
+Wales,Elsewhere,Under 65,March,persons,all causes,18
+Wales,Elsewhere,Under 65,March,males,all causes,15
+Wales,Elsewhere,Under 65,March,females,all causes,3
+Wales,Elsewhere,Under 65,April,persons,all causes,21
+Wales,Elsewhere,Under 65,April,males,all causes,16
+Wales,Elsewhere,Under 65,April,females,all causes,5
+Wales,Elsewhere,Under 65,May,persons,all causes,11
+Wales,Elsewhere,Under 65,May,males,all causes,6
+Wales,Elsewhere,Under 65,May,females,all causes,5
+Wales,Elsewhere,Under 65,June,persons,all causes,6
+Wales,Elsewhere,Under 65,June,males,all causes,4
+Wales,Elsewhere,Under 65,June,females,all causes,2
+Wales,Elsewhere,Under 65,March,persons,due to COVID-19,1
+Wales,Elsewhere,Under 65,March,males,due to COVID-19,1
+Wales,Elsewhere,Under 65,March,females,due to COVID-19,0
+Wales,Elsewhere,Under 65,April,persons,due to COVID-19,0
+Wales,Elsewhere,Under 65,April,males,due to COVID-19,0
+Wales,Elsewhere,Under 65,April,females,due to COVID-19,0
+Wales,Elsewhere,Under 65,May,persons,due to COVID-19,1
+Wales,Elsewhere,Under 65,May,males,due to COVID-19,0
+Wales,Elsewhere,Under 65,May,females,due to COVID-19,1
+Wales,Elsewhere,Under 65,June,persons,due to COVID-19,0
+Wales,Elsewhere,Under 65,June,males,due to COVID-19,0
+Wales,Elsewhere,Under 65,June,females,due to COVID-19,0
+Wales,Elsewhere,65-69,March,persons,all causes,4
+Wales,Elsewhere,65-69,March,males,all causes,3
+Wales,Elsewhere,65-69,March,females,all causes,1
+Wales,Elsewhere,65-69,April,persons,all causes,4
+Wales,Elsewhere,65-69,April,males,all causes,4
+Wales,Elsewhere,65-69,April,females,all causes,0
+Wales,Elsewhere,65-69,May,persons,all causes,2
+Wales,Elsewhere,65-69,May,males,all causes,1
+Wales,Elsewhere,65-69,May,females,all causes,1
+Wales,Elsewhere,65-69,June,persons,all causes,2
+Wales,Elsewhere,65-69,June,males,all causes,1
+Wales,Elsewhere,65-69,June,females,all causes,1
+Wales,Elsewhere,65-69,March,persons,due to COVID-19,0
+Wales,Elsewhere,65-69,March,males,due to COVID-19,0
+Wales,Elsewhere,65-69,March,females,due to COVID-19,0
+Wales,Elsewhere,65-69,April,persons,due to COVID-19,1
+Wales,Elsewhere,65-69,April,males,due to COVID-19,1
+Wales,Elsewhere,65-69,April,females,due to COVID-19,0
+Wales,Elsewhere,65-69,May,persons,due to COVID-19,1
+Wales,Elsewhere,65-69,May,males,due to COVID-19,1
+Wales,Elsewhere,65-69,May,females,due to COVID-19,0
+Wales,Elsewhere,65-69,June,persons,due to COVID-19,0
+Wales,Elsewhere,65-69,June,males,due to COVID-19,0
+Wales,Elsewhere,65-69,June,females,due to COVID-19,0
+Wales,Elsewhere,70-74,March,persons,all causes,6
+Wales,Elsewhere,70-74,March,males,all causes,1
+Wales,Elsewhere,70-74,March,females,all causes,5
+Wales,Elsewhere,70-74,April,persons,all causes,5
+Wales,Elsewhere,70-74,April,males,all causes,4
+Wales,Elsewhere,70-74,April,females,all causes,1
+Wales,Elsewhere,70-74,May,persons,all causes,3
+Wales,Elsewhere,70-74,May,males,all causes,3
+Wales,Elsewhere,70-74,May,females,all causes,0
+Wales,Elsewhere,70-74,June,persons,all causes,5
+Wales,Elsewhere,70-74,June,males,all causes,3
+Wales,Elsewhere,70-74,June,females,all causes,2
+Wales,Elsewhere,70-74,March,persons,due to COVID-19,0
+Wales,Elsewhere,70-74,March,males,due to COVID-19,0
+Wales,Elsewhere,70-74,March,females,due to COVID-19,0
+Wales,Elsewhere,70-74,April,persons,due to COVID-19,0
+Wales,Elsewhere,70-74,April,males,due to COVID-19,0
+Wales,Elsewhere,70-74,April,females,due to COVID-19,0
+Wales,Elsewhere,70-74,May,persons,due to COVID-19,0
+Wales,Elsewhere,70-74,May,males,due to COVID-19,0
+Wales,Elsewhere,70-74,May,females,due to COVID-19,0
+Wales,Elsewhere,70-74,June,persons,due to COVID-19,0
+Wales,Elsewhere,70-74,June,males,due to COVID-19,0
+Wales,Elsewhere,70-74,June,females,due to COVID-19,0
+Wales,Elsewhere,75-79,March,persons,all causes,6
+Wales,Elsewhere,75-79,March,males,all causes,3
+Wales,Elsewhere,75-79,March,females,all causes,3
+Wales,Elsewhere,75-79,April,persons,all causes,8
+Wales,Elsewhere,75-79,April,males,all causes,2
+Wales,Elsewhere,75-79,April,females,all causes,6
+Wales,Elsewhere,75-79,May,persons,all causes,5
+Wales,Elsewhere,75-79,May,males,all causes,1
+Wales,Elsewhere,75-79,May,females,all causes,4
+Wales,Elsewhere,75-79,June,persons,all causes,3
+Wales,Elsewhere,75-79,June,males,all causes,3
+Wales,Elsewhere,75-79,June,females,all causes,0
+Wales,Elsewhere,75-79,March,persons,due to COVID-19,0
+Wales,Elsewhere,75-79,March,males,due to COVID-19,0
+Wales,Elsewhere,75-79,March,females,due to COVID-19,0
+Wales,Elsewhere,75-79,April,persons,due to COVID-19,0
+Wales,Elsewhere,75-79,April,males,due to COVID-19,0
+Wales,Elsewhere,75-79,April,females,due to COVID-19,0
+Wales,Elsewhere,75-79,May,persons,due to COVID-19,0
+Wales,Elsewhere,75-79,May,males,due to COVID-19,0
+Wales,Elsewhere,75-79,May,females,due to COVID-19,0
+Wales,Elsewhere,75-79,June,persons,due to COVID-19,0
+Wales,Elsewhere,75-79,June,males,due to COVID-19,0
+Wales,Elsewhere,75-79,June,females,due to COVID-19,0
+Wales,Elsewhere,80-84,March,persons,all causes,11
+Wales,Elsewhere,80-84,March,males,all causes,7
+Wales,Elsewhere,80-84,March,females,all causes,4
+Wales,Elsewhere,80-84,April,persons,all causes,8
+Wales,Elsewhere,80-84,April,males,all causes,1
+Wales,Elsewhere,80-84,April,females,all causes,7
+Wales,Elsewhere,80-84,May,persons,all causes,6
+Wales,Elsewhere,80-84,May,males,all causes,3
+Wales,Elsewhere,80-84,May,females,all causes,3
+Wales,Elsewhere,80-84,June,persons,all causes,8
+Wales,Elsewhere,80-84,June,males,all causes,5
+Wales,Elsewhere,80-84,June,females,all causes,3
+Wales,Elsewhere,80-84,March,persons,due to COVID-19,0
+Wales,Elsewhere,80-84,March,males,due to COVID-19,0
+Wales,Elsewhere,80-84,March,females,due to COVID-19,0
+Wales,Elsewhere,80-84,April,persons,due to COVID-19,1
+Wales,Elsewhere,80-84,April,males,due to COVID-19,0
+Wales,Elsewhere,80-84,April,females,due to COVID-19,1
+Wales,Elsewhere,80-84,May,persons,due to COVID-19,0
+Wales,Elsewhere,80-84,May,males,due to COVID-19,0
+Wales,Elsewhere,80-84,May,females,due to COVID-19,0
+Wales,Elsewhere,80-84,June,persons,due to COVID-19,0
+Wales,Elsewhere,80-84,June,males,due to COVID-19,0
+Wales,Elsewhere,80-84,June,females,due to COVID-19,0
+Wales,Elsewhere,85-89,March,persons,all causes,8
+Wales,Elsewhere,85-89,March,males,all causes,4
+Wales,Elsewhere,85-89,March,females,all causes,4
+Wales,Elsewhere,85-89,April,persons,all causes,5
+Wales,Elsewhere,85-89,April,males,all causes,0
+Wales,Elsewhere,85-89,April,females,all causes,5
+Wales,Elsewhere,85-89,May,persons,all causes,6
+Wales,Elsewhere,85-89,May,males,all causes,1
+Wales,Elsewhere,85-89,May,females,all causes,5
+Wales,Elsewhere,85-89,June,persons,all causes,5
+Wales,Elsewhere,85-89,June,males,all causes,4
+Wales,Elsewhere,85-89,June,females,all causes,1
+Wales,Elsewhere,85-89,March,persons,due to COVID-19,0
+Wales,Elsewhere,85-89,March,males,due to COVID-19,0
+Wales,Elsewhere,85-89,March,females,due to COVID-19,0
+Wales,Elsewhere,85-89,April,persons,due to COVID-19,0
+Wales,Elsewhere,85-89,April,males,due to COVID-19,0
+Wales,Elsewhere,85-89,April,females,due to COVID-19,0
+Wales,Elsewhere,85-89,May,persons,due to COVID-19,0
+Wales,Elsewhere,85-89,May,males,due to COVID-19,0
+Wales,Elsewhere,85-89,May,females,due to COVID-19,0
+Wales,Elsewhere,85-89,June,persons,due to COVID-19,0
+Wales,Elsewhere,85-89,June,males,due to COVID-19,0
+Wales,Elsewhere,85-89,June,females,due to COVID-19,0
+Wales,Elsewhere,90+,March,persons,all causes,3
+Wales,Elsewhere,90+,March,males,all causes,1
+Wales,Elsewhere,90+,March,females,all causes,2
+Wales,Elsewhere,90+,April,persons,all causes,11
+Wales,Elsewhere,90+,April,males,all causes,3
+Wales,Elsewhere,90+,April,females,all causes,8
+Wales,Elsewhere,90+,May,persons,all causes,9
+Wales,Elsewhere,90+,May,males,all causes,2
+Wales,Elsewhere,90+,May,females,all causes,7
+Wales,Elsewhere,90+,June,persons,all causes,8
+Wales,Elsewhere,90+,June,males,all causes,4
+Wales,Elsewhere,90+,June,females,all causes,4
+Wales,Elsewhere,90+,March,persons,due to COVID-19,0
+Wales,Elsewhere,90+,March,males,due to COVID-19,0
+Wales,Elsewhere,90+,March,females,due to COVID-19,0
+Wales,Elsewhere,90+,April,persons,due to COVID-19,0
+Wales,Elsewhere,90+,April,males,due to COVID-19,0
+Wales,Elsewhere,90+,April,females,due to COVID-19,0
+Wales,Elsewhere,90+,May,persons,due to COVID-19,0
+Wales,Elsewhere,90+,May,males,due to COVID-19,0
+Wales,Elsewhere,90+,May,females,due to COVID-19,0
+Wales,Elsewhere,90+,June,persons,due to COVID-19,0
+Wales,Elsewhere,90+,June,males,due to COVID-19,0
+Wales,Elsewhere,90+,June,females,due to COVID-19,0

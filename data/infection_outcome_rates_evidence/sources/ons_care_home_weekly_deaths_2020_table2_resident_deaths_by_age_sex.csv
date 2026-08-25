@@ -1,0 +1,64 @@
+nation,age_group,sex,all_deaths,deaths_involving_covid19,proportion_involving_covid19_percent
+England and Wales,All ages,persons,274063,45632,16.7
+England and Wales,All ages,male,103867,19123,18.4
+England and Wales,All ages,female,170196,26509,15.6
+England and Wales,0-64,persons,6055,865,14.3
+England and Wales,0-64,male,3607,522,14.5
+England and Wales,0-64,female,2448,343,14
+England and Wales,65-69,persons,5463,835,15.3
+England and Wales,65-69,male,3210,506,15.8
+England and Wales,65-69,female,2253,329,14.6
+England and Wales,70-74,persons,13085,2184,16.7
+England and Wales,70-74,male,7176,1281,17.9
+England and Wales,70-74,female,5909,903,15.3
+England and Wales,75-79,persons,24672,4439,18
+England and Wales,75-79,male,12539,2421,19.3
+England and Wales,75-79,female,12133,2018,16.6
+England and Wales,80-84,persons,44756,8221,18.4
+England and Wales,80-84,male,20283,4069,20.1
+England and Wales,80-84,female,24473,4152,17
+England and Wales,85-89,persons,66885,11564,17.3
+England and Wales,85-89,male,25708,4815,18.7
+England and Wales,85-89,female,41177,6749,16.4
+England,All ages,persons,260349,43256,16.6
+England,All ages,male,99002,18147,18.3
+England,All ages,female,161347,25109,15.6
+England,0-64,persons,5761,823,14.3
+England,0-64,male,3445,495,14.4
+England,0-64,female,2316,328,14.2
+England,65-69,persons,5174,783,15.1
+England,65-69,male,3045,476,15.6
+England,65-69,female,2129,307,14.4
+England,70-74,persons,12460,2071,16.6
+England,70-74,male,6814,1203,17.7
+England,70-74,female,5646,868,15.4
+England,75-79,persons,23500,4217,17.9
+England,75-79,male,11979,2302,19.2
+England,75-79,female,11521,1915,16.6
+England,80-84,persons,42459,7786,18.3
+England,80-84,male,19287,3847,19.9
+England,80-84,female,23172,3939,17
+England,85-89,persons,63628,10972,17.2
+England,85-89,male,24578,4586,18.7
+England,85-89,female,39050,6386,16.4
+Wales,All ages,persons,13630,2367,17.4
+Wales,All ages,male,4828,970,20.1
+Wales,All ages,female,8802,1397,15.9
+Wales,0-64,persons,280,41,14.6
+Wales,0-64,male,155,26,16.8
+Wales,0-64,female,125,15,12
+Wales,65-69,persons,285,51,17.9
+Wales,65-69,male,162,29,17.9
+Wales,65-69,female,123,22,17.9
+Wales,70-74,persons,619,113,18.3
+Wales,70-74,male,360,78,21.7
+Wales,70-74,female,259,35,13.5
+Wales,75-79,persons,1167,221,18.9
+Wales,75-79,male,559,119,21.3
+Wales,75-79,female,608,102,16.8
+Wales,80-84,persons,2285,434,19
+Wales,80-84,male,990,221,22.3
+Wales,80-84,female,1295,213,16.4
+Wales,85-89,persons,3238,590,18.2
+Wales,85-89,male,1122,228,20.3
+Wales,85-89,female,2116,362,17.1

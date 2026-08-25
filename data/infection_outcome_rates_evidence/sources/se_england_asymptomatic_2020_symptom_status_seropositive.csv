@@ -1,0 +1,5 @@
+measure,definition,numerator,denominator,percent,lower_95ci,upper_95ci
+fully_asymptomatic,no symptom of any kind logged in the app over the whole follow-up and no symptom reported retrospectively before app launch (never-symptomatic),9,48,19,9,33
+asymptomatic_for_core_symptoms,no fever no cough and no anosmia at any point (may have logged non-core symptoms),16,48,27,,
+symptomatic_any_app_symptom,at least one of the 14 logged symptoms at some point,39,48,81,67,91
+seroprevalence,IgM or IgG against spike glycoprotein or nucleocapsid,51,431,12,,

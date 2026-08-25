@@ -1,0 +1,12 @@
+group_type,group,deaths,residents,deaths_percent,hazard_ratio_univariate,hazard_ratio_univariate_lower_95ci,hazard_ratio_univariate_upper_95ci,hazard_ratio_multivariate,hazard_ratio_multivariate_lower_95ci,hazard_ratio_multivariate_upper_95ci
+sex,female,996,5667,17.6,1.00,,,1.00,,
+sex,male,698,3046,22.9,1.40,1.27,1.54,1.46,1.32,1.61
+age,<75,201,1424,14.1,1.00,,,1.00,,
+age,75-84,520,2865,18.2,1.30,1.11,1.53,1.35,1.13,1.62
+age,85-94,761,3629,21.0,1.50,1.28,1.75,1.73,1.47,2.03
+age,95+,212,795,26.7,1.93,1.59,2.35,2.32,1.86,2.89
+bed_type,residential,420,2734,15.4,1.00,,,1.00,,
+bed_type,nursing,1274,5979,21.3,1.38,1.24,1.54,1.34,1.12,1.61
+care_type,general/older people,1015,5294,19.2,1.00,,,1.00,,
+care_type,dementia,679,3419,19.9,1.02,0.92,1.12,1.02,0.88,1.19
+total,all private residents,1694,8713,19.4,,,,,,

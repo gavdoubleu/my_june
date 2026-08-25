@@ -201,6 +201,36 @@ much larger and differently-defined group to be "particularly stringent"
 rather than to stay at home outright. The two were separate interventions with
 separate compliance, and are never merged.
 
+### Outcome rate
+
+One column of `data/data/infection_outcome_rates_covid19.csv`, feeding one of
+`disease.yaml`'s eight trajectories: `asymptomatic`, `mild`, `severe`,
+`hospital`, `icu`, `home_ifr`, `hospital_ifr`, `icu_ifr`. The eight are a
+mutually exclusive partition over an infection's outcome, keyed on age and
+sex — not competing weights and not independent risks — so a valid table's
+eight columns sum to 1 in every row. The current table does not; see
+[docs/negative_severe_outcome_rates.md](docs/negative_severe_outcome_rates.md).
+
+**`hospital` means the whole hospital branch** — every admission, including
+those later escalated to ICU or who die in hospital — not a ward-only path
+that excludes `icu`, `hospital_ifr` and `icu_ifr`. This matches how published
+infection-hospitalisation rate (IHR) studies report the figure, and is the
+definition the re-sourcing databank at
+[data/infection_outcome_rates_evidence/](data/infection_outcome_rates_evidence/)
+targets. `icu`, `hospital_ifr` and `icu_ifr` are subdivisions *inside* it, so
+building a valid table nests them out by subtraction rather than sourcing
+`hospital` as if it excluded them.
+
+`severe` is the residual — symptomatic, not asymptomatic or mild, and never
+hospitalised or dead — not sourced directly by construction, though the
+evidence databank also looks for direct severe-at-home prevalence estimates
+to check the residual against.
+
+Distinct from the **effective IFR** an [Ignition](#ignition) is sized from —
+that is the sum of the three `_ifr` columns, population-weighted by age and
+sex, which the outcome rate table determines but does not itself carry as a
+column.
+
 ### Expressible
 
 A Measure is Expressible when it can be stated as a Policy. The engine's only

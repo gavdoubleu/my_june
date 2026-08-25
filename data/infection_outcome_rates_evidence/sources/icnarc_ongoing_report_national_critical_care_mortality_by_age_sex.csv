@@ -1,0 +1,13 @@
+group_type,group,died_in_critical_care_percent
+age,16-49,18.9
+age,50-69,40.4
+age,70+,59.2
+sex,female,35.1
+sex,male,41.7
+respiratory_support,basic only,19.5
+respiratory_support,advanced,48.0
+renal_support,any,57.0
+comorbidity,any very severe comorbidity,50.2
+comorbidity,none,38.7
+daily_activities,assistance required,48.1
+daily_activities,no assistance required,38.7
