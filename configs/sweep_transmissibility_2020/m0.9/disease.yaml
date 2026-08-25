@@ -37,12 +37,15 @@ disease:
     - name: dead_icu
       value: 8
   # CSV Configuration - Explains how to parse infection_outcome_rates CSV.
+  # NOTE: `file:` is resolved relative to THIS FILE's directory, not the CWD
+  # (JUNE2 src/loaders/disease_loader.cpp:582), so it points into this
+  # repository's mirror of JUNE2/data/ - the two must not drift.
   # NOTE: the loader reads only `file:` from this block. Everything below it -
   # age_column_index, populations, sexes, outcomes - is documentation. The
   # care-home gating is done by the CSV's own
   # filter.activities.residence.venue_type column, not by `populations: ch`.
   outcome_rates_csv:
-    file: ../../data/infection_outcome_rates_covid19.csv
+    file: ../../data/data/infection_outcome_rates_covid19.csv
 
     # Age column configuration
     age_column_index: 0  # First column contains age ranges

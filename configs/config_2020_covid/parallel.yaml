@@ -11,10 +11,10 @@ parallel:
     level: "MGU"
 
     # Path to centroid file (CSV with columns: geo_unit,X,Y)
-    centroids_file: "data/domain_decomposition/2021/mgu_centroids.csv"
+    centroids_file: "data/data/domain_decomposition/2021/mgu_centroids.csv"
 
     # Path to adjacency graph file (JSON with geo_unit -> [neighbor_ids])
-    adjacency_file: "data/domain_decomposition/2021/mgu_adjacency_graph.json"
+    adjacency_file: "data/data/domain_decomposition/2021/mgu_adjacency_graph.json"
 
     # METIS graph partitioning options
     metis:
