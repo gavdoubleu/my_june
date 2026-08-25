@@ -59,12 +59,12 @@ the only independent per-XLGU arrival estimate that exists. Everything else in
 the schedule follows from the fits.
 
 The fit is corroborated where the threshold is not. Scotland's fitted curve
-puts 905 infections present on 1 March; the Scottish Government, from the same
-data by a different method, puts 890 (range 400-1,650). That agreement is
+puts 1,100 infections present on 1 March; the Scottish Government, from the
+same data by a different method, puts 890 (range 400-1,650). That agreement is
 independent of the threshold above, which moves dates and not the curve.
 
 Consequence, stated plainly: because the threshold is common, the eleven case
-counts come out close to one another (48-53). The regional differentiation the
+counts come out close to one another (58-65). The regional differentiation the
 PRD asks for is carried by the *dates* — London and the South East ignite
 around ten days before Yorkshire and the North East, which at a doubling time
 of about three days is a factor of ten by mid-March. It is not carried by the
@@ -128,7 +128,7 @@ SEEDING_LAST_DAY = dt.date(2020, 2, 29)
 # TUNED, not derived. Set so that Scotland ignites on the date the Scottish
 # Government's modelling gives for the first Scottish infections; see the
 # module docstring. Recomputed by `compare`, which prints it.
-INITIAL_INFECTIONS_THRESHOLD = 52.4
+INITIAL_INFECTIONS_THRESHOLD = 63.7
 SCOTLAND_MODELLED_ARRIVAL = dt.date(2020, 2, 16)
 # Same source: infections already present at Scotland's first confirmed case.
 SCOTLAND_MODELLED_INFECTIONS_BY_1_MARCH = (890, 400, 1650)

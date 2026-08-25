@@ -98,11 +98,11 @@ global_parameters:
 # Rerun `build` rather than editing a date or a count.
 infection_seeds:
   # South East. March deaths 596 by occurrence, involving COVID-19;
-  # infections_per_death 59.34; implied March infections 35,367. Fitted
+  # infections_per_death 72.82; implied March infections 43,401. Fitted
   # growth 0.1807/day (doubling 3.84 d, R2 0.93, 21 days fitted).
   # Lag 16 d: fitted deaths on 2020-02-24 are 0.1516/day, so infections
-  # present on 2020-02-08 = 0.1516 * 59.34 / 0.1807 = 50.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-08 = 0.1516 * 72.82 / 0.1807 = 61.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_south_east"
     type: "exact"
@@ -110,14 +110,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "South East": 50
+        "South East": 61
 
   # London. March deaths 1,667 by occurrence, involving COVID-19;
-  # infections_per_death 94.52; implied March infections 157,565. Fitted
+  # infections_per_death 120.74; implied March infections 201,274. Fitted
   # growth 0.2322/day (doubling 2.99 d, R2 0.95, 25 days fitted).
   # Lag 16 d: fitted deaths on 2020-02-25 are 0.1177/day, so infections
-  # present on 2020-02-09 = 0.1177 * 94.52 / 0.2322 = 48.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-09 = 0.1177 * 120.74 / 0.2322 = 61.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_london"
     type: "exact"
@@ -125,14 +125,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "London": 48
+        "London": 61
 
   # East of England. March deaths 403 by occurrence, involving COVID-19;
-  # infections_per_death 59.20; implied March infections 23,858. Fitted
+  # infections_per_death 72.89; implied March infections 29,375. Fitted
   # growth 0.1864/day (doubling 3.72 d, R2 0.84, 23 days fitted).
   # Lag 16 d: fitted deaths on 2020-02-29 are 0.1667/day, so infections
-  # present on 2020-02-13 = 0.1667 * 59.20 / 0.1864 = 53.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-13 = 0.1667 * 72.89 / 0.1864 = 65.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_east_of_england"
     type: "exact"
@@ -140,14 +140,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "East of England": 53
+        "East of England": 65
 
   # North West. March deaths 480 by occurrence, involving COVID-19;
-  # infections_per_death 63.38; implied March infections 30,422. Fitted
+  # infections_per_death 76.86; implied March infections 36,893. Fitted
   # growth 0.2050/day (doubling 3.38 d, R2 0.97, 21 days fitted).
   # Lag 16 d: fitted deaths on 2020-02-29 are 0.1566/day, so infections
-  # present on 2020-02-13 = 0.1566 * 63.38 / 0.2050 = 48.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-13 = 0.1566 * 76.86 / 0.2050 = 59.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_north_west"
     type: "exact"
@@ -155,14 +155,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "North West": 48
+        "North West": 59
 
   # West Midlands. March deaths 681 by occurrence, involving COVID-19;
-  # infections_per_death 62.12; implied March infections 42,304. Fitted
+  # infections_per_death 76.02; implied March infections 51,770. Fitted
   # growth 0.2226/day (doubling 3.11 d, R2 0.97, 24 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-01 are 0.1828/day, so infections
-  # present on 2020-02-14 = 0.1828 * 62.12 / 0.2226 = 51.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-14 = 0.1828 * 76.02 / 0.2226 = 62.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_west_midlands"
     type: "exact"
@@ -170,14 +170,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "West Midlands": 51
+        "West Midlands": 62
 
   # East Midlands. March deaths 245 by occurrence, involving COVID-19;
-  # infections_per_death 60.65; implied March infections 14,859. Fitted
+  # infections_per_death 73.92; implied March infections 18,110. Fitted
   # growth 0.2013/day (doubling 3.44 d, R2 0.92, 19 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-03 are 0.1627/day, so infections
-  # present on 2020-02-16 = 0.1627 * 60.65 / 0.2013 = 49.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-16 = 0.1627 * 73.92 / 0.2013 = 60.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_east_midlands"
     type: "exact"
@@ -185,14 +185,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "East Midlands": 49
+        "East Midlands": 60
 
   # Scotland. March deaths 297 by occurrence, involving COVID-19;
-  # infections_per_death 60.04; implied March infections 17,832. Fitted
+  # infections_per_death 73.02; implied March infections 21,687. Fitted
   # growth 0.2035/day (doubling 3.41 d, R2 0.94, 19 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-03 are 0.1775/day, so infections
-  # present on 2020-02-16 = 0.1775 * 60.04 / 0.2035 = 52.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-16 = 0.1775 * 73.02 / 0.2035 = 64.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_scotland"
     type: "exact"
@@ -200,14 +200,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "Scotland": 52
+        "Scotland": 64
 
   # South West. March deaths 194 by occurrence, involving COVID-19;
-  # infections_per_death 52.40; implied March infections 10,166. Fitted
+  # infections_per_death 64.04; implied March infections 12,424. Fitted
   # growth 0.1930/day (doubling 3.59 d, R2 0.94, 19 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-04 are 0.1848/day, so infections
-  # present on 2020-02-17 = 0.1848 * 52.40 / 0.1930 = 50.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-17 = 0.1848 * 64.04 / 0.1930 = 61.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_south_west"
     type: "exact"
@@ -215,14 +215,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "South West": 50
+        "South West": 61
 
   # Wales. March deaths 174 by occurrence, involving COVID-19;
-  # infections_per_death 56.14; implied March infections 9,768. Fitted
+  # infections_per_death 68.68; implied March infections 11,950. Fitted
   # growth 0.1947/day (doubling 3.56 d, R2 0.88, 17 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-04 are 0.1685/day, so infections
-  # present on 2020-02-17 = 0.1685 * 56.14 / 0.1947 = 49.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-17 = 0.1685 * 68.68 / 0.1947 = 59.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_wales"
     type: "exact"
@@ -230,14 +230,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "Wales": 49
+        "Wales": 59
 
   # North East. March deaths 132 by occurrence, involving COVID-19;
-  # infections_per_death 58.76; implied March infections 7,756. Fitted
+  # infections_per_death 71.05; implied March infections 9,379. Fitted
   # growth 0.2051/day (doubling 3.38 d, R2 0.82, 13 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-07 are 0.1693/day, so infections
-  # present on 2020-02-20 = 0.1693 * 58.76 / 0.2051 = 49.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-20 = 0.1693 * 71.05 / 0.2051 = 59.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_north_east"
     type: "exact"
@@ -245,14 +245,14 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "North East": 49
+        "North East": 59
 
   # Yorkshire and The Humber. March deaths 203 by occurrence, involving COVID-19;
-  # infections_per_death 62.20; implied March infections 12,627. Fitted
+  # infections_per_death 75.97; implied March infections 15,422. Fitted
   # growth 0.2335/day (doubling 2.97 d, R2 0.87, 17 days fitted).
   # Lag 16 d: fitted deaths on 2020-03-08 are 0.1793/day, so infections
-  # present on 2020-02-21 = 0.1793 * 62.20 / 0.2335 = 48.
-  # Count derived; date set by the TUNED 52.4 threshold. Exact: cases land on
+  # present on 2020-02-21 = 0.1793 * 75.97 / 0.2335 = 58.
+  # Count derived; date set by the TUNED 63.7 threshold. Exact: cases land on
   # people drawn uniformly at random across the XLGU.
   - name: "ignition_yorkshire_and_the_humber"
     type: "exact"
@@ -260,7 +260,7 @@ infection_seeds:
     geo_level: "XLGU"
     parameters:
       units:
-        "Yorkshire and The Humber": 48
+        "Yorkshire and The Humber": 58
 # <<< end generated
 
 # bulk_csv: "config/bulk_seeds.csv"
