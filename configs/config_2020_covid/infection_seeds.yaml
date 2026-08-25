@@ -51,7 +51,7 @@
 # ---------------------------------------------------------------------------
 # HOW EACH IGNITION IS DATED, AND WHY THAT WAY
 # ---------------------------------------------------------------------------
-# The ignition date is where the curve above reaches a common threshold of 52.4
+# The ignition date is where the curve above reaches a common threshold of 63.7
 # infections. Two alternatives were computed for all eleven XLGUs and rejected
 # on the evidence, not on taste; the comparison is committed at
 # data/ignition_estimator_comparison.txt:
@@ -69,26 +69,30 @@
 # February, the Scottish Government's back-calculated date for the first
 # Scottish infections, and the only independent per-XLGU arrival estimate that
 # exists. It is the one tuned number in this file. The fit itself is
-# corroborated separately — it puts 905 infections in Scotland on 1 March
+# corroborated separately — it puts 1,100 infections in Scotland on 1 March
 # against that modelling's 890 (400-1,650), a check the threshold cannot move.
 #
 # Because the threshold is common, the eleven counts come out close together
-# (48-53). Date and size are one degree of freedom on an exponential, not two,
+# (58-65). Date and size are one degree of freedom on an exponential, not two,
 # so the regional differentiation is carried by the DATES: London and the South
 # East ignite some twelve days before Yorkshire and the North East, which at a
-# three-day doubling time is a factor of ten. By 1 March the same fits put 36%
+# three-day doubling time is a factor of ten. By 1 March the same fits put 37%
 # of the country's infections in London and 2% in the North East, which is the
 # weighting the phylogenetic evidence for heaviest London seeding asks for. Do
 # not read the counts as the regional weighting, and do not rework them into a
 # deaths-proportional split.
 #
 # ---------------------------------------------------------------------------
-# WHAT WILL NEED REDOING
+# WHICH OUTCOME RATES THESE STAND ON
 # ---------------------------------------------------------------------------
-# The IFRs behind infections_per_death are the engine's realised ones, and
-# docs/negative_severe_outcome_rates.md establishes that the underlying outcome
-# rates table is malformed. These counts will need regenerating — one `build`
-# rerun — when it is re-sourced. Nothing downstream has been tuned against them.
+# The IFRs behind infections_per_death are the engine's realised ones. They were
+# read off a malformed outcome rates table — rows summing to 1.33, `severe`
+# negative above 80 — until 2026-08-25, the defect being
+# docs/negative_severe_outcome_rates.md. These counts are the regeneration
+# against the rebuilt table: data/data/infection_outcome_rates_covid19.csv,
+# generated from the databank by scripts/build_outcome_rates.py, on which
+# nominal and realised IFR agree. Re-source that table again and these need one
+# `build` rerun. Nothing downstream has been tuned against them.
 # ---------------------------------------------------------------------------
 
 global_parameters:
