@@ -25,6 +25,28 @@ Contrast with **Region**, which we do not use as a policy term — the nine
 English regions are geography, not policy-setting bodies, in the period
 modelled.
 
+### XLGU
+
+The top tier of the world's geography tree, and the unit every regional figure
+here is keyed on. There are eleven: the nine English regions plus Wales and
+Scotland.
+
+The world names its four tiers **XLGU**, **LGU**, **MGU**, **SGU**,
+coarse to fine — so "XLGU" is the world's own word, not a label imposed on it.
+Analysis tooling that speaks of a generic `region` or `area` level is using
+placeholder vocabulary; the level names belong to the world being read.
+
+The eleven XLGU names agree character-for-character with the `xlgu` column of
+`data/infection_seeds_evidence/deaths_by_xlgu.csv` — *Yorkshire and The Humber*
+included, capital *The*. Nothing needs mapping between the simulated and the
+observed side, and a mismatch is a fault rather than a naming convention to
+absorb.
+
+Contrast with **Great Britain**, which is the eleven summed and is what "the
+whole world" means for a run of these configurations. It is never "global" —
+these configurations model no country outside GB, so a worldwide comparison has
+no counterpart in the simulation.
+
 ### Measure
 
 A single real-world intervention that the timeline records — closing pubs,
