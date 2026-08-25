@@ -228,11 +228,15 @@ separate compliance, and are never merged.
 One column of `data/data/infection_outcome_rates_covid19.csv`, feeding one of
 `disease.yaml`'s eight trajectories: [`asymptomatic`](#asymptomatic), `mild`, `severe`,
 `hospital`, `icu`, `home_ifr`, `hospital_ifr`, `icu_ifr`. The eight are a
-mutually exclusive partition over an infection's outcome, keyed on age, sex
-and [Residence setting](#residence-setting) — not competing weights and not
-independent risks — so a valid table's eight columns sum to 1 in every row.
-The current table does not; see
-[docs/negative_severe_outcome_rates.md](docs/negative_severe_outcome_rates.md).
+mutually exclusive partition over an infection's outcome, keyed on age, sex,
+[Residence setting](#residence-setting) and — for the four care home rows
+only — [XLGU](#xlgu). They are not competing weights and not independent
+risks, so a valid table's eight columns sum to 1 in every row. The table that
+preceded the 2026-08 rebuild did not, reaching 1.33 and going negative above
+80; the diagnosis is in
+[docs/negative_severe_outcome_rates.md](docs/negative_severe_outcome_rates.md),
+the rebuild is `scripts/build_outcome_rates.py`, and `DiseaseLoader` now
+throws on a bad row sum rather than warning.
 
 **`hospital` is the ward-only residue**, not the whole hospital branch. The
 whole branch is the [IHR](#ihr), and `icu`, `hospital_ifr` and `icu_ifr` are

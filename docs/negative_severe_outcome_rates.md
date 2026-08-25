@@ -3,6 +3,16 @@
 `data/data/infection_outcome_rates_covid19.csv` has negative values in its
 `severe` column, and its rows sum to as much as 1.33. It should be rebuilt.
 
+> **Resolved, 2026-08-25.** The table was rebuilt from the evidence databank
+> by `scripts/build_outcome_rates.py`, along the lines
+> `plans/rebuild-covid-outcome-rates.md` sets out. This document is kept as
+> the diagnosis, not as a description of the current file: the rebuilt table
+> has 42 rows keyed on age, sex, residence venue type and — for care home
+> residents — XLGU, every row sums to 1 and nothing is negative.
+> `DiseaseLoader::validateOutcomeRowSums` now throws on both conditions, and
+> `disease.yaml`'s dead `calculated_outcomes` block is gone. The remaining
+> finding below — the vaccine interaction — is untouched.
+
 ## Setup
 
 `configs/config_2020_covid/disease.yaml` defines eight trajectories, keyed

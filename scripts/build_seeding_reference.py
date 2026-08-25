@@ -11,8 +11,16 @@ three CSVs under data/:
 "Realised" is what the engine actually samples: Infection::computeTrajectoryRates
 renormalises the eight trajectory weights only when they sum above 1.0001 and
 does not clamp negatives, then sampleTrajectoryIndex walks the cumulative sum in
-disease.yaml trajectory order, falling back to index 0. The two diverge by up to
-25% in the oldest bands. See docs/missions/mission_outcome_rates_interpretation.md.
+disease.yaml trajectory order, falling back to index 0. On the rebuilt table the
+two agree, because every row sums to 1 and nothing is negative; they diverged by
+up to 25% in the oldest bands on the table it replaces. See
+docs/missions/mission_outcome_rates_interpretation.md.
+
+People are matched to outcome rows the way the engine matches them - first to
+last, first match wins - rather than by age and sex alone. The table now keys on
+residence venue type and XLGU as well, and reading only filter.age would collide
+the two care home rows per sex, enter 65-120 as a band overlapping 65-69 upward,
+and give residents general-population rates.
 
 Usage:  python3 scripts/build_seeding_reference.py [world.h5]
 """
@@ -21,8 +29,11 @@ import csv
 import sys
 from pathlib import Path
 
-import h5py
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import outcome_rates_table
+import world_readout
 
 REPO = Path(__file__).resolve().parent.parent
 DEFAULT_WORLD = "/home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5"
@@ -35,21 +46,21 @@ TRAJECTORY_ORDER = ["asymptomatic", "mild", "severe", "hospital", "icu",
                     "home_ifr", "hospital_ifr", "icu_ifr"]
 FATAL_INDICES = {5, 6, 7}
 FATAL_COLUMNS = ("home_ifr", "hospital_ifr", "icu_ifr")
-SEX_CODES = {0: "male", 1: "female"}
+SEX_CODES = world_readout.SEX_CODES
 
 
-def realised_fatal_probability(row):
+def realised_fatal_probability(rates):
     """Probability the engine assigns to a fatal trajectory for this row."""
-    rates = [float(row[key]) for key in TRAJECTORY_ORDER]
-    total = sum(rates)
+    weights = [rates[key] for key in TRAJECTORY_ORDER]
+    total = sum(weights)
     if total > 1.0001:
-        rates = [rate / total for rate in rates]
+        weights = [weight / total for weight in weights]
 
-    probability = [0.0] * len(rates)
+    probability = [0.0] * len(weights)
     cumulative = 0.0
     previous = 0.0
-    for index, rate in enumerate(rates):
-        cumulative += rate
+    for index, weight in enumerate(weights):
+        cumulative += weight
         low = min(max(previous, 0.0), 1.0)
         high = min(max(cumulative, 0.0), 1.0)
         probability[index] += max(0.0, high - low)
@@ -59,113 +70,84 @@ def realised_fatal_probability(row):
     return sum(probability[i] for i in FATAL_INDICES)
 
 
-def load_outcome_rates():
-    bands, nominal, realised = [], {}, {}
-    for row in csv.DictReader(open(RATES_CSV)):
-        low, high = (int(part) for part in row["filter.age"].split("-"))
-        sex = row["filter.sex"]
-        if (low, high) not in bands:
-            bands.append((low, high))
-        nominal[(low, high, sex)] = sum(float(row[col]) for col in FATAL_COLUMNS)
-        realised[(low, high, sex)] = realised_fatal_probability(row)
-    return bands, nominal, realised
-
-
-def load_world_population(world_path):
-    """Return (ages, sexes, xlgu_name_per_person) for every person in the world."""
-    world = h5py.File(world_path, "r")
-
-    level_names = [name.decode() if isinstance(name, bytes) else name
-                   for name in world["metadata/registries/geo_levels"][:]]
-    xlgu_level = level_names.index("XLGU")
-
-    unit_ids = world["geography/ids"][:]
-    unit_levels = world["geography/levels"][:]
-    unit_parents = world["geography/parent_ids"][:]
-    unit_names = [name.decode() if isinstance(name, bytes) else name
-                  for name in world["metadata/names/geography"][:]]
-
-    highest_id = int(unit_ids.max())
-    parent_of = np.full(highest_id + 1, -1, dtype=np.int32)
-    level_of = np.full(highest_id + 1, 255, dtype=np.uint8)
-    name_of = {}
-    for position, unit_id in enumerate(unit_ids):
-        parent_of[unit_id] = unit_parents[position]
-        level_of[unit_id] = unit_levels[position]
-        name_of[int(unit_id)] = unit_names[position]
-
-    # Walk every unit up to its XLGU ancestor. The GB hierarchy is four deep,
-    # so this converges immediately; the loop bound only guards malformed input.
-    ancestor = np.where(level_of == xlgu_level,
-                        np.arange(highest_id + 1), -1).astype(np.int32)
-    unresolved = (ancestor == -1) & (level_of != 255)
-    for _ in range(10):
-        if not unresolved.any():
-            break
-        parents = parent_of[np.arange(highest_id + 1)]
-        newly = unresolved & (parents >= 0) & (ancestor[np.clip(parents, 0, highest_id)] >= 0)
-        ancestor[newly] = ancestor[parents[newly]]
-        unresolved = unresolved & ~newly
-    if unresolved.any():
-        raise RuntimeError(f"{int(unresolved.sum())} geo units have no XLGU ancestor")
-
-    ages = world["population/ages"][:]
-    sexes = world["population/sexes"][:]
-    person_xlgu = ancestor[world["population/geo_unit_ids"][:]]
-    return ages, sexes, person_xlgu, name_of
-
-
 def main():
     world_path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_WORLD
-    bands, nominal, realised = load_outcome_rates()
-    ages, sexes, person_xlgu, name_of = load_world_population(world_path)
+    rows = outcome_rates_table.load_rows(RATES_CSV)
+    nominal = np.array([sum(row.rates[column] for column in FATAL_COLUMNS)
+                        for row in rows])
+    realised = np.array([realised_fatal_probability(row.rates) for row in rows])
 
-    oldest_band_start = bands[-1][0]
-    xlgu_ids = sorted({int(x) for x in np.unique(person_xlgu) if x >= 0})
-    print(f"{len(ages):,} people across {len(xlgu_ids)} XLGUs")
+    world = world_readout.open_world(world_path)
+    people = world_readout.load_people(world)
+    assigned = outcome_rates_table.assign_rows(
+        rows, people, people.venue_type_names, people.xlgu_name_of)
+    if (assigned < 0).any():
+        raise SystemExit(f"{int((assigned < 0).sum()):,} people match no "
+                         "outcome rates row")
 
-    counts = {}
-    for xlgu_id in xlgu_ids:
-        in_xlgu = person_xlgu == xlgu_id
-        for (low, high) in bands:
-            # The oldest band absorbs anyone above it, so nobody is dropped.
-            in_band = (ages >= low) if low == oldest_band_start else ((ages >= low) & (ages <= high))
-            for code, sex in SEX_CODES.items():
-                counts[(xlgu_id, low, high, sex)] = int((in_xlgu & in_band & (sexes == code)).sum())
+    xlgu_ids = sorted({int(unit) for unit in np.unique(people.xlgu_ids)
+                       if unit >= 0})
+    xlgu_position = {unit_id: position
+                     for position, unit_id in enumerate(xlgu_ids)}
+    print(f"{len(people.ages):,} people across {len(xlgu_ids)} XLGUs")
 
+    # people[xlgu, row], the only headcount any of the three tables needs.
+    positions = np.array([xlgu_position[int(unit)] for unit in people.xlgu_ids],
+                         dtype=np.int32)
+    counts = np.bincount(positions * len(rows) + assigned,
+                         minlength=len(xlgu_ids) * len(rows)
+                         ).reshape(len(xlgu_ids), len(rows))
+
+    # The demography table is residence-agnostic, so it bands on the
+    # general-population rows only; residents are counted in their age band
+    # like anyone else.
+    bands = sorted({(row.age_low, row.age_high) for row in rows
+                    if row.venue_type is None})
     OUT_DIR.mkdir(exist_ok=True)
 
     with open(OUT_DIR / "gb_world_demography_by_xlgu.csv", "w", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["xlgu", "age_low", "age_high", "sex", "people"])
-        for xlgu_id in xlgu_ids:
-            for (low, high) in bands:
-                for sex in SEX_CODES.values():
-                    writer.writerow([name_of[xlgu_id], low, high, sex,
-                                     counts[(xlgu_id, low, high, sex)]])
+        for unit_id in xlgu_ids:
+            in_xlgu = people.xlgu_ids == unit_id
+            for low, high in bands:
+                in_band = (people.ages >= low) & (people.ages <= high)
+                for code, sex in SEX_CODES.items():
+                    writer.writerow([
+                        people.xlgu_name_of[unit_id], low, high, sex,
+                        int((in_xlgu & in_band & (people.sexes == code)).sum())])
 
+    # One row per outcome rates row, not per age band: residence and geography
+    # are part of the key now, and burying them would reintroduce the collision
+    # this script was rewritten to remove.
     with open(OUT_DIR / "infection_fatality_by_age_sex.csv", "w", newline="") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["age_low", "age_high", "sex", "ifr_nominal",
-                         "ifr_realised", "realised_over_nominal"])
-        for (low, high) in bands:
-            for sex in SEX_CODES.values():
-                nom = nominal[(low, high, sex)]
-                rea = realised[(low, high, sex)]
-                writer.writerow([low, high, sex, f"{nom:.8f}", f"{rea:.8f}",
-                                 f"{(rea / nom if nom else 0):.4f}"])
+        writer.writerow(["age_low", "age_high", "sex", "residence", "xlgu",
+                         "people", "ifr_nominal", "ifr_realised",
+                         "realised_over_nominal"])
+        for index, row in enumerate(rows):
+            people_here = int(counts[:, index].sum())
+            writer.writerow([
+                row.age_low, row.age_high, row.sex,
+                row.venue_type or "any", row.xlgu or "any", people_here,
+                f"{nominal[index]:.8f}", f"{realised[index]:.8f}",
+                f"{(realised[index] / nominal[index] if nominal[index] else 0):.4f}"])
 
+    # Read off ages, not off row.age_low: the care home rows span 65-120, so
+    # deriving this from the key would drop every resident over 70.
+    over_70_by_xlgu = np.bincount(positions[people.ages >= 70],
+                                  minlength=len(xlgu_ids))
     with open(OUT_DIR / "infection_fatality_by_xlgu.csv", "w", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["xlgu", "population", "share_70_plus", "ifr_nominal",
                          "ifr_realised", "infections_per_death"])
-        for xlgu_id in xlgu_ids:
-            keys = [(low, high, sex) for (low, high) in bands for sex in SEX_CODES.values()]
-            population = sum(counts[(xlgu_id,) + key] for key in keys)
-            over_70 = sum(counts[(xlgu_id,) + key] for key in keys if key[0] >= 70)
-            nom = sum(counts[(xlgu_id,) + key] * nominal[key] for key in keys) / population
-            rea = sum(counts[(xlgu_id,) + key] * realised[key] for key in keys) / population
-            writer.writerow([name_of[xlgu_id], population, f"{over_70 / population:.5f}",
+        for position, unit_id in enumerate(xlgu_ids):
+            here = counts[position]
+            population = int(here.sum())
+            nom = float((here * nominal).sum() / population)
+            rea = float((here * realised).sum() / population)
+            writer.writerow([people.xlgu_name_of[unit_id], population,
+                             f"{over_70_by_xlgu[position] / population:.5f}",
                              f"{nom:.6f}", f"{rea:.6f}", f"{1.0 / rea:.2f}"])
 
     print(f"wrote 3 CSVs to {OUT_DIR}")

@@ -36,7 +36,11 @@ disease:
       value: 7
     - name: dead_icu
       value: 8
-  # CSV Configuration - Explains how to parse infection_outcome_rates CSV
+  # CSV Configuration - Explains how to parse infection_outcome_rates CSV.
+  # NOTE: the loader reads only `file:` from this block. Everything below it -
+  # age_column_index, populations, sexes, outcomes - is documentation. The
+  # care-home gating is done by the CSV's own
+  # filter.activities.residence.venue_type column, not by `populations: ch`.
   outcome_rates_csv:
     file: ../../data/infection_outcome_rates_covid19.csv
 
@@ -84,17 +88,12 @@ disease:
       hospital_ifr:
         symptom_tag: dead_hospital
         description: Infection fatality rate for deaths in hospital
+      severe:
+        symptom_tag: severe
+        description: Severe symptoms at home, not hospitalised
       icu_ifr:
         symptom_tag: dead_icu
         description: Infection fatality rate for deaths in ICU
-
-      # Tags that don't have direct CSV columns
-    # Their rates are calculated from other outcomes
-    calculated_outcomes:
-      severe:
-        symptom_tag: severe
-        description: Severe symptoms at home (calculated)
-        calculation: "1.0 - asymptomatic - mild - hospital - home_ifr"
 
   trajectories:
     # 'severity' (0.0-1.0) defines how the vaccine shifts probability away from this outcome.

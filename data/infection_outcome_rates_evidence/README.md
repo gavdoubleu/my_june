@@ -12,8 +12,11 @@ care home in scope, UK-first, wild-type-preferred). See also
 [Outcome rate](../../CONTEXT.md#outcome-rate) in the glossary.
 
 **This is a source catalogue, not a rebuilt table.** No arithmetic has been
-done to reconcile these sources against each other or against the CSV's
-5-year age bands. That is the rebuild's job.
+done here to reconcile these sources against each other or against the CSV's
+5-year age bands. That is `scripts/build_outcome_rates.py`'s job: it reads
+`sources/` and writes `data/data/infection_outcome_rates_covid19.csv`, and
+`plans/rebuild-covid-outcome-rates.md` carries the argument behind every
+choice it makes.
 
 ## Layout
 
@@ -23,7 +26,7 @@ done to reconcile these sources against each other or against the CSV's
 | `evidence.md` | narrative: what each source actually says, organised by outcome column, with the caveats that block using it as-is |
 | `sources/` | extracted tables, one flat CSV per source table (naming follows [`infection_seeds_evidence/sources/`](../infection_seeds_evidence/README.md)) |
 
-`sources/` holds extracts from twelve sources:
+`sources/` holds extracts from thirteen sources:
 
 - `knock_stm_2021` — S9 (IHR and IFR by 5-year age band plus care-home
   residents), S8 (age/care-home scaling factors per pathway), data files S3-S4
@@ -50,12 +53,18 @@ done to reconcile these sources against each other or against the CSV's
   setting, plus the sex and comorbidity covariate effects.
 - `buitrago_garcia_living_review_2022` — never-symptomatic fraction split by
   study design, and the asymptomatic/symptomatic secondary attack rate ratio.
+- `ons_mid2020_population_estimates` — England population by single year of age
+  and sex. A denominator, not an outcome: it supplies the sex shares the 1.5x
+  male IFR ratio is normalised on, so that the rebuild stays a pure function of
+  this databank rather than partly a readout of whichever world file is to
+  hand. Its England total of 56,550,138 is the same 56.55m
+  `docs/shielding_criterion_findings.md` measures the shielded 3.949% against.
 
 Plus `ukhsa_dashboard_archive`, extracted only as a nation-level admissions
 series — see "Status of the search" for why nothing else in it is usable.
 
 Every other row of `sources.csv` is still citation + URL + hand-noted
-statistics. No build script yet.
+statistics.
 
 ## Status of the search
 

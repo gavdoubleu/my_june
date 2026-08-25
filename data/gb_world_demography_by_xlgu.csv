@@ -35,10 +35,8 @@ London,80,84,male,59724
 London,80,84,female,80825
 London,85,89,male,31959
 London,85,89,female,54434
-London,90,94,male,14452
-London,90,94,female,25000
-London,95,99,male,4260
-London,95,99,female,7402
+London,90,120,male,18712
+London,90,120,female,32402
 North West,0,4,male,208846
 North West,0,4,female,198994
 North West,5,9,male,227586
@@ -75,10 +73,8 @@ North West,80,84,male,82929
 North West,80,84,female,107200
 North West,85,89,male,40855
 North West,85,89,female,70302
-North West,90,94,male,17301
-North West,90,94,female,29453
-North West,95,99,male,4637
-North West,95,99,female,8215
+North West,90,120,male,21938
+North West,90,120,female,37668
 Yorkshire and The Humber,0,4,male,152774
 Yorkshire and The Humber,0,4,female,145795
 Yorkshire and The Humber,5,9,male,166593
@@ -115,10 +111,8 @@ Yorkshire and The Humber,80,84,male,62358
 Yorkshire and The Humber,80,84,female,80272
 Yorkshire and The Humber,85,89,male,31799
 Yorkshire and The Humber,85,89,female,53906
-Yorkshire and The Humber,90,94,male,13140
-Yorkshire and The Humber,90,94,female,23124
-Yorkshire and The Humber,95,99,male,3731
-Yorkshire and The Humber,95,99,female,6368
+Yorkshire and The Humber,90,120,male,16871
+Yorkshire and The Humber,90,120,female,29492
 North East,0,4,male,68792
 North East,0,4,female,65540
 North East,5,9,male,77410
@@ -155,10 +149,8 @@ North East,80,84,male,31726
 North East,80,84,female,41560
 North East,85,89,male,15911
 North East,85,89,female,27449
-North East,90,94,male,6647
-North East,90,94,female,11436
-North East,95,99,male,1727
-North East,95,99,female,2865
+North East,90,120,male,8374
+North East,90,120,female,14301
 West Midlands,0,4,male,171350
 West Midlands,0,4,female,164161
 West Midlands,5,9,male,188867
@@ -195,10 +187,8 @@ West Midlands,80,84,male,69390
 West Midlands,80,84,female,87465
 West Midlands,85,89,male,35306
 West Midlands,85,89,female,58959
-West Midlands,90,94,male,14981
-West Midlands,90,94,female,26194
-West Midlands,95,99,male,4301
-West Midlands,95,99,female,7349
+West Midlands,90,120,male,19282
+West Midlands,90,120,female,33543
 East Midlands,0,4,male,130110
 East Midlands,0,4,female,123042
 East Midlands,5,9,male,144670
@@ -235,10 +225,8 @@ East Midlands,80,84,male,56916
 East Midlands,80,84,female,70553
 East Midlands,85,89,male,29014
 East Midlands,85,89,female,47229
-East Midlands,90,94,male,12504
-East Midlands,90,94,female,20661
-East Midlands,95,99,male,3596
-East Midlands,95,99,female,5857
+East Midlands,90,120,male,16100
+East Midlands,90,120,female,26518
 South West,0,4,male,141006
 South West,0,4,female,133644
 South West,5,9,male,159404
@@ -275,10 +263,8 @@ South West,80,84,male,78232
 South West,80,84,female,96056
 South West,85,89,male,41740
 South West,85,89,female,67891
-South West,90,94,male,19168
-South West,90,94,female,31972
-South West,95,99,male,5888
-South West,95,99,female,9760
+South West,90,120,male,25056
+South West,90,120,female,41732
 East of England,0,4,male,179224
 East of England,0,4,female,169992
 East of England,5,9,male,194554
@@ -315,10 +301,8 @@ East of England,80,84,male,76317
 East of England,80,84,female,94912
 East of England,85,89,male,40842
 East of England,85,89,female,66364
-East of England,90,94,male,18440
-East of England,90,94,female,30142
-East of England,95,99,male,5226
-East of England,95,99,female,8950
+East of England,90,120,male,23666
+East of England,90,120,female,39092
 South East,0,4,male,254215
 South East,0,4,female,241359
 South East,5,9,male,283317
@@ -355,10 +339,8 @@ South East,80,84,male,109826
 South East,80,84,female,139647
 South East,85,89,male,59311
 South East,85,89,female,98731
-South East,90,94,male,27245
-South East,90,94,female,45958
-South East,95,99,male,8118
-South East,95,99,female,13945
+South East,90,120,male,35363
+South East,90,120,female,59903
 Wales,0,4,male,79394
 Wales,0,4,female,75686
 Wales,5,9,male,89920
@@ -395,10 +377,8 @@ Wales,80,84,male,39491
 Wales,80,84,female,49450
 Wales,85,89,male,19783
 Wales,85,89,female,33008
-Wales,90,94,male,8464
-Wales,90,94,female,14515
-Wales,95,99,male,2511
-Wales,95,99,female,4304
+Wales,90,120,male,10975
+Wales,90,120,female,18819
 Scotland,0,4,male,127846
 Scotland,0,4,female,120658
 Scotland,5,9,male,144798
@@ -435,7 +415,5 @@ Scotland,80,84,male,60153
 Scotland,80,84,female,81653
 Scotland,85,89,male,31597
 Scotland,85,89,female,54389
-Scotland,90,94,male,12989
-Scotland,90,94,female,22143
-Scotland,95,99,male,2987
-Scotland,95,99,female,5244
+Scotland,90,120,male,15976
+Scotland,90,120,female,27387

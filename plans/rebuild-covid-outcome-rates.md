@@ -480,3 +480,63 @@ scaling and the sex denominator — are recorded where they bite, above.
   attack rate; see the databank's `asymptomatic / mild` section), in
   `config_2020_covid` and in all nine sweep arms. It compounds with the third —
   more infections on the asymptomatic trajectory, each transmitting less.
+
+## Implemented, 2026-08-25
+
+Items 1-6 landed; item 7 follows in its own commit, as this section's
+predecessor requires. Everything the plan asserted about the engine was
+checked against `JUNE2` rather than taken on trust, and it held: first match
+wins (`disease.cpp:26`), an empty filter cell yields no criterion
+(`filtering.cpp:246`), `care_home` falls through the range split to a string
+compare, `#` comment lines are skipped by the CSV reader
+(`filtered_csv.cpp:41`), and an unresolvable venue type leaves `target_code`
+at -1 without raising. The plague table's three rows already sum to 1, so
+making the loader throw does not break the plague configs.
+
+**The predicted numbers came out.** Population-weighted effective IFR is
+**1.301%**, i.e. **76.9 infections per death**, against the 1.30% and 77 this
+plan forecast. `ifr_realised` now equals `ifr_nominal` in all 42 rows: the
+sampler's renormalisation never fires and nothing is clamped.
+
+Five things the plan had slightly wrong or left open, and how they were
+settled:
+
+- **The venue-type precedent is `vaccines.yaml`, not `policies.yaml`.**
+  `policies.yaml` gates on `override_venue_types`, which is a different
+  mechanism; `vaccines.yaml` is the config that puts
+  `activities.residence.venue_type` through `filtering::matchesCriteria`. The
+  plan had already moved this claim once, off
+  `infection_outcome_rates_plague.csv`; this is its second and, being checked
+  by grep rather than by memory, its last.
+- **Care home sex is normalised on residents, not on England.** Adjustment 2
+  says the normaliser must return the published figure as the *band* mean, and
+  for the care home rows the band is residents, who are 29.1% male against
+  England 65+'s 45%. Using England's shares there would not return Knock's
+  23.1%. The sex gap among residents is real and if anything larger than the
+  1.5x borrowed from REACT-2: ONS Table 10 puts 42.9% of
+  care-home-occurring deaths on men, which against a 29.1% male resident
+  population is a ratio of 1.83.
+- **Table 10's `Other` and `Elsewhere` are dropped too**, alongside
+  `Care home`, and `h` is renormalised over `Home` + `Hospital` + `Hospice`.
+  The plan named only the care home drop. The two are 0.78% of deaths between
+  them and are neither a residence nor a hospital, so inventing a column for
+  them would claim more than the table says.
+- **The world holds 328,054 care home residents, not 328,062.** The larger
+  figure comes from walking care home venues' subset-0 membership; the engine
+  reads `activities.residence.venue_type`, and by that route eight fewer
+  people are residents. 10,316 of them are under 65 and draw
+  general-population rates, which is the plan's known gap measured exactly.
+- **The world's sex shares do diverge from ONS**, by up to 0.045 at 90-120 and
+  0.021 at 25-29, so the plan's "agree to within rounding" is too strong. What
+  matters is the consequence, and it is small: the largest displacement of a
+  band mean IFR off Knock's published figure is **+1.94%** at 90-120, with
+  -1.17% at 85-89 and everything else inside 1%. The check therefore sets its
+  tolerance on that displacement rather than on the share, and reports the
+  England-only world share alongside the GB one to show the gap is the world's
+  own age-sex structure and not a GB-against-England artefact.
+
+**Still outstanding.** The three validation panels that need a simulation run -
+place of death against Table 10, ICU mortality against ICNARC, and the male
+share of deaths - have not been run; they need the Wave window executed, not a
+readout. And the nine-arm transmissibility sweep is stale on all four counts
+named above and must be re-run after item 7.
