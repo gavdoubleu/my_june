@@ -1,0 +1,8 @@
+stratum,studies,statistic,asymptomatic_percent,lower,upper,interval_type,source_location
+all studies,130,interquartile range,,14,50,IQR - no pooled mean given because heterogeneity was extreme,abstract and results question 1
+all studies,130,prediction interval,,2,90,95% prediction interval,abstract and results question 1
+screening of defined populations,84,interquartile range,,20,65,IQR,abstract and results question 1
+screening of defined populations,84,prediction interval,,4,94,95% prediction interval,abstract and results question 1
+contact or outbreak investigations,46,pooled proportion,19,15,25,95% confidence interval,abstract and results question 1
+contact or outbreak investigations,46,prediction interval,19,2,70,95% prediction interval,abstract and results question 1
+secondary attack rate asymptomatic vs symptomatic index,8,risk ratio,,0.16,0.64,95% CI on a ratio of 0.32 - not a percentage,abstract and results question 2

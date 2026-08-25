@@ -1,0 +1,16 @@
+stratum,stratum_class,age_range_years,studies,asymptomatic_percent,lower_95ci,upper_95ci,source_location
+all studies,overall,all,,35.1,30.7,39.9,abstract and Fig 2
+all studies (index cases not removed),overall,all,,27.8,24.3,31.7,results
+subset reporting symptoms at test and >=7d later,overall,all,,36.9,31.8,42.4,results
+complete screening of everyone present,overall,all,25,47.3,34.0,61.0,results
+small studies (<10 infections) excluded,overall,all,,33.1,28.0,38.5,results
+no symptoms at time of testing (asymptomatic + presymptomatic),overall,all,,42.8,5.2,91.1,abstract - 95% prediction interval not CI
+silent at test who later developed symptoms,overall,all,,31.8,5.6,78.7,results - 95% prediction interval not CI
+children,age,0-18,18,46.7,32.0,62.0,Table 1
+adults,age,19-59,17,32.1,22.2,43.9,Table 1
+elderly,age,60+,17,19.7,12.7,29.4,Table 1
+community,setting,all,39,34.0,25.3,43.8,Table 1
+healthcare facility,setting,all,81,38.5,31.6,45.9,Table 1
+household,setting,all,18,42.5,30.9,54.9,Table 1
+long-term care facility,setting,all,15,17.8,9.7,30.3,Table 1
+other setting,setting,all,17,38.4,23.5,55.9,Table 1

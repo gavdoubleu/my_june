@@ -23,13 +23,14 @@ done to reconcile these sources against each other or against the CSV's
 | `evidence.md` | narrative: what each source actually says, organised by outcome column, with the caveats that block using it as-is |
 | `sources/` | extracted tables, one flat CSV per source table (naming follows [`infection_seeds_evidence/sources/`](../infection_seeds_evidence/README.md)) |
 
-`sources/` holds extracts from ten sources:
+`sources/` holds extracts from twelve sources:
 
 - `knock_stm_2021` — S9 (IHR and IFR by 5-year age band plus care-home
   residents), S8 (age/care-home scaling factors per pathway), data files S3-S4
   (the model's progression and severity prior inputs).
 - `react2_ward_2021` — Table 2a (IFR by four age bands and by sex, excluding
-  care homes) and Table 2b (by sex × age × ethnicity, including care homes).
+  care homes), Table 2b (by sex × age × ethnicity, including care homes), and
+  the symptom status of its 5,544 seropositives, overall and by age.
 - `se_england_asymptomatic_2020` — symptom status among seropositives.
 - `icnarc_ongoing_report` — national critical care mortality by age and sex.
 - `ons_weekly_deaths_place_of_occurrence_2020` — deaths by place of death, age,
@@ -43,7 +44,12 @@ done to reconcile these sources against each other or against the CSV's
 - `uk_carehomes_active_surveillance_2021` — resident infection and mortality
   by age and sex, and mortality by infection status.
 - `asymptomatic_meta_analysis_2022` — pooled never-symptomatic fraction and
-  the age-spline endpoints (abstract only; closed access).
+  the age-spline endpoints (Wang et al.; superseded on both count and quality
+  by `sah_pnas_2021`).
+- `sah_pnas_2021` — never-symptomatic fraction by age class and by study
+  setting, plus the sex and comorbidity covariate effects.
+- `buitrago_garcia_living_review_2022` — never-symptomatic fraction split by
+  study design, and the asymptomatic/symptomatic secondary attack rate ratio.
 
 Plus `ukhsa_dashboard_archive`, extracted only as a nation-level admissions
 series — see "Status of the search" for why nothing else in it is usable.
@@ -155,15 +161,18 @@ flat across age (6.0–7.3%) while mortality is not (14.1% to 26.7%).
 age-stratified metric in the archive is an **empty column** — the dashboard
 held those breakdowns as a nested payload and the flattening dropped it — so
 the admissions-by-age series the row was catalogued for does not exist there.
-`asymptomatic_meta_analysis_2022`: closed access, no full-text route, abstract
-only. The abstract does carry the age curve, though, which is the point.
+`asymptomatic_meta_analysis_2022`: the published version is closed access, but
+the medRxiv **PDF** path serves the preprint in full (the standing "medRxiv
+403s" note applied only to the HTML view). Reading it downgraded the source —
+two-thirds hospitalised cohorts, no UK study, per-age values only in a figure.
 
 **Still blocked**: `nature_realtime_ihr_ifr_2024` hit the same
 `idp.nature.com` login wall on a second attempt, and it has no PMC id to route
 around — but it matters less now that `knock_stm_2021` covers 2020 England
 openly. `cqc_care_home_excess_deaths_2020` is still unlocated and now low
-priority. `asymptomatic_meta_analysis_2022`'s full spline curve needs
-institutional access.
+priority. `asymptomatic_meta_analysis_2022`'s full spline curve is tabulated
+nowhere — it exists only as Fig 2 — and is no longer wanted, since
+`sah_pnas_2021` supplies a banded age structure openly.
 
 ## Known gaps against the Wave window (2020-02-01 to 2020-07-31)
 
@@ -182,27 +191,35 @@ institutional access.
   still one group and it says nothing about the `icu` nesting for care-home
   residents (table S8 gives them the 80+ in-hospital scalings by construction,
   so they carry no independent ICU evidence).
-- **The `asymptomatic` column has a definition problem, and it is now
-  quantified.** Asymptomatic-*at-swab* is **63.1%** in a random English
-  community sample of 4,168 positives (`react1_elliott_symptoms_2021`,
-  corroborating ONS's "around two-thirds"); *never*-symptomatic, logged
-  prospectively across the first wave, is **19%** (`se_england_asymptomatic_2020`).
-  A factor of three, in the same country, in the same year. Which quantity the
-  column means has to be settled before any figure is copied in — it moves
-  `asymptomatic` from ~0.19 to ~0.63 and drags `mild` and `severe` with it.
-- **No *UK* age curve exists for the asymptomatic fraction, and the one
-  international curve gives shape only.** Both UK figures above are single
-  all-age numbers; `react1_elliott_symptoms_2021` covers over a million swabs
-  including children but stratifies by age only to test *which symptoms*
-  predict positivity, never the asymptomatic share. Treat that as settled.
-  `asymptomatic_meta_analysis_2022` supplies the only age curve — a spline
-  peaking at 36.2% at age 13.5 and falling to 8.1% at 90.5 — but its pooled
-  44.1% sits far above the UK's 19% never-symptomatic, so the studies it
-  aggregates are probably not all using one definition. Borrow the ~4.5-fold
-  gradient, anchor the level on UK evidence. `knock_stm_2021`'s `p_C` is the
-  only age-structured symptomatic fraction fitted to UK data, it is a model
-  prior, and it runs the *other way* above age 20 (flat, where the spline
-  keeps rising).
+- **The `asymptomatic` column is settled** (2026-08-25) and its value changed.
+  It means **never symptomatic**, and it is **0.467 / 0.321 / 0.197** over
+  0–18 / 19–59 / 60+, taken whole from `sah_pnas_2021` — about 0.32 once
+  weighted by England's age structure, against the 0.19 flat the rebuild plan
+  carried in. The at-swab figures (63.1% REACT-1, ~66% ONS) remain a different quantity, and the
+  difference is now measured rather than asserted: ONS's own cohort falls from
+  66% to 55% when the window widens by one visit either side, and 31.8% of the
+  at-swab silent go on to develop symptoms.
+
+  The old 0.19 was the lowest reading available, on the most sensitive symptom
+  instrument (any of 14 app symptoms logged over months), quoted as if it were
+  the consensus. The same 48 people give **27%** on the three core symptoms, and
+  `buitrago_garcia_living_review_2022`'s matching 19% is one design stratum out
+  of a review whose screening studies run 20–65% and which declines to pool at
+  all. Full argument in `evidence.md`; the decision is in
+  [CONTEXT.md](../../CONTEXT.md#asymptomatic).
+- **A UK age split existed all along, in a source already catalogued.**
+  `react2_ward_2021` was filed for IFR and its symptom panel went unread: 32.2%
+  (31.0–33.4) of 5,544 seropositives reported no symptoms across the first wave,
+  30.0% at 18–34, 29.1% at 35–64, 48.9% at 65+. Its adult figures are what
+  license using `sah_pnas_2021`'s 19–59 class of 32.1% unscaled. Its 65+ rise is
+  *not* used — it contradicts every other source and is most likely survivorship
+  in a postal survey of community-dwelling adults — and it covers no children.
+  So the paediatric class still has no UK counterpart, and
+  `react1_elliott_symptoms_2021` is now excluded as one: all six of its
+  supplementary files were pulled and none breaks the fraction down by age.
+  `knock_stm_2021`'s `p_C` remains the only age-structured symptomatic fraction
+  fitted to UK data, it is a model prior, and it runs flat above 20 where both
+  meta-analyses keep falling.
 - **No UK source publishes ICU outcomes by 5-year age band in extractable
   form.** Both `icnarc_cmp_firstwave_2020` and `isaric_ccpuk_20133_2020` put
   their age-stratified mortality in figures and hazard ratios rather than

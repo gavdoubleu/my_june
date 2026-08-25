@@ -101,7 +101,13 @@ disease:
     - description: "exposed => asymptomatic => recovered | asymptomatic infection"
       selection_key: asymptomatic
       severity: 0.0
-      infectiousness_factor: 0.5
+      # [Buitrago-Garcia 2022] Secondary attack rate from asymptomatic against
+      # symptomatic index cases: 0.32 (95% CI 0.16-0.64, 8 studies). Under
+      # Trajectory-Driven this scales the whole gamma profile uniformly, and the
+      # mild/severe trajectories carry no factor, so it is the engine's
+      # asymptomatic-to-symptomatic transmission ratio directly. Evidence in
+      # data/infection_outcome_rates_evidence/evidence.md, asymptomatic / mild.
+      infectiousness_factor: 0.32
       stages:
         - symptom_tag: exposed
           completion_time:

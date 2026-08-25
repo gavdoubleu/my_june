@@ -226,27 +226,136 @@ separate compliance, and are never merged.
 ### Outcome rate
 
 One column of `data/data/infection_outcome_rates_covid19.csv`, feeding one of
-`disease.yaml`'s eight trajectories: `asymptomatic`, `mild`, `severe`,
+`disease.yaml`'s eight trajectories: [`asymptomatic`](#asymptomatic), `mild`, `severe`,
 `hospital`, `icu`, `home_ifr`, `hospital_ifr`, `icu_ifr`. The eight are a
-mutually exclusive partition over an infection's outcome, keyed on age and
-sex — not competing weights and not independent risks — so a valid table's
-eight columns sum to 1 in every row. The current table does not; see
+mutually exclusive partition over an infection's outcome, keyed on age, sex
+and [Residence setting](#residence-setting) — not competing weights and not
+independent risks — so a valid table's eight columns sum to 1 in every row.
+The current table does not; see
 [docs/negative_severe_outcome_rates.md](docs/negative_severe_outcome_rates.md).
 
-**`hospital` means the whole hospital branch** — every admission, including
-those later escalated to ICU or who die in hospital — not a ward-only path
-that excludes `icu`, `hospital_ifr` and `icu_ifr`. This matches how published
-infection-hospitalisation rate (IHR) studies report the figure, and is the
-definition the re-sourcing databank at
-[data/infection_outcome_rates_evidence/](data/infection_outcome_rates_evidence/)
-targets. `icu`, `hospital_ifr` and `icu_ifr` are subdivisions *inside* it, so
-building a valid table nests them out by subtraction rather than sourcing
-`hospital` as if it excluded them.
+**`hospital` is the ward-only residue**, not the whole hospital branch. The
+whole branch is the [IHR](#ihr), and `icu`, `hospital_ifr` and `icu_ifr` are
+subdivisions *inside* it — so the column is what remains once those three are
+nested out by subtraction. The two readings differ by a factor of three at the
+oldest bands, and the column name is the one that misleads: sourcing `hospital`
+directly from a published hospitalisation rate double-counts every escalation
+and every in-hospital death.
 
-`severe` is the residual — symptomatic, not asymptomatic or mild, and never
-hospitalised or dead — not sourced directly by construction, though the
-evidence databank also looks for direct severe-at-home prevalence estimates
-to check the residual against.
+**`mild` is the residual column** — whatever the other seven leave. Nothing
+sources it, and nothing needs to: it is large enough at every age that the
+arithmetic never pushes it negative.
+
+`severe` — symptomatic, not hospitalised, not dead — is the one column no
+source measures. No UK study estimates severe-at-home prevalence; the evidence
+databank records that as searched and settled, not as an open question. It is
+therefore **estimated as equal in size to the [IHR](#ihr)**: a judgement that
+roughly as many people are severely ill at home as are admitted. The equality
+is a chosen magnitude, not an identity — the two groups are disjoint, as all
+eight columns are, and no source says the populations are the same size. It
+borrows IHR's age gradient because a sourced gradient beats an invented one,
+and it is marked as a guess wherever it appears.
+
+**`home_ifr` means death at the person's own residence**, whichever venue that is —
+a private household for the general population, the care home itself for a
+resident. It is not "died outside hospital": with care home residents carried
+as their own rows, that reading would count resident deaths twice. The
+asymmetry Knock et al. found — residents died in place rather than
+transferring — is therefore expressed by the table rather than asserted
+alongside it.
+
+### Asymptomatic
+
+One [Outcome rate](#outcome-rate) column, and the one whose name hides a
+choice: it means **never symptomatic** — an infection that produced no symptom
+of any kind at any point in its course — not "had no symptoms when swabbed".
+
+The engine forces the reading. The `asymptomatic` trajectory
+(`configs/config_2020_covid/disease.yaml:101`) is selected at the moment of
+infection and runs to recovery, and the eight columns partition an infection's
+whole course, so a point-in-time snapshot has nowhere to live in the table.
+
+**The values are 0.467 / 0.321 / 0.197** over 0–18 / 19–59 / 60+, taken whole
+from `sah_pnas_2021` — 350+ studies, index cases removed, at least 7 days of
+symptom follow-up required. Level and gradient come from one table on purpose;
+anchoring the level on UK evidence and borrowing only the gradient was
+considered and rejected, because it would move the adult band by about 0.02
+and cost that internal consistency. The 19 bands map by majority of years:
+`0-4` … `15-19` take the child value, `20-24` … `55-59` the adult, `60-64` …
+`90-120` the elderly. Care home rows take the elderly value — the same source
+measures long-term-care settings at 17.8% against its own 19.7% for 60+ — and
+nothing varies by sex, which that source tests and finds null (p = 0.27).
+
+**The UK evidence sets the adult band and cannot set the rest.** REACT-2's
+5,544 seropositives give 32.2% reporting no symptoms across the first wave
+(`react2_ward_2021`) — 30.0% at 18–34 and 29.1% at 35–64, within 0.03 of
+Sah's 19–59 class, which is why that class is used unscaled. Two UK figures sit
+lower and one sits higher, and the spread is the **instrument** rather than the
+country: `se_england_asymptomatic_2020` gives 19% counting any one of 14
+prospectively logged app symptoms over months, and 27% on the three core
+symptoms REACT-2 asks about. The 19% is the most sensitive instrument in the
+evidence base and the least like what `mild` means here — `mild` gates
+`isolate_when_mild`, which encodes the 12 March advice about a new continuous
+cough or fever, not a logged day of fatigue.
+
+The two ends of the age range are where UK evidence runs out. REACT-2 covers
+**no children**. It also has 65+ *rising* to 48.9%, against Sah's fall to
+19.7%; that rise is most likely survivorship — a postal survey of
+community-dwelling adults misses the 65+ who died, were hospitalised or lived
+in care homes, which is to say the symptomatic ones — so the international fall
+is used and the conflict is recorded rather than averaged away.
+
+The distinction between the two definitions is worth a factor of two, and it is
+measured rather than argued. England's at-swab figures are ~63% (REACT-1, 4,168
+positives) and ~66% (ONS Infection Survey). The same ONS cohort in the same
+weeks gives **55%** once the window widens to the visits either side of the
+positive one, and `sah_pnas_2021` finds **31.8%** of the at-swab silent go on to
+develop symptoms — which converts REACT-1's 63.1% to 43%. A cross-sectional
+swab catches most infections outside their symptomatic days; that is the gap.
+
+What the column moves is **transmission, not deaths**. The three fatal columns
+are sourced independently, so a revision here is absorbed entirely by `mild`,
+and the effective IFR and the eleven [Ignitions](#ignition) do not move.
+Asymptomatic people carry `infectiousness_factor: 0.32` and fall outside every
+symptom policy, so the *level* is degenerate with transmissibility in the way
+the `severe` multiplier is — but the *age structure* is not, because no scalar
+transmissibility can reproduce a change in who transmits.
+
+### IHR
+
+**Infection-hospitalisation rate**: the share of infections that reach a
+hospital bed at all, by any route and to any end. It is what published
+hospitalisation studies report, and it spans four of the eight
+[Outcome rates](#outcome-rate) — `hospital`, `icu`, `hospital_ifr`, `icu_ifr`
+— rather than corresponding to any one of them.
+
+Do not read it off the `hospital` column, which is IHR with the other three
+subtracted out. The gap is wide: at the oldest bands IHR is near 0.30 while
+`hospital` is near 0.20.
+
+Its fatal counterpart is the **IFR**, the share of infections that end in
+death — the sum of the three `_ifr` columns, and the quantity an
+[Ignition](#ignition) is sized from once it is population-weighted. IHR and
+IFR are sourced independently and are not scaled together: a correction
+applied to one is a claim about hospital outcomes, not about both.
+
+### Residence setting
+
+The venue type a person lives in, and the third key of an
+[Outcome rate](#outcome-rate) row alongside age and sex. Two values matter for
+COVID-19: **care home** and everything else, the general population.
+
+The distinction is not cosmetic. Care home residents had roughly three times
+the infection fatality rate of the community 80+ (23.1% against 7.6%) but a
+*lower* hospitalisation rate (19% against 30%), and three quarters of them
+died in the home rather than in hospital. No general-population rate scaled up
+by age reproduces that ordering, so the two settings need separate rows.
+
+In the GB world file the setting is `activities.residence.venue_type`, and
+care homes are genuine residence venues: 12,585 of them holding 328,062
+residents of median age 85 — 11.6% of the 85-94 population and 13.2% of the
+95+. Rows filtered on it are matched first-to-last, so care home rows must
+precede the general rows they would otherwise be shadowed by.
 
 Distinct from the **effective IFR** an [Ignition](#ignition) is sized from —
 that is the sum of the three `_ifr` columns, population-weighted by age and
