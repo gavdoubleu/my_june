@@ -748,6 +748,98 @@ five different quantities, not five estimates of one. Now that the care-home
 population denominator exists, the reconciliation is arithmetic rather than
 guesswork — but it is the rebuild's job, not this databank's.
 
+## B.1.1.7 (Alpha) severity multiplier
+
+New 2026-09-10, for the second-wave mission
+([mission_second_wave_sources.md](../../docs/missions/mission_second_wave_sources.md)).
+Everything above this section is a wild-type **level**; this is a
+second-wave **relative multiplier** on it, folding into ADR 0003's
+time-varying effective IFR as a further phase rather than a new mechanism —
+see
+[ADR 0003](../../docs/adr/0003-seed-infections-are-converted-through-a-time-varying-attack-weighted-ifr.md).
+No table has been extracted to `sources/`: these are hazard/risk ratios read
+straight off each paper's text, not banded data files.
+
+**`nervtag_b117_severity_update_2021`** is the source to start from — the
+government's own 11 Feb 2021 synthesis, presented to SAGE, of eleven
+independent UK analyses of SGTF (the PCR proxy used for B.1.1.7 over this
+window) against non-SGTF. Its conclusion: "it is likely that infection with
+VOC B.1.1.7 is associated with an increased risk of hospitalisation and death
+compared to infection with non-VOC viruses" — stated as *likely*, and it
+notes absolute per-infection risk stays low.
+
+| Study | Outcome | Estimate (95% CI) |
+| --- | --- | --- |
+| LSHTM | death, corrected for misclassification | HR 1.71 (1.48–1.97) |
+| LSHTM | death, uncorrected | HR 1.58 (1.40–1.79) |
+| LSHTM | death, **care home residents** | HR 2.43 (1.72–3.35) |
+| LSHTM | death, **general population** | HR 1.53 (1.35–1.74) |
+| Imperial | CFR ratio, case-control weighting | 1.36 (1.18–1.56) |
+| Imperial | CFR ratio, standardised CFR | 1.29 (1.07–1.54) |
+| Exeter | death | HR 1.7 (1.3–2.2) |
+| PHE matched cohort | death | RR 1.65 (1.21–2.25) |
+| PHE matched cohort | hospitalisation | OR 1.07 (0.86–1.33, ns) |
+| PHS REACT-SCOT | death | HR 1.08 (0.78–1.49, ns) |
+| PHS REACT-SCOT | death or admission | HR 1.40 (1.28–1.53) |
+| PHS EAVE-II | hospitalisation | RR 1.63 (1.48–1.80) |
+| PHS EAVE-II | death | RR 1.37 (1.02–1.84) |
+| HOCI (hospital-onset) | in-hospital death | HR 1.09 (0.86–1.36, ns) |
+| HOCI | ITU admission | HR 1.15 (0.86–1.53, ns) |
+| ICNARC/QRESEARCH | ICU admission | HR 1.44 (1.25–1.67) |
+| ICNARC/QRESEARCH | ICU mortality | HR 0.94 (0.82–1.09, ns) |
+| CO-CIN (in-hospital only) | in-hospital CFR | OR 0.63–0.67 (both ns) |
+
+Three things this settles:
+
+- **The excess risk acts on who becomes severely ill, not on prognosis once
+  hospitalised.** Every community/population-level analysis (LSHTM, Imperial,
+  Exeter, PHE, EAVE-II) finds elevated risk; every in-patient-only analysis
+  (HOCI, ICNARC, CO-CIN) finds none. The note reads this as compatible, not
+  contradictory (para 5) — B.1.1.7 raises the chance of reaching hospital or
+  dying, not the chance of dying given you are already there.
+- **There is a real care-home/general-population split**, statistically
+  significant: LSHTM's interaction term gives 2.43 for care home residents
+  against 1.53 for the general population. If a second-wave multiplier is
+  built, it should carry the same `ch_` asymmetry the wild-type IFR already
+  has (see "Care home (`ch`)" above), not a single flat factor.
+- **The age gradient is roughly flat across adult bands** — both LSHTM and
+  Imperial report the CFR increase as consistent across 1–54/55–69/70–84/85+,
+  with absolute risk not materially raised below 55. That argues for a single
+  multiplicative factor by age (unlike the hospitalisation multiplier below,
+  which is not flat), simplifying a fold into `effective_ifr`.
+
+**`davies_nature_2021`** is the LSHTM analysis at its later, peer-reviewed
+data cut — Nature, 2,245,263 community tests linked to 17,452 deaths within
+28 days over 1 Sep 2020 – 14 Feb 2021, 4,945 with known SGTF status, Cox model
+adjusted for age, sex, ethnicity, deprivation, care home residence, local
+authority and test date. Hazard of death 55% higher (39–72%) unadjusted for
+misclassification, 61% higher (42–82%) corrected — close to, but not
+identical to, the NERVTAG note's 71%/58% read on an earlier cut of the same
+core dataset; the numbers move between data cuts and the note above should be
+treated as the more complete synthesis, not this as a contradiction of it.
+For a 55–69-year-old man the absolute 28-day death risk rises from 0.6% to
+0.9% (0.8–1.0%). Paywalled on nature.com via `idp.nature.com`; read via the
+medRxiv preprint or PMC7872389 instead, per the standing route note above.
+
+**`nyberg_bmj_2021`** (Public Health England, BMJ) is the hospitalisation
+companion, largely the same authorship and evidence base: 839,278
+laboratory-confirmed community cases, 23 Nov 2020 – 31 Jan 2021, matched on
+age, sex, ethnicity, deprivation, specimen week and local authority; 36,233
+hospitalised within 14 days. Stratum-adjusted hospitalisation HR 1.52
+(1.47–1.57) overall, but **not flat by age**: 0.93–1.21 under 20, 1.29 at
+20–29, 1.45–1.65 at 30+. That is a materially different shape from the
+mortality multiplier's near-flat adult gradient above, so a single second-wave
+multiplier applied to both `hospital` and the fatal columns would be wrong —
+the two need separate age profiles if the effective-IFR extension goes that
+far. Full text not yet read past the search-snippet level.
+
+What is not yet done: no source here gives an absolute Alpha-specific IFR or
+IHR level, only a multiplier on the wild-type level already catalogued above.
+Whether ADR 0003's `effective_ifr` wants a third sigmoid phase (importation →
+wave-one → Alpha) or a flat multiplicative factor applied on top of the
+existing two phases is a modelling decision for whoever encodes this, not
+settled here.
+
 ## Provenance of the current table
 
 **`verity_lancet_id_2020`** is catalogued not as a UK source but as the likely

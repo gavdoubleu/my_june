@@ -2997,3 +2997,1083 @@ date,area_type,area_code,area_name,metric,metric_name,value
 2020-12-31,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2655.0
 2020-12-31,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4700.0
 2020-12-31,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3017.0
+2021-01-01,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3074.0
+2021-01-01,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1877.0
+2021-01-01,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1695.0
+2021-01-01,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4114.0
+2021-01-01,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,5639.0
+2021-01-01,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1520.0
+2021-01-01,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,971.0
+2021-01-01,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,6889.0
+2021-01-01,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2922.0
+2021-01-02,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,7078.0
+2021-01-02,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,13941.0
+2021-01-02,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5790.0
+2021-01-02,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3489.0
+2021-01-02,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,3106.0
+2021-01-02,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2791.0
+2021-01-02,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,7402.0
+2021-01-02,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,9747.0
+2021-01-02,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1812.0
+2021-01-03,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,8545.0
+2021-01-03,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,6618.0
+2021-01-03,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2500.0
+2021-01-03,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1721.0
+2021-01-03,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,6713.0
+2021-01-03,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,13397.0
+2021-01-03,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2870.0
+2021-01-03,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4984.0
+2021-01-03,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3065.0
+2021-01-04,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,4392.0
+2021-01-04,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,7369.0
+2021-01-04,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,4283.0
+2021-01-04,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,9547.0
+2021-01-04,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,12814.0
+2021-01-04,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,2337.0
+2021-01-04,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,3576.0
+2021-01-04,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,17652.0
+2021-01-04,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,8450.0
+2021-01-05,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,14895.0
+2021-01-05,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,7991.0
+2021-01-05,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,6069.0
+2021-01-05,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3594.0
+2021-01-05,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,3987.0
+2021-01-05,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,7372.0
+2021-01-05,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2908.0
+2021-01-05,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1775.0
+2021-01-05,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,10614.0
+2021-01-06,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1540.0
+2021-01-06,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,8725.0
+2021-01-06,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,6396.0
+2021-01-06,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2653.0
+2021-01-06,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,6824.0
+2021-01-06,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,13885.0
+2021-01-06,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,3246.0
+2021-01-06,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3284.0
+2021-01-06,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5756.0
+2021-01-07,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3035.0
+2021-01-07,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2928.0
+2021-01-07,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4938.0
+2021-01-07,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2506.0
+2021-01-07,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,5924.0
+2021-01-07,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1525.0
+2021-01-07,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,8120.0
+2021-01-07,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,12354.0
+2021-01-07,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,6344.0
+2021-01-08,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,10770.0
+2021-01-08,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5798.0
+2021-01-08,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2873.0
+2021-01-08,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2759.0
+2021-01-08,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4754.0
+2021-01-08,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,7507.0
+2021-01-08,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2157.0
+2021-01-08,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1183.0
+2021-01-08,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,5332.0
+2021-01-09,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4147.0
+2021-01-09,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1031.0
+2021-01-09,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1891.0
+2021-01-09,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,6011.0
+2021-01-09,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,8960.0
+2021-01-09,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5104.0
+2021-01-09,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2550.0
+2021-01-09,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2389.0
+2021-01-09,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4075.0
+2021-01-10,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3936.0
+2021-01-10,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2224.0
+2021-01-10,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2205.0
+2021-01-10,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1091.0
+2021-01-10,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3816.0
+2021-01-10,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,5506.0
+2021-01-10,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1798.0
+2021-01-10,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,7641.0
+2021-01-10,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5343.0
+2021-01-11,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,11844.0
+2021-01-11,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,7689.0
+2021-01-11,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,6062.0
+2021-01-11,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3634.0
+2021-01-11,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,3782.0
+2021-01-11,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1733.0
+2021-01-11,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,6267.0
+2021-01-11,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,9101.0
+2021-01-11,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2933.0
+2021-01-12,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,5329.0
+2021-01-12,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,7389.0
+2021-01-12,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2590.0
+2021-01-12,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1466.0
+2021-01-12,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,10081.0
+2021-01-12,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,6580.0
+2021-01-12,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3331.0
+2021-01-12,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,3153.0
+2021-01-12,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5629.0
+2021-01-13,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2924.0
+2021-01-13,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5386.0
+2021-01-13,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2892.0
+2021-01-13,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,6902.0
+2021-01-13,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2311.0
+2021-01-13,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1437.0
+2021-01-13,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,5023.0
+2021-01-13,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,9510.0
+2021-01-13,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5549.0
+2021-01-14,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5324.0
+2021-01-14,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,9158.0
+2021-01-14,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5168.0
+2021-01-14,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2839.0
+2021-01-14,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2866.0
+2021-01-14,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4711.0
+2021-01-14,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1274.0
+2021-01-14,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1236.0
+2021-01-14,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,6732.0
+2021-01-15,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1244.0
+2021-01-15,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4566.0
+2021-01-15,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2015.0
+2021-01-15,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,6178.0
+2021-01-15,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,4795.0
+2021-01-15,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,8397.0
+2021-01-15,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5058.0
+2021-01-15,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2495.0
+2021-01-15,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2800.0
+2021-01-16,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1788.0
+2021-01-16,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3684.0
+2021-01-16,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2114.0
+2021-01-16,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1732.0
+2021-01-16,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1042.0
+2021-01-16,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3065.0
+2021-01-16,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4402.0
+2021-01-16,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,6311.0
+2021-01-16,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,4043.0
+2021-01-17,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,5523.0
+2021-01-17,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3897.0
+2021-01-17,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1647.0
+2021-01-17,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3729.0
+2021-01-17,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2147.0
+2021-01-17,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4121.0
+2021-01-17,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3092.0
+2021-01-17,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1675.0
+2021-01-17,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,976.0
+2021-01-18,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,6750.0
+2021-01-18,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1604.0
+2021-01-18,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2596.0
+2021-01-18,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4754.0
+2021-01-18,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,8516.0
+2021-01-18,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5659.0
+2021-01-18,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3331.0
+2021-01-18,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,5452.0
+2021-01-18,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2939.0
+2021-01-19,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4901.0
+2021-01-19,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2538.0
+2021-01-19,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,3281.0
+2021-01-19,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,5756.0
+2021-01-19,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,4104.0
+2021-01-19,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1291.0
+2021-01-19,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2334.0
+2021-01-19,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,7213.0
+2021-01-19,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,5282.0
+2021-01-20,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,6377.0
+2021-01-20,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,4515.0
+2021-01-20,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2135.0
+2021-01-20,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2768.0
+2021-01-20,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,4441.0
+2021-01-20,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2165.0
+2021-01-20,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4915.0
+2021-01-20,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3754.0
+2021-01-20,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1346.0
+2021-01-21,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1875.0
+2021-01-21,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3397.0
+2021-01-21,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4553.0
+2021-01-21,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1139.0
+2021-01-21,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,5944.0
+2021-01-21,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3984.0
+2021-01-21,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2658.0
+2021-01-21,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3749.0
+2021-01-21,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2074.0
+2021-01-22,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3733.0
+2021-01-22,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1759.0
+2021-01-22,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2367.0
+2021-01-22,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3184.0
+2021-01-22,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1700.0
+2021-01-22,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,996.0
+2021-01-22,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4231.0
+2021-01-22,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3791.0
+2021-01-22,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,5740.0
+2021-01-23,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,4259.0
+2021-01-23,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2737.0
+2021-01-23,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2606.0
+2021-01-23,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1795.0
+2021-01-23,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1236.0
+2021-01-23,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1378.0
+2021-01-23,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,3202.0
+2021-01-23,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,755.0
+2021-01-23,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2332.0
+2021-01-24,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1827.0
+2021-01-24,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1355.0
+2021-01-24,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,741.0
+2021-01-24,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2257.0
+2021-01-24,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,3199.0
+2021-01-24,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2770.0
+2021-01-24,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1013.0
+2021-01-24,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1375.0
+2021-01-24,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1253.0
+2021-01-25,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3356.0
+2021-01-25,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2123.0
+2021-01-25,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,2101.0
+2021-01-25,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,4514.0
+2021-01-25,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,3253.0
+2021-01-25,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,2040.0
+2021-01-25,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1207.0
+2021-01-25,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,5104.0
+2021-01-25,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,4055.0
+2021-01-26,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3597.0
+2021-01-26,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,4293.0
+2021-01-26,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3592.0
+2021-01-26,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1614.0
+2021-01-26,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2371.0
+2021-01-26,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2936.0
+2021-01-26,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1098.0
+2021-01-26,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1796.0
+2021-01-26,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,3726.0
+2021-01-27,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1004.0
+2021-01-27,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1857.0
+2021-01-27,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2594.0
+2021-01-27,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,3336.0
+2021-01-27,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,4314.0
+2021-01-27,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3423.0
+2021-01-27,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3217.0
+2021-01-27,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1667.0
+2021-01-27,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2297.0
+2021-01-28,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1453.0
+2021-01-28,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,3195.0
+2021-01-28,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2244.0
+2021-01-28,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2496.0
+2021-01-28,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,972.0
+2021-01-28,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,3185.0
+2021-01-28,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1634.0
+2021-01-28,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3194.0
+2021-01-28,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,3972.0
+2021-01-29,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,3498.0
+2021-01-29,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3010.0
+2021-01-29,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1922.0
+2021-01-29,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1464.0
+2021-01-29,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2856.0
+2021-01-29,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2811.0
+2021-01-29,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,903.0
+2021-01-29,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1529.0
+2021-01-29,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2193.0
+2021-01-30,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1287.0
+2021-01-30,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,781.0
+2021-01-30,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1649.0
+2021-01-30,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,2715.0
+2021-01-30,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2307.0
+2021-01-30,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1514.0
+2021-01-30,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2024.0
+2021-01-30,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2158.0
+2021-01-30,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,974.0
+2021-01-31,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,861.0
+2021-01-31,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1716.0
+2021-01-31,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1412.0
+2021-01-31,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1924.0
+2021-01-31,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,762.0
+2021-01-31,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1544.0
+2021-01-31,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1286.0
+2021-01-31,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2255.0
+2021-01-31,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,2288.0
+2021-02-01,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,3376.0
+2021-02-01,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,3121.0
+2021-02-01,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,2124.0
+2021-02-01,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2795.0
+2021-02-01,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2861.0
+2021-02-01,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1322.0
+2021-02-01,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2211.0
+2021-02-01,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1764.0
+2021-02-01,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,1034.0
+2021-02-02,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,884.0
+2021-02-02,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1057.0
+2021-02-02,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,2019.0
+2021-02-02,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2892.0
+2021-02-02,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,3020.0
+2021-02-02,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2548.0
+2021-02-02,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1897.0
+2021-02-02,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2510.0
+2021-02-02,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1222.0
+2021-02-03,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2376.0
+2021-02-03,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1161.0
+2021-02-03,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2394.0
+2021-02-03,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1814.0
+2021-02-03,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,891.0
+2021-02-03,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1807.0
+2021-02-03,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1860.0
+2021-02-03,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,2779.0
+2021-02-03,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2733.0
+2021-02-04,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2696.0
+2021-02-04,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,2538.0
+2021-02-04,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1727.0
+2021-02-04,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,2159.0
+2021-02-04,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2290.0
+2021-02-04,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1056.0
+2021-02-04,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,851.0
+2021-02-04,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1662.0
+2021-02-04,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1604.0
+2021-02-05,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1419.0
+2021-02-05,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,705.0
+2021-02-05,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1508.0
+2021-02-05,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,2186.0
+2021-02-05,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2193.0
+2021-02-05,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1995.0
+2021-02-05,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1854.0
+2021-02-05,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1489.0
+2021-02-05,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,970.0
+2021-02-06,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,649.0
+2021-02-06,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1163.0
+2021-02-06,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1583.0
+2021-02-06,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1236.0
+2021-02-06,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1091.0
+2021-02-06,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,594.0
+2021-02-06,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1150.0
+2021-02-06,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1831.0
+2021-02-06,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1591.0
+2021-02-07,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1383.0
+2021-02-07,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1767.0
+2021-02-07,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,729.0
+2021-02-07,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1137.0
+2021-02-07,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1401.0
+2021-02-07,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1238.0
+2021-02-07,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,972.0
+2021-02-07,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1174.0
+2021-02-07,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,603.0
+2021-02-08,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1430.0
+2021-02-08,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,783.0
+2021-02-08,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1269.0
+2021-02-08,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2459.0
+2021-02-08,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1860.0
+2021-02-08,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1709.0
+2021-02-08,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1691.0
+2021-02-08,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,2050.0
+2021-02-08,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,1031.0
+2021-02-09,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,777.0
+2021-02-09,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1515.0
+2021-02-09,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1414.0
+2021-02-09,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1757.0
+2021-02-09,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1193.0
+2021-02-09,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,704.0
+2021-02-09,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1371.0
+2021-02-09,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2157.0
+2021-02-09,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1704.0
+2021-02-10,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1575.0
+2021-02-10,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1947.0
+2021-02-10,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1337.0
+2021-02-10,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,870.0
+2021-02-10,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1708.0
+2021-02-10,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1435.0
+2021-02-10,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1284.0
+2021-02-10,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,715.0
+2021-02-10,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1296.0
+2021-02-11,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,681.0
+2021-02-11,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1271.0
+2021-02-11,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1097.0
+2021-02-11,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1485.0
+2021-02-11,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1994.0
+2021-02-11,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1569.0
+2021-02-11,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1295.0
+2021-02-11,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,766.0
+2021-02-11,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1403.0
+2021-02-12,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1543.0
+2021-02-12,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,748.0
+2021-02-12,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1293.0
+2021-02-12,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1326.0
+2021-02-12,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1232.0
+2021-02-12,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,583.0
+2021-02-12,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1021.0
+2021-02-12,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1315.0
+2021-02-12,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1843.0
+2021-02-13,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,897.0
+2021-02-13,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1327.0
+2021-02-13,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,494.0
+2021-02-13,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,942.0
+2021-02-13,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1129.0
+2021-02-13,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,944.0
+2021-02-13,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,956.0
+2021-02-13,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,778.0
+2021-02-13,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,510.0
+2021-02-14,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,697.0
+2021-02-14,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,490.0
+2021-02-14,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,998.0
+2021-02-14,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,915.0
+2021-02-14,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1375.0
+2021-02-14,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,937.0
+2021-02-14,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,833.0
+2021-02-14,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,457.0
+2021-02-14,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1039.0
+2021-02-15,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1746.0
+2021-02-15,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1387.0
+2021-02-15,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1843.0
+2021-02-15,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,735.0
+2021-02-15,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1446.0
+2021-02-15,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1178.0
+2021-02-15,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,746.0
+2021-02-15,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,2357.0
+2021-02-15,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1427.0
+2021-02-16,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1230.0
+2021-02-16,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1954.0
+2021-02-16,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,611.0
+2021-02-16,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1211.0
+2021-02-16,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1674.0
+2021-02-16,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1342.0
+2021-02-16,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,733.0
+2021-02-16,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,1027.0
+2021-02-16,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1405.0
+2021-02-17,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,904.0
+2021-02-17,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1358.0
+2021-02-17,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,608.0
+2021-02-17,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1129.0
+2021-02-17,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1740.0
+2021-02-17,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1339.0
+2021-02-17,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1489.0
+2021-02-17,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1128.0
+2021-02-17,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,631.0
+2021-02-18,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,667.0
+2021-02-18,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1135.0
+2021-02-18,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1250.0
+2021-02-18,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1458.0
+2021-02-18,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1371.0
+2021-02-18,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,597.0
+2021-02-18,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,943.0
+2021-02-18,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1671.0
+2021-02-18,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1144.0
+2021-02-19,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1521.0
+2021-02-19,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1060.0
+2021-02-19,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,577.0
+2021-02-19,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1035.0
+2021-02-19,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1155.0
+2021-02-19,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1329.0
+2021-02-19,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,759.0
+2021-02-19,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,471.0
+2021-02-19,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1259.0
+2021-02-20,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,677.0
+2021-02-20,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,356.0
+2021-02-20,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,989.0
+2021-02-20,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,823.0
+2021-02-20,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1239.0
+2021-02-20,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,827.0
+2021-02-20,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,977.0
+2021-02-20,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,413.0
+2021-02-20,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,825.0
+2021-02-21,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,776.0
+2021-02-21,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,337.0
+2021-02-21,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,974.0
+2021-02-21,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,905.0
+2021-02-21,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,968.0
+2021-02-21,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,604.0
+2021-02-21,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,417.0
+2021-02-21,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1249.0
+2021-02-21,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,763.0
+2021-02-22,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,1046.0
+2021-02-22,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1851.0
+2021-02-22,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,1093.0
+2021-02-22,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1415.0
+2021-02-22,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,573.0
+2021-02-22,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1525.0
+2021-02-22,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,566.0
+2021-02-22,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,885.0
+2021-02-22,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1269.0
+2021-02-23,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1149.0
+2021-02-23,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,402.0
+2021-02-23,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,887.0
+2021-02-23,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1388.0
+2021-02-23,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,957.0
+2021-02-23,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1206.0
+2021-02-23,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,436.0
+2021-02-23,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1198.0
+2021-02-23,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,853.0
+2021-02-24,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,1016.0
+2021-02-24,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,1065.0
+2021-02-24,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,810.0
+2021-02-24,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,400.0
+2021-02-24,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1095.0
+2021-02-24,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,637.0
+2021-02-24,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,444.0
+2021-02-24,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1323.0
+2021-02-24,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,763.0
+2021-02-25,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,665.0
+2021-02-25,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1303.0
+2021-02-25,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,918.0
+2021-02-25,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,358.0
+2021-02-25,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,758.0
+2021-02-25,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,838.0
+2021-02-25,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,971.0
+2021-02-25,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,604.0
+2021-02-25,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,468.0
+2021-02-26,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,876.0
+2021-02-26,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,530.0
+2021-02-26,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,380.0
+2021-02-26,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,642.0
+2021-02-26,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,969.0
+2021-02-26,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,795.0
+2021-02-26,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,614.0
+2021-02-26,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,702.0
+2021-02-26,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,325.0
+2021-02-27,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,455.0
+2021-02-27,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,534.0
+2021-02-27,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,210.0
+2021-02-27,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,539.0
+2021-02-27,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,347.0
+2021-02-27,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,637.0
+2021-02-27,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,290.0
+2021-02-27,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,675.0
+2021-02-27,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,528.0
+2021-02-28,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,499.0
+2021-02-28,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,658.0
+2021-02-28,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,501.0
+2021-02-28,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,540.0
+2021-02-28,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,453.0
+2021-02-28,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,219.0
+2021-02-28,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,261.0
+2021-02-28,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,598.0
+2021-02-28,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,360.0
+2021-03-01,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1008.0
+2021-03-01,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,536.0
+2021-03-01,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,407.0
+2021-03-01,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,576.0
+2021-03-01,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1037.0
+2021-03-01,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,873.0
+2021-03-01,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,370.0
+2021-03-01,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,795.0
+2021-03-01,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,566.0
+2021-03-02,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,834.0
+2021-03-02,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,593.0
+2021-03-02,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,702.0
+2021-03-02,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,293.0
+2021-03-02,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,333.0
+2021-03-02,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,956.0
+2021-03-02,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,560.0
+2021-03-02,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,940.0
+2021-03-02,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,678.0
+2021-03-03,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,840.0
+2021-03-03,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,596.0
+2021-03-03,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,538.0
+2021-03-03,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,644.0
+2021-03-03,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,659.0
+2021-03-03,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,280.0
+2021-03-03,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,895.0
+2021-03-03,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,349.0
+2021-03-03,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,475.0
+2021-03-04,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,450.0
+2021-03-04,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,793.0
+2021-03-04,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,308.0
+2021-03-04,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,534.0
+2021-03-04,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,873.0
+2021-03-04,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,650.0
+2021-03-04,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,612.0
+2021-03-04,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,466.0
+2021-03-04,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,285.0
+2021-03-05,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,466.0
+2021-03-05,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,247.0
+2021-03-05,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,633.0
+2021-03-05,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,582.0
+2021-03-05,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,799.0
+2021-03-05,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,402.0
+2021-03-05,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,285.0
+2021-03-05,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,515.0
+2021-03-05,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,761.0
+2021-03-06,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,632.0
+2021-03-06,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,416.0
+2021-03-06,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,450.0
+2021-03-06,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,452.0
+2021-03-06,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,210.0
+2021-03-06,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,416.0
+2021-03-06,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,681.0
+2021-03-06,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,249.0
+2021-03-06,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,287.0
+2021-03-07,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,575.0
+2021-03-07,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,220.0
+2021-03-07,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,298.0
+2021-03-07,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,425.0
+2021-03-07,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,616.0
+2021-03-07,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,372.0
+2021-03-07,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,215.0
+2021-03-07,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,470.0
+2021-03-07,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,462.0
+2021-03-08,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,738.0
+2021-03-08,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,700.0
+2021-03-08,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,583.0
+2021-03-08,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,306.0
+2021-03-08,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,347.0
+2021-03-08,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,505.0
+2021-03-08,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1012.0
+2021-03-08,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,581.0
+2021-03-08,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,1004.0
+2021-03-09,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,616.0
+2021-03-09,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,942.0
+2021-03-09,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,548.0
+2021-03-09,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,609.0
+2021-03-09,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,302.0
+2021-03-09,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,630.0
+2021-03-09,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,381.0
+2021-03-09,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,416.0
+2021-03-09,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1003.0
+2021-03-10,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,422.0
+2021-03-10,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,331.0
+2021-03-10,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,969.0
+2021-03-10,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,545.0
+2021-03-10,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,893.0
+2021-03-10,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,520.0
+2021-03-10,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,657.0
+2021-03-10,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,256.0
+2021-03-10,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,595.0
+2021-03-11,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,563.0
+2021-03-11,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,579.0
+2021-03-11,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,251.0
+2021-03-11,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,504.0
+2021-03-11,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,419.0
+2021-03-11,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,926.0
+2021-03-11,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,311.0
+2021-03-11,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,472.0
+2021-03-11,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,782.0
+2021-03-12,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,528.0
+2021-03-12,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,773.0
+2021-03-12,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,271.0
+2021-03-12,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,579.0
+2021-03-12,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,539.0
+2021-03-12,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,463.0
+2021-03-12,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,886.0
+2021-03-12,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,399.0
+2021-03-12,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,296.0
+2021-03-13,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,687.0
+2021-03-13,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,311.0
+2021-03-13,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,269.0
+2021-03-13,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,619.0
+2021-03-13,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,383.0
+2021-03-13,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,348.0
+2021-03-13,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,135.0
+2021-03-13,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,401.0
+2021-03-13,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,416.0
+2021-03-14,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,373.0
+2021-03-14,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,482.0
+2021-03-14,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,203.0
+2021-03-14,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,392.0
+2021-03-14,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,689.0
+2021-03-14,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,212.0
+2021-03-14,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,322.0
+2021-03-14,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,372.0
+2021-03-14,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,647.0
+2021-03-15,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,617.0
+2021-03-15,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,904.0
+2021-03-15,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,573.0
+2021-03-15,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,619.0
+2021-03-15,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,752.0
+2021-03-15,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,279.0
+2021-03-15,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,482.0
+2021-03-15,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1043.0
+2021-03-15,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,327.0
+2021-03-16,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,378.0
+2021-03-16,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,310.0
+2021-03-16,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,939.0
+2021-03-16,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,522.0
+2021-03-16,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,815.0
+2021-03-16,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,613.0
+2021-03-16,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,637.0
+2021-03-16,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,211.0
+2021-03-16,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,458.0
+2021-03-17,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,592.0
+2021-03-17,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,482.0
+2021-03-17,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,635.0
+2021-03-17,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,248.0
+2021-03-17,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,315.0
+2021-03-17,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,959.0
+2021-03-17,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,467.0
+2021-03-17,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,823.0
+2021-03-17,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,477.0
+2021-03-18,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,762.0
+2021-03-18,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,485.0
+2021-03-18,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,270.0
+2021-03-18,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,596.0
+2021-03-18,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,451.0
+2021-03-18,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,515.0
+2021-03-18,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,271.0
+2021-03-18,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,378.0
+2021-03-18,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,908.0
+2021-03-19,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,373.0
+2021-03-19,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,256.0
+2021-03-19,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,912.0
+2021-03-19,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,652.0
+2021-03-19,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,452.0
+2021-03-19,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,423.0
+2021-03-19,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,503.0
+2021-03-19,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,225.0
+2021-03-19,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,494.0
+2021-03-20,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,158.0
+2021-03-20,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,421.0
+2021-03-20,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,339.0
+2021-03-20,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,417.0
+2021-03-20,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,219.0
+2021-03-20,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,716.0
+2021-03-20,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,259.0
+2021-03-20,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,568.0
+2021-03-20,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,387.0
+2021-03-21,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,479.0
+2021-03-21,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,786.0
+2021-03-21,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,588.0
+2021-03-21,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,510.0
+2021-03-21,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,481.0
+2021-03-21,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,211.0
+2021-03-21,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,450.0
+2021-03-21,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,841.0
+2021-03-21,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,299.0
+2021-03-22,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,335.0
+2021-03-22,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1139.0
+2021-03-22,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,553.0
+2021-03-22,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,826.0
+2021-03-22,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,659.0
+2021-03-22,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,564.0
+2021-03-22,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,309.0
+2021-03-22,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,500.0
+2021-03-22,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,470.0
+2021-03-23,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,543.0
+2021-03-23,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,220.0
+2021-03-23,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,565.0
+2021-03-23,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,329.0
+2021-03-23,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,440.0
+2021-03-23,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,167.0
+2021-03-23,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1002.0
+2021-03-23,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,745.0
+2021-03-23,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,489.0
+2021-03-24,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,636.0
+2021-03-24,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,746.0
+2021-03-24,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,487.0
+2021-03-24,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,325.0
+2021-03-24,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,638.0
+2021-03-24,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,621.0
+2021-03-24,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,624.0
+2021-03-24,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,1032.0
+2021-03-24,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,160.0
+2021-03-25,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,927.0
+2021-03-25,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,236.0
+2021-03-25,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,471.0
+2021-03-25,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,752.0
+2021-03-25,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,399.0
+2021-03-25,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,246.0
+2021-03-25,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,484.0
+2021-03-25,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,555.0
+2021-03-25,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,540.0
+2021-03-26,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,207.0
+2021-03-26,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,374.0
+2021-03-26,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,311.0
+2021-03-26,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,424.0
+2021-03-26,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,420.0
+2021-03-26,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,205.0
+2021-03-26,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,767.0
+2021-03-26,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,588.0
+2021-03-26,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,457.0
+2021-03-27,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,492.0
+2021-03-27,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,322.0
+2021-03-27,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,327.0
+2021-03-27,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,259.0
+2021-03-27,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,135.0
+2021-03-27,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,343.0
+2021-03-27,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,381.0
+2021-03-27,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,633.0
+2021-03-27,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,216.0
+2021-03-28,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,847.0
+2021-03-28,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,274.0
+2021-03-28,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,530.0
+2021-03-28,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,705.0
+2021-03-28,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,471.0
+2021-03-28,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,498.0
+2021-03-28,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,249.0
+2021-03-28,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,354.0
+2021-03-28,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,533.0
+2021-03-29,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,394.0
+2021-03-29,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,199.0
+2021-03-29,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,387.0
+2021-03-29,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,358.0
+2021-03-29,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,257.0
+2021-03-29,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,232.0
+2021-03-29,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,628.0
+2021-03-29,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,503.0
+2021-03-29,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,428.0
+2021-03-30,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,384.0
+2021-03-30,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,476.0
+2021-03-30,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,224.0
+2021-03-30,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,351.0
+2021-03-30,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,387.0
+2021-03-30,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,310.0
+2021-03-30,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,135.0
+2021-03-30,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,186.0
+2021-03-30,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,656.0
+2021-03-31,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,672.0
+2021-03-31,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,231.0
+2021-03-31,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,488.0
+2021-03-31,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,322.0
+2021-03-31,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,275.0
+2021-03-31,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,414.0
+2021-03-31,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,384.0
+2021-03-31,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,158.0
+2021-03-31,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,360.0
+2021-04-01,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,335.0
+2021-04-01,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,352.0
+2021-04-01,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,138.0
+2021-04-01,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,293.0
+2021-04-01,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,304.0
+2021-04-01,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,602.0
+2021-04-01,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,164.0
+2021-04-01,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,370.0
+2021-04-01,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,461.0
+2021-04-02,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,341.0
+2021-04-02,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,271.0
+2021-04-02,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,230.0
+2021-04-02,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,210.0
+2021-04-02,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,276.0
+2021-04-02,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,223.0
+2021-04-02,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,83.0
+2021-04-02,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,102.0
+2021-04-02,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,481.0
+2021-04-03,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,106.0
+2021-04-03,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,472.0
+2021-04-03,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,296.0
+2021-04-03,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,252.0
+2021-04-03,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,214.0
+2021-04-03,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,270.0
+2021-04-03,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,209.0
+2021-04-03,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,176.0
+2021-04-03,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,99.0
+2021-04-04,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,227.0
+2021-04-04,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,207.0
+2021-04-04,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,223.0
+2021-04-04,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,101.0
+2021-04-04,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,160.0
+2021-04-04,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,461.0
+2021-04-04,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,104.0
+2021-04-04,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,221.0
+2021-04-04,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,319.0
+2021-04-05,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,374.0
+2021-04-05,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,262.0
+2021-04-05,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,205.0
+2021-04-05,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,244.0
+2021-04-05,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,172.0
+2021-04-05,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,232.0
+2021-04-05,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,143.0
+2021-04-05,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,528.0
+2021-04-05,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,133.0
+2021-04-06,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,144.0
+2021-04-06,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,521.0
+2021-04-06,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,359.0
+2021-04-06,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,392.0
+2021-04-06,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,276.0
+2021-04-06,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,246.0
+2021-04-06,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,111.0
+2021-04-06,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,336.0
+2021-04-06,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,324.0
+2021-04-07,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,299.0
+2021-04-07,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,220.0
+2021-04-07,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,140.0
+2021-04-07,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,325.0
+2021-04-07,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,266.0
+2021-04-07,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,581.0
+2021-04-07,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,126.0
+2021-04-07,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,386.0
+2021-04-07,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,372.0
+2021-04-08,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,330.0
+2021-04-08,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,385.0
+2021-04-08,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,126.0
+2021-04-08,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,262.0
+2021-04-08,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,232.0
+2021-04-08,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,312.0
+2021-04-08,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,313.0
+2021-04-08,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,107.0
+2021-04-08,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,535.0
+2021-04-09,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,98.0
+2021-04-09,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,494.0
+2021-04-09,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,340.0
+2021-04-09,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,376.0
+2021-04-09,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,253.0
+2021-04-09,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,116.0
+2021-04-09,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,266.0
+2021-04-09,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,267.0
+2021-04-09,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,230.0
+2021-04-10,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,198.0
+2021-04-10,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,86.0
+2021-04-10,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,228.0
+2021-04-10,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,181.0
+2021-04-10,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,183.0
+2021-04-10,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,82.0
+2021-04-10,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,449.0
+2021-04-10,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,293.0
+2021-04-10,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,271.0
+2021-04-11,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,287.0
+2021-04-11,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,312.0
+2021-04-11,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,205.0
+2021-04-11,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,91.0
+2021-04-11,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,177.0
+2021-04-11,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,210.0
+2021-04-11,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,198.0
+2021-04-11,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,114.0
+2021-04-11,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,397.0
+2021-04-12,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,488.0
+2021-04-12,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,92.0
+2021-04-12,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,353.0
+2021-04-12,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,331.0
+2021-04-12,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,253.0
+2021-04-12,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,244.0
+2021-04-12,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,229.0
+2021-04-12,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,244.0
+2021-04-12,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,124.0
+2021-04-13,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,223.0
+2021-04-13,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,125.0
+2021-04-13,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,153.0
+2021-04-13,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,237.0
+2021-04-13,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,226.0
+2021-04-13,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,66.0
+2021-04-13,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,390.0
+2021-04-13,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,294.0
+2021-04-13,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,303.0
+2021-04-14,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,303.0
+2021-04-14,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,295.0
+2021-04-14,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,199.0
+2021-04-14,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,244.0
+2021-04-14,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,88.0
+2021-04-14,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,223.0
+2021-04-14,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,206.0
+2021-04-14,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,98.0
+2021-04-14,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,365.0
+2021-04-15,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,79.0
+2021-04-15,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,361.0
+2021-04-15,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,321.0
+2021-04-15,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,280.0
+2021-04-15,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,170.0
+2021-04-15,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,200.0
+2021-04-15,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,120.0
+2021-04-15,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,194.0
+2021-04-15,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,209.0
+2021-04-16,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,188.0
+2021-04-16,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,105.0
+2021-04-16,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,170.0
+2021-04-16,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,214.0
+2021-04-16,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,182.0
+2021-04-16,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,394.0
+2021-04-16,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,95.0
+2021-04-16,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,235.0
+2021-04-16,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,332.0
+2021-04-17,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,177.0
+2021-04-17,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,231.0
+2021-04-17,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,124.0
+2021-04-17,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,169.0
+2021-04-17,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,73.0
+2021-04-17,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,123.0
+2021-04-17,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,160.0
+2021-04-17,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,65.0
+2021-04-17,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,241.0
+2021-04-18,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,343.0
+2021-04-18,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,95.0
+2021-04-18,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,295.0
+2021-04-18,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,395.0
+2021-04-18,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,211.0
+2021-04-18,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,295.0
+2021-04-18,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,153.0
+2021-04-18,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,221.0
+2021-04-18,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,245.0
+2021-04-19,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,222.0
+2021-04-19,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,268.0
+2021-04-19,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,138.0
+2021-04-19,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,205.0
+2021-04-19,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,199.0
+2021-04-19,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,419.0
+2021-04-19,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,103.0
+2021-04-19,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,395.0
+2021-04-19,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,279.0
+2021-04-20,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,377.0
+2021-04-20,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,269.0
+2021-04-20,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,119.0
+2021-04-20,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,224.0
+2021-04-20,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,207.0
+2021-04-20,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,194.0
+2021-04-20,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,195.0
+2021-04-20,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,84.0
+2021-04-20,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,413.0
+2021-04-21,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,397.0
+2021-04-21,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,111.0
+2021-04-21,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,279.0
+2021-04-21,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,389.0
+2021-04-21,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,244.0
+2021-04-21,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,207.0
+2021-04-21,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,291.0
+2021-04-21,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,206.0
+2021-04-21,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,138.0
+2021-04-22,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,188.0
+2021-04-22,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,175.0
+2021-04-22,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,254.0
+2021-04-22,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,213.0
+2021-04-22,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,137.0
+2021-04-22,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,399.0
+2021-04-22,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,61.0
+2021-04-22,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,258.0
+2021-04-22,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,327.0
+2021-04-23,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,239.0
+2021-04-23,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,250.0
+2021-04-23,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,214.0
+2021-04-23,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,145.0
+2021-04-23,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,101.0
+2021-04-23,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,172.0
+2021-04-23,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,156.0
+2021-04-23,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,78.0
+2021-04-23,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,316.0
+2021-04-24,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,247.0
+2021-04-24,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,59.0
+2021-04-24,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,247.0
+2021-04-24,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,163.0
+2021-04-24,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,55.0
+2021-04-24,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,117.0
+2021-04-24,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,143.0
+2021-04-24,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,128.0
+2021-04-24,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,118.0
+2021-04-25,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,123.0
+2021-04-25,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,181.0
+2021-04-25,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,201.0
+2021-04-25,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,160.0
+2021-04-25,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,240.0
+2021-04-25,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,91.0
+2021-04-25,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,309.0
+2021-04-25,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,281.0
+2021-04-25,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,290.0
+2021-04-26,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,325.0
+2021-04-26,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,357.0
+2021-04-26,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,266.0
+2021-04-26,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,185.0
+2021-04-26,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,231.0
+2021-04-26,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,126.0
+2021-04-26,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,219.0
+2021-04-26,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,417.0
+2021-04-26,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,112.0
+2021-04-27,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,107.0
+2021-04-27,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,321.0
+2021-04-27,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,286.0
+2021-04-27,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,282.0
+2021-04-27,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,155.0
+2021-04-27,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,156.0
+2021-04-27,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,103.0
+2021-04-27,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,211.0
+2021-04-27,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,165.0
+2021-04-28,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,189.0
+2021-04-28,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,137.0
+2021-04-28,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,204.0
+2021-04-28,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,269.0
+2021-04-28,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,159.0
+2021-04-28,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,439.0
+2021-04-28,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,85.0
+2021-04-28,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,338.0
+2021-04-28,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,307.0
+2021-04-29,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,310.0
+2021-04-29,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,216.0
+2021-04-29,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,108.0
+2021-04-29,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,171.0
+2021-04-29,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,176.0
+2021-04-29,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,186.0
+2021-04-29,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,198.0
+2021-04-29,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,395.0
+2021-04-29,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,77.0
+2021-04-30,region,E12000001,North East,newCasesBySpecimenDate,New cases by specimen date,71.0
+2021-04-30,region,E12000003,Yorkshire and The Humber,newCasesBySpecimenDate,New cases by specimen date,314.0
+2021-04-30,region,E12000007,London,newCasesBySpecimenDate,New cases by specimen date,240.0
+2021-04-30,region,E12000002,North West,newCasesBySpecimenDate,New cases by specimen date,242.0
+2021-04-30,region,E12000009,South West,newCasesBySpecimenDate,New cases by specimen date,72.0
+2021-04-30,region,E12000004,East Midlands,newCasesBySpecimenDate,New cases by specimen date,110.0
+2021-04-30,region,E12000005,West Midlands,newCasesBySpecimenDate,New cases by specimen date,167.0
+2021-04-30,region,E12000006,East of England,newCasesBySpecimenDate,New cases by specimen date,128.0
+2021-04-30,region,E12000008,South East,newCasesBySpecimenDate,New cases by specimen date,154.0

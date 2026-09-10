@@ -112,7 +112,8 @@ def sheet_to_frame(workbook_path, sheet_name, header_row):
 def fetch_ukhsa_series(cache_dir):
     """The UKHSA archive of the retired coronavirus dashboard.
 
-    Three metrics matter here, all restricted to 2020:
+    Four metrics matter here, all trimmed to the two waves' combined window,
+    2020-01-01 to 2021-04-30 ([[mission_second_wave_sources]] category 6):
 
       newDailyNsoDeathsByDeathDate  death-certificate deaths by date of death,
                                     published for the four nations and for the
@@ -120,7 +121,13 @@ def fetch_ukhsa_series(cache_dir):
                                     NRS involving-COVID series redistributed by
                                     UKHSA, at daily resolution and regional
                                     geography at once.
-      newCasesBySpecimenDate        English regional cases by specimen date.
+      region_newCasesBySpecimenDate English regional cases by specimen date.
+      nation_newCasesBySpecimenDate Cases by specimen date for all four
+                                    nations — the second-wave extension found
+                                    this exists (the retired dashboard's
+                                    replacement API does not carry it), which
+                                    closes the "no Welsh or Scottish case
+                                    series" gap the first-wave build left open.
 
     newDeaths28DaysByDeathDateAgeDemographics is *not* extracted: every value in
     the archived file is blank, for regions and nations alike.
@@ -128,19 +135,21 @@ def fetch_ukhsa_series(cache_dir):
     for label, url, members in [
         ("cases", UKHSA_CASES_ZIP, {
             "Cases/region_newCasesBySpecimenDate.csv":
-                "ukhsa_archive_region_newCasesBySpecimenDate_2020.csv"}),
+                "ukhsa_archive_region_newCasesBySpecimenDate.csv",
+            "Cases/nation_newCasesBySpecimenDate.csv":
+                "ukhsa_archive_nation_newCasesBySpecimenDate.csv"}),
         ("deaths", UKHSA_DEATHS_ZIP, {
             "Deaths/region_newDailyNsoDeathsByDeathDate.csv":
-                "ukhsa_archive_region_newDailyNsoDeathsByDeathDate_2020.csv",
+                "ukhsa_archive_region_newDailyNsoDeathsByDeathDate.csv",
             "Deaths/nation_newDailyNsoDeathsByDeathDate.csv":
-                "ukhsa_archive_nation_newDailyNsoDeathsByDeathDate_2020.csv"}),
+                "ukhsa_archive_nation_newDailyNsoDeathsByDeathDate.csv"}),
     ]:
         archive = download(url, cache_dir / f"ukhsa_{label}.zip")
         with zipfile.ZipFile(archive) as bundle:
             for member, out_name in members.items():
                 with bundle.open(member) as handle:
                     frame = pd.read_csv(handle)
-                frame = frame[frame["date"].str.startswith("2020")]
+                frame = frame[(frame["date"] >= "2020-01-01") & (frame["date"] <= "2021-04-30")]
                 frame.to_csv(SOURCES_DIR / out_name, index=False)
                 print(f"  wrote {out_name} ({len(frame)} rows)")
 
@@ -342,11 +351,12 @@ def numeric(series):
 
 
 def build_daily_deaths():
-    """The primary series: eleven XLGUs, daily, by occurrence, involving COVID-19."""
+    """The primary series: eleven XLGUs, daily, by occurrence, involving COVID-19,
+    2020-01-01 to 2021-04-30."""
     regions = pd.read_csv(
-        SOURCES_DIR / "ukhsa_archive_region_newDailyNsoDeathsByDeathDate_2020.csv")
+        SOURCES_DIR / "ukhsa_archive_region_newDailyNsoDeathsByDeathDate.csv")
     nations = pd.read_csv(
-        SOURCES_DIR / "ukhsa_archive_nation_newDailyNsoDeathsByDeathDate_2020.csv")
+        SOURCES_DIR / "ukhsa_archive_nation_newDailyNsoDeathsByDeathDate.csv")
     # England is the sum of the nine regions already present; Wales and Scotland
     # are XLGUs in their own right, and Northern Ireland is not in the GB world.
     nations = nations[nations["area_name"].isin(["Wales", "Scotland"])]
@@ -536,24 +546,46 @@ def build_deaths_by_xlgu_age():
     return frame.sort_values(["source_id", "xlgu", "period_start", "sex", "age_band"])
 
 
-def build_cases_by_xlgu():
-    """Nine English regions by specimen date. No Welsh or Scottish equivalent is
-    published at this geography, and neither is an English region anyway."""
-    frame = pd.read_csv(
-        SOURCES_DIR / "ukhsa_archive_region_newCasesBySpecimenDate_2020.csv")
+def build_regional_cases():
+    """Nine English regions by specimen date."""
+    frame = pd.read_csv(SOURCES_DIR / "ukhsa_archive_region_newCasesBySpecimenDate.csv")
     frame["xlgu"] = frame["area_name"].map(to_xlgu)
     frame = frame.dropna(subset=["xlgu"])
     frame["cases"] = numeric(frame["value"])
     frame = frame.dropna(subset=["cases"])
 
-    out = pd.DataFrame({
+    return pd.DataFrame({
         "xlgu": frame["xlgu"],
         "specimen_date": frame["date"],
         "cases": frame["cases"].astype(int),
         "date_basis": "specimen",
         "source_id": "ukhsa_archive_cases_specimen",
     })
-    return out.sort_values(["xlgu", "specimen_date"])
+
+
+def build_nation_cases():
+    """Wales and Scotland by specimen date, from the national cut of the same
+    metric. Closes the "no Welsh or Scottish case series" gap the first-wave
+    build left open; England is dropped here since the regional file already
+    sums to it and double-summing would double count."""
+    frame = pd.read_csv(SOURCES_DIR / "ukhsa_archive_nation_newCasesBySpecimenDate.csv")
+    frame = frame[frame["area_name"].isin(["Wales", "Scotland"])].copy()
+    frame["xlgu"] = frame["area_name"].map(to_xlgu)
+    frame["cases"] = numeric(frame["value"])
+    frame = frame.dropna(subset=["cases"])
+
+    return pd.DataFrame({
+        "xlgu": frame["xlgu"],
+        "specimen_date": frame["date"],
+        "cases": frame["cases"].astype(int),
+        "date_basis": "specimen",
+        "source_id": "ukhsa_archive_cases_specimen_nation",
+    })
+
+
+def build_cases_by_xlgu():
+    frame = pd.concat([build_regional_cases(), build_nation_cases()], ignore_index=True)
+    return frame.sort_values(["xlgu", "specimen_date"])
 
 
 def check(deaths, ages, cases):

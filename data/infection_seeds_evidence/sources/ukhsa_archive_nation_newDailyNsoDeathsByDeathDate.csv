@@ -1212,3 +1212,483 @@ date,area_type,area_code,area_name,metric,metric_name,value
 2020-12-31,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,701.0
 2020-12-31,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
 2020-12-31,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-01-01,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-01-01,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-01-01,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,689.0
+2021-01-01,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-02,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,49.0
+2021-01-02,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-01-02,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,726.0
+2021-01-02,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-01-03,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-01-03,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-01-03,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-03,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,684.0
+2021-01-04,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,790.0
+2021-01-04,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,41.0
+2021-01-04,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-01-04,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-01-05,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-01-05,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-05,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,856.0
+2021-01-05,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-01-06,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,882.0
+2021-01-06,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-06,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-01-06,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-01-07,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-01-07,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,918.0
+2021-01-07,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-07,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-01-08,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,66.0
+2021-01-08,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-01-08,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,922.0
+2021-01-08,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-01-09,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-01-09,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,976.0
+2021-01-09,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-09,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-10,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-01-10,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-10,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1030.0
+2021-01-10,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-01-11,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-01-11,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-01-11,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-11,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1076.0
+2021-01-12,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-12,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1173.0
+2021-01-12,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-01-12,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-01-13,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-01-13,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1161.0
+2021-01-13,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-01-13,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-01-14,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-14,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1167.0
+2021-01-14,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,76.0
+2021-01-14,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-01-15,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-01-15,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-15,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1162.0
+2021-01-15,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,67.0
+2021-01-16,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,77.0
+2021-01-16,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1241.0
+2021-01-16,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,74.0
+2021-01-16,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-01-17,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-01-17,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,46.0
+2021-01-17,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-01-17,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1229.0
+2021-01-18,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1242.0
+2021-01-18,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,61.0
+2021-01-18,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,72.0
+2021-01-18,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-01-19,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-01-19,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,77.0
+2021-01-19,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-19,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1328.0
+2021-01-20,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1237.0
+2021-01-20,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-01-20,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-20,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-01-21,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-01-21,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,67.0
+2021-01-21,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-01-21,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1204.0
+2021-01-22,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,77.0
+2021-01-22,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1189.0
+2021-01-22,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-01-22,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-01-23,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-01-23,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-23,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1148.0
+2021-01-23,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-24,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-01-24,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1086.0
+2021-01-24,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,74.0
+2021-01-24,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-01-25,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-01-25,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1150.0
+2021-01-25,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-01-25,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-01-26,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-26,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1046.0
+2021-01-26,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-01-26,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-01-27,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-01-27,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-27,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1108.0
+2021-01-27,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-01-28,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1110.0
+2021-01-28,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-01-28,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-01-28,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-01-29,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-01-29,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-01-29,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1008.0
+2021-01-29,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-01-30,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-01-30,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,924.0
+2021-01-30,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-01-30,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-01-31,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-01-31,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-01-31,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,899.0
+2021-01-31,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-02-01,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,49.0
+2021-02-01,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-01,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,893.0
+2021-02-01,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-02-02,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-02-02,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,854.0
+2021-02-02,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-02-02,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-02-03,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-02-03,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,872.0
+2021-02-03,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-02-03,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-02-04,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-02-04,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,735.0
+2021-02-04,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-02-04,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-05,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,771.0
+2021-02-05,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-02-05,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-02-05,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-02-06,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-02-06,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-06,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-02-06,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,686.0
+2021-02-07,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,665.0
+2021-02-07,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-07,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-02-07,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-02-08,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-02-08,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-08,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-02-08,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,702.0
+2021-02-09,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,628.0
+2021-02-09,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-02-09,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-02-09,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-02-10,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-02-10,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,629.0
+2021-02-10,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-02-10,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,42.0
+2021-02-11,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-02-11,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,590.0
+2021-02-11,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-11,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-02-12,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-02-12,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-02-12,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-02-12,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,546.0
+2021-02-13,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,512.0
+2021-02-13,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-02-13,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-13,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-02-14,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-02-14,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,42.0
+2021-02-14,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,520.0
+2021-02-14,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-15,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,549.0
+2021-02-15,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-02-15,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,41.0
+2021-02-15,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-02-16,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-02-16,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-02-16,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-16,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,501.0
+2021-02-17,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-17,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-02-17,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,438.0
+2021-02-17,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-02-18,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-02-18,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,454.0
+2021-02-18,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,41.0
+2021-02-18,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-02-19,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-02-19,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-02-19,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,390.0
+2021-02-19,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-02-20,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-02-20,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-20,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-20,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,388.0
+2021-02-21,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-21,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-21,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,355.0
+2021-02-21,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-02-22,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-02-22,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,325.0
+2021-02-22,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-02-22,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-02-23,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-02-23,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,336.0
+2021-02-23,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-02-23,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-02-24,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-02-24,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,317.0
+2021-02-24,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-02-24,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-02-25,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-02-25,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-02-25,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,308.0
+2021-02-25,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-02-26,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-02-26,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-02-26,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,262.0
+2021-02-26,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-02-27,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,265.0
+2021-02-27,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-27,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-02-27,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-02-28,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-02-28,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-02-28,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,257.0
+2021-02-28,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-01,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-03-01,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,254.0
+2021-03-01,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-01,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-02,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-02,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-02,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,210.0
+2021-03-02,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-03,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-03,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,188.0
+2021-03-03,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-03,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-04,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-04,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-04,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-04,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,204.0
+2021-03-05,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-05,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,203.0
+2021-03-05,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-05,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-06,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-06,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-06,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,178.0
+2021-03-06,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-07,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,175.0
+2021-03-07,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-07,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-07,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-08,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-08,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-08,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-03-08,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,165.0
+2021-03-09,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-09,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-09,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,160.0
+2021-03-09,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-10,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-10,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,136.0
+2021-03-10,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-10,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-11,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,152.0
+2021-03-11,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-11,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-11,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-12,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-12,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-12,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-12,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,117.0
+2021-03-13,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-13,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-13,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,123.0
+2021-03-13,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-03-14,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-14,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-14,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-14,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,115.0
+2021-03-15,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-15,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-15,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,122.0
+2021-03-15,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-16,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-16,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,94.0
+2021-03-16,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-16,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-17,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-17,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-03-17,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-17,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-18,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-18,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-18,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,85.0
+2021-03-18,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-19,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-19,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-03-19,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-19,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-20,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-20,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-20,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,89.0
+2021-03-20,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-21,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-21,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,109.0
+2021-03-21,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-21,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-22,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-22,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-22,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,89.0
+2021-03-22,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-23,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-23,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-03-23,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-23,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-24,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-03-24,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-03-24,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-24,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-25,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-25,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-25,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-03-25,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-03-26,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-26,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-26,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-26,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,61.0
+2021-03-27,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-27,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-27,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-03-27,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-28,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-28,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-03-28,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-03-28,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-29,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-29,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-29,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-03-29,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-30,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-30,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-30,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-03-30,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-03-31,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-31,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-03-31,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-31,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-01,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-01,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-01,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-04-01,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-02,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-02,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-04-02,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-02,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-03,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-03,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-03,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-04-03,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-04,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-04,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-04,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-04-04,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-05,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-05,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-05,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-04-05,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-06,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-04-06,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-06,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-06,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-07,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-07,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-04-07,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-07,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-08,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-08,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-08,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-04-08,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-09,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-09,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-09,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-09,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-04-10,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-04-10,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-10,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-10,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-11,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-11,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-11,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-04-11,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-12,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-12,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-12,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-04-12,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-13,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-13,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-04-13,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-13,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-14,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-14,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-14,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-04-14,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-15,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-15,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-04-15,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-15,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-16,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-04-16,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-16,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-16,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-17,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-17,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-17,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-04-17,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-18,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-04-18,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-18,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-18,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-19,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-19,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-19,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-04-19,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-20,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,30.0
+2021-04-20,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-20,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-20,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-21,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-21,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-04-21,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-21,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-22,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-22,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-22,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-04-22,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-23,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-23,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-23,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-23,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-04-24,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-24,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-04-24,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-24,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-25,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-25,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-25,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-04-25,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-26,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-26,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-04-26,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-26,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-27,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-27,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-27,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-27,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-04-28,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-28,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-04-28,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-29,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-29,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-29,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-04-29,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-30,nation,S92000003,Scotland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-30,nation,E92000001,England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-04-30,nation,W92000004,Wales,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-30,nation,N92000002,Northern Ireland,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
