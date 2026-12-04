@@ -1,0 +1,7 @@
+stratum,measure,numerator,denominator,percent,lower_95ci,upper_95ci
+all ages 18+,one or more typical symptoms (fever persistent cough loss of taste or smell),3406,5544,61.4,60.1,62.7
+all ages 18+,atypical symptoms only,353,5544,6.4,5.8,7.0
+all ages 18+,no symptoms reported,1785,5544,32.2,31.0,33.4
+18-34,no symptoms reported,418,1393,30.0,27.6,32.4
+35-64,no symptoms reported,975,3350,29.1,27.6,30.6
+65+,no symptoms reported,392,801,48.9,45.4,52.4

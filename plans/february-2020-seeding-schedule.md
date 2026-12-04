@@ -35,10 +35,15 @@ handoff for whoever can run the world, not silently dropped.
   world's XLGU names exactly as `policies.yaml` uses them in
   `geo_unit.XLGU` (`London`, `East of England`, `Yorkshire and The Humber`, …).
   Parsed at `JUNE2/src/epidemiology/infection_seed.cpp:328-360`.
-- **No `age_groups`** on any Ignition. The PRD assumes a flat attack rate, and
+- ~~**No `age_groups`** on any Ignition. The PRD assumes a flat attack rate, and
   one unlabelled budget per unit avoids the contested-budget shortfall path
   (ADR 0013, `lost_to_earlier_declared` in
-  `JUNE2/include/epidemiology/seeding/seed_shortfall.h`).
+  `JUNE2/include/epidemiology/seeding/seed_shortfall.h`).~~
+  **Reversed 2026-08-26 by [ADR 0003](../docs/adr/0003-seed-infections-are-converted-through-a-time-varying-attack-weighted-ifr.md).**
+  Each Ignition now carries eight disjoint, gapless bands. The shortfall path
+  guarded against needs *overlapping* target groups to fire — a budget can only
+  lose people to another budget of the same unit that also matches them — so
+  disjoint bands cannot trigger it.
 - **The uniform seed is deleted, not disabled.** `global_parameters` keeps
   `default_seed_strength: 1.0`; `base_cases_per_capita` goes with it, as nothing
   structured reads it.

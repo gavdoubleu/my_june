@@ -1,0 +1,4 @@
+quantity,age_years,asymptomatic_proportion_percent,lower_95ci,upper_95ci,numerator,denominator,source_location
+pooled overall (all ages),,44.1,43.3,45.0,6556,14850,abstract
+spline predicted peak,13.5,36.2,26.0,46.5,,,abstract
+spline predicted minimum,90.5,8.1,3.4,12.7,,,abstract

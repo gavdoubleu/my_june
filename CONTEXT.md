@@ -25,6 +25,28 @@ Contrast with **Region**, which we do not use as a policy term — the nine
 English regions are geography, not policy-setting bodies, in the period
 modelled.
 
+### XLGU
+
+The top tier of the world's geography tree, and the unit every regional figure
+here is keyed on. There are eleven: the nine English regions plus Wales and
+Scotland.
+
+The world names its four tiers **XLGU**, **LGU**, **MGU**, **SGU**,
+coarse to fine — so "XLGU" is the world's own word, not a label imposed on it.
+Analysis tooling that speaks of a generic `region` or `area` level is using
+placeholder vocabulary; the level names belong to the world being read.
+
+The eleven XLGU names agree character-for-character with the `xlgu` column of
+`data/infection_seeds_evidence/deaths_by_xlgu.csv` — *Yorkshire and The Humber*
+included, capital *The*. Nothing needs mapping between the simulated and the
+observed side, and a mismatch is a fault rather than a naming convention to
+absorb.
+
+Contrast with **Great Britain**, which is the eleven summed and is what "the
+whole world" means for a run of these configurations. It is never "global" —
+these configurations model no country outside GB, so a worldwide comparison has
+no counterpart in the simulation.
+
 ### Measure
 
 A single real-world intervention that the timeline records — closing pubs,
@@ -76,13 +98,19 @@ face coverings, the "1m+" rule) that the engine has no vocabulary to express.
 ### Ignition
 
 The single seeding event that starts the epidemic in one XLGU: a date and a
-number of cases, placed in households. There are eleven, one per XLGU, all
-within February 2020, and nothing is seeded after them. The eleven are
+number of cases, split across eight age bands. There are eleven, one per XLGU,
+all within February 2020, and nothing is seeded after them. The eleven are
 committed at `data/ignition_schedule.csv` — one row per XLGU carrying the
-March deaths it was sized from, the fitted growth rate, the date and the count
-— and written into `configs/config_2020_covid/infection_seeds.yaml` from there
-by `scripts/build_ignition_schedule.py`. Neither is hand-edited; the script's
+March deaths it was sized from, the fitted growth rate, the two phase IFRs,
+the date and the count — and written into
+`configs/config_2020_covid/infection_seeds.yaml` from there by
+`scripts/build_ignition_schedule.py`. Neither is hand-edited; the script's
 `check` mode fails if either is.
+
+The age split is the importation [Attack profile](#attack-profile) applied to
+the XLGU's own demography, so an Ignition is young-weighted: 72% of its cases
+fall between 15 and 55, and 1.8% above 75. The bands are
+disjoint and gapless, which is what makes them safe as separate seed budgets.
 
 An Ignition is an **initial condition, not a target**. It is sized from the
 deaths that followed it, but it is not expected to reproduce them on its own —
@@ -91,11 +119,10 @@ infection curve would overshoot without bound. What closes the gap between an
 Ignition and the observed epidemic is transmissibility, not case counts.
 
 Distinct from the **effective IFR** of an XLGU, which converts between the two.
-It is population-weighted over that XLGU's own age and sex structure, so it
-varies almost two-fold across Great Britain — London's is the lowest, because
-London is the youngest. Its inverse, *infections per death*, is the number an
-Ignition is actually computed with, and both are committed at
-`data/infection_fatality_by_xlgu.csv`.
+See [Effective IFR](#effective-ifr): it is *attack-weighted* and varies over
+the seeding window, and the population-weighted `infections_per_death` in
+`data/infection_fatality_by_xlgu.csv` is no longer what an Ignition is sized
+with. That column survives in `ignition_schedule.csv` for comparison only.
 
 The word carries the claim that arrival was a discrete event at a discrete
 place and time. That is a simplification of continuous importation through
@@ -200,6 +227,185 @@ Distinct from the **over-70s stringency advice** of 16 March, which asked a
 much larger and differently-defined group to be "particularly stringent"
 rather than to stay at home outright. The two were separate interventions with
 separate compliance, and are never merged.
+
+### Outcome rate
+
+One column of `data/data/infection_outcome_rates_covid19.csv`, feeding one of
+`disease.yaml`'s eight trajectories: [`asymptomatic`](#asymptomatic), `mild`, `severe`,
+`hospital`, `icu`, `home_ifr`, `hospital_ifr`, `icu_ifr`. The eight are a
+mutually exclusive partition over an infection's outcome, keyed on age, sex,
+[Residence setting](#residence-setting) and — for the four care home rows
+only — [XLGU](#xlgu). They are not competing weights and not independent
+risks, so a valid table's eight columns sum to 1 in every row. The table that
+preceded the 2026-08 rebuild did not, reaching 1.33 and going negative above
+80; the diagnosis is in
+[docs/negative_severe_outcome_rates.md](docs/negative_severe_outcome_rates.md),
+the rebuild is `scripts/build_outcome_rates.py`, and `DiseaseLoader` now
+throws on a bad row sum rather than warning.
+
+**`hospital` is the ward-only residue**, not the whole hospital branch. The
+whole branch is the [IHR](#ihr), and `icu`, `hospital_ifr` and `icu_ifr` are
+subdivisions *inside* it — so the column is what remains once those three are
+nested out by subtraction. The two readings differ by a factor of three at the
+oldest bands, and the column name is the one that misleads: sourcing `hospital`
+directly from a published hospitalisation rate double-counts every escalation
+and every in-hospital death.
+
+**`mild` is the residual column** — whatever the other seven leave. Nothing
+sources it, and nothing needs to: it is large enough at every age that the
+arithmetic never pushes it negative.
+
+`severe` — symptomatic, not hospitalised, not dead — is the one column no
+source measures. No UK study estimates severe-at-home prevalence; the evidence
+databank records that as searched and settled, not as an open question. It is
+therefore **estimated as equal in size to the [IHR](#ihr)**: a judgement that
+roughly as many people are severely ill at home as are admitted. The equality
+is a chosen magnitude, not an identity — the two groups are disjoint, as all
+eight columns are, and no source says the populations are the same size. It
+borrows IHR's age gradient because a sourced gradient beats an invented one,
+and it is marked as a guess wherever it appears.
+
+**`home_ifr` means death at the person's own residence**, whichever venue that is —
+a private household for the general population, the care home itself for a
+resident. It is not "died outside hospital": with care home residents carried
+as their own rows, that reading would count resident deaths twice. The
+asymmetry Knock et al. found — residents died in place rather than
+transferring — is therefore expressed by the table rather than asserted
+alongside it.
+
+### Asymptomatic
+
+One [Outcome rate](#outcome-rate) column, and the one whose name hides a
+choice: it means **never symptomatic** — an infection that produced no symptom
+of any kind at any point in its course — not "had no symptoms when swabbed".
+
+The engine forces the reading. The `asymptomatic` trajectory
+(`configs/config_2020_covid/disease.yaml:101`) is selected at the moment of
+infection and runs to recovery, and the eight columns partition an infection's
+whole course, so a point-in-time snapshot has nowhere to live in the table.
+
+**The values are 0.467 / 0.321 / 0.197** over 0–18 / 19–59 / 60+, taken whole
+from `sah_pnas_2021` — 350+ studies, index cases removed, at least 7 days of
+symptom follow-up required. Level and gradient come from one table on purpose;
+anchoring the level on UK evidence and borrowing only the gradient was
+considered and rejected, because it would move the adult band by about 0.02
+and cost that internal consistency. The 19 bands map by majority of years:
+`0-4` … `15-19` take the child value, `20-24` … `55-59` the adult, `60-64` …
+`90-120` the elderly. Care home rows take the elderly value — the same source
+measures long-term-care settings at 17.8% against its own 19.7% for 60+ — and
+nothing varies by sex, which that source tests and finds null (p = 0.27).
+
+**The UK evidence sets the adult band and cannot set the rest.** REACT-2's
+5,544 seropositives give 32.2% reporting no symptoms across the first wave
+(`react2_ward_2021`) — 30.0% at 18–34 and 29.1% at 35–64, within 0.03 of
+Sah's 19–59 class, which is why that class is used unscaled. Two UK figures sit
+lower and one sits higher, and the spread is the **instrument** rather than the
+country: `se_england_asymptomatic_2020` gives 19% counting any one of 14
+prospectively logged app symptoms over months, and 27% on the three core
+symptoms REACT-2 asks about. The 19% is the most sensitive instrument in the
+evidence base and the least like what `mild` means here — `mild` gates
+`isolate_when_mild`, which encodes the 12 March advice about a new continuous
+cough or fever, not a logged day of fatigue.
+
+The two ends of the age range are where UK evidence runs out. REACT-2 covers
+**no children**. It also has 65+ *rising* to 48.9%, against Sah's fall to
+19.7%; that rise is most likely survivorship — a postal survey of
+community-dwelling adults misses the 65+ who died, were hospitalised or lived
+in care homes, which is to say the symptomatic ones — so the international fall
+is used and the conflict is recorded rather than averaged away.
+
+The distinction between the two definitions is worth a factor of two, and it is
+measured rather than argued. England's at-swab figures are ~63% (REACT-1, 4,168
+positives) and ~66% (ONS Infection Survey). The same ONS cohort in the same
+weeks gives **55%** once the window widens to the visits either side of the
+positive one, and `sah_pnas_2021` finds **31.8%** of the at-swab silent go on to
+develop symptoms — which converts REACT-1's 63.1% to 43%. A cross-sectional
+swab catches most infections outside their symptomatic days; that is the gap.
+
+What the column moves is **transmission, not deaths**. The three fatal columns
+are sourced independently, so a revision here is absorbed entirely by `mild`,
+and the effective IFR and the eleven [Ignitions](#ignition) do not move.
+Asymptomatic people carry `infectiousness_factor: 0.32` and fall outside every
+symptom policy, so the *level* is degenerate with transmissibility in the way
+the `severe` multiplier is — but the *age structure* is not, because no scalar
+transmissibility can reproduce a change in who transmits.
+
+### IHR
+
+**Infection-hospitalisation rate**: the share of infections that reach a
+hospital bed at all, by any route and to any end. It is what published
+hospitalisation studies report, and it spans four of the eight
+[Outcome rates](#outcome-rate) — `hospital`, `icu`, `hospital_ifr`, `icu_ifr`
+— rather than corresponding to any one of them.
+
+Do not read it off the `hospital` column, which is IHR with the other three
+subtracted out. The gap is wide: at the oldest bands IHR is near 0.30 while
+`hospital` is near 0.20.
+
+Its fatal counterpart is the **IFR**, the share of infections that end in
+death — the sum of the three `_ifr` columns, and the quantity an
+[Ignition](#ignition) is sized from once it is population-weighted. IHR and
+IFR are sourced independently and are not scaled together: a correction
+applied to one is a claim about hospital outcomes, not about both.
+
+### Residence setting
+
+The venue type a person lives in, and the third key of an
+[Outcome rate](#outcome-rate) row alongside age and sex. Two values matter for
+COVID-19: **care home** and everything else, the general population.
+
+The distinction is not cosmetic. Care home residents had roughly three times
+the infection fatality rate of the community 80+ (23.1% against 7.6%) but a
+*lower* hospitalisation rate (19% against 30%), and three quarters of them
+died in the home rather than in hospital. No general-population rate scaled up
+by age reproduces that ordering, so the two settings need separate rows.
+
+In the GB world file the setting is `activities.residence.venue_type`, and
+care homes are genuine residence venues: 12,585 of them holding 328,062
+residents of median age 85 — 11.6% of the 85-94 population and 13.2% of the
+95+. Rows filtered on it are matched first-to-last, so care home rows must
+precede the general rows they would otherwise be shadowed by.
+
+Distinct from the **effective IFR** an [Ignition](#ignition) is sized from —
+see [Effective IFR](#effective-ifr) — which the outcome rate table determines
+but does not itself carry as a column.
+
+### Attack profile
+
+The relative rate at which each age band and residence setting was infected,
+committed at `data/infection_attack_profile.csv` for two phases:
+**importation** (February to early March 2020 — returning travellers, so
+working-age dominant and care homes untouched) and **wave_one** (the wave as a
+whole, from REACT-2 round 1 for the community and VIVALDI for care homes).
+
+Only ratios within a phase matter; the level cancels out of an effective IFR.
+The importation phase is a stated prior rather than a measurement — no
+serological survey resolves February 2020 — and the `wave_one` care-home
+multiplier is the single most consequential number in the file. Both are
+flagged as such in it.
+
+Profile bands must not split an [Outcome rate](#outcome-rate) row, which is why
+every boundary falls on a multiple of five and the youngest band is 0-14.
+
+### Effective IFR
+
+The share of *infections* that end in death, for a whole XLGU: a weighted mean
+of its [Outcome rate](#outcome-rate) rows' three `_ifr` columns. The weights
+are the [Attack profile](#attack-profile) times headcount, not headcount alone
+— deaths do not come from a cross-section of the population, and at a flat
+attack rate the 13.7% of people aged 70+ or in a care home would carry 83% of
+them.
+
+It is **not a constant over the seeding window**. Each XLGU has one under each
+phase, and an [Ignition](#ignition) is derived by blending them along a
+sigmoid centred on 10 March: the wave arrived in travellers and reached care
+homes weeks later, so the ratio climbs steeply across exactly the days the
+death curve is fitted on. Assuming it constant understated the seeds by a
+factor of about 2.4 — see
+[ADR 0003](adr/0003-seed-infections-are-converted-through-a-time-varying-attack-weighted-ifr.md).
+
+The headcounts it is computed from are committed at
+`data/xlgu_outcome_row_headcount.csv`, so reweighting needs no world file.
 
 ### Expressible
 

@@ -3,35 +3,44 @@
 #
 # march_deaths        deaths involving COVID-19 by date of occurrence, March
 #                     2020, source_id = ukhsa_archive_nso_daily.
-# implied_infections  march_deaths * infections_per_death: the infections
-#                     March's deaths imply, not the ignition size.
+# infections_per_death  the OLD flat-attack-rate conversion, carried for
+#                     comparison only. Nothing below is derived from it.
+# implied_infections  march_deaths * infections_per_death, on that same old
+#                     basis. Comparison only.
+# ifr_importation     effective IFR under the importation attack profile, the
+#                     phase an Ignition lands in.
+# ifr_wave_one        effective IFR under the wave_one profile, approached
+#                     through March. Both from data/infection_attack_profile.csv
+#                     over the model's own outcome rates.
+# ifr_at_ignition     the blend actually applied on ignition_date.
 # anchor_date         first day of the anchor month the curve is fitted on.
 # growth_rate_per_day log-linear slope of that XLGU's own March daily deaths,
 #                     fitted on its fit_non_zero_days days carrying a death.
-# ignition_cases      infections present on ignition_date, i.e.
-#                     fitted_deaths(ignition_date + 16d)
-#                     * infections_per_death / growth_rate_per_day.
+# ignition_cases      infections present on ignition_date: the running sum of
+#                     fitted_deaths(t + 16d) / effective_ifr(t) to that day.
+#                     Summed, not deaths/growth_rate — that closed form assumes
+#                     a constant IFR.
 # basis               derived, or what was assumed instead. All eleven series
 #                     fit, so all eleven are derived; there is no fallback
 #                     path — see the script docstring.
 #
 # ignition_date is where each XLGU's curve reaches a common threshold of
-# 52.4 infections, rounded to the nearest whole day, which is why the
+# 158.3 infections, bisected to the whole day, which is why the
 # counts sit near but not on it. The threshold is TUNED on Scotland's
 # 2020-02-16 arrival; everything else follows from the fits.
 # The counts are therefore near-identical by construction: the regional
 # weighting is carried by the dates and by implied_infections, never by
 # ignition_cases.
 
-xlgu,march_deaths,infections_per_death,implied_infections,anchor_date,lag_days,growth_rate_per_day,doubling_time_days,fit_r_squared,fit_non_zero_days,ignition_date,ignition_cases,basis
-South East,596,59.34,35367,2020-03-01,16,0.1807,3.84,0.93,21,2020-02-08,50,derived
-London,1667,94.52,157565,2020-03-01,16,0.2322,2.99,0.95,25,2020-02-09,48,derived
-East of England,403,59.20,23858,2020-03-01,16,0.1864,3.72,0.84,23,2020-02-13,53,derived
-North West,480,63.38,30422,2020-03-01,16,0.2050,3.38,0.97,21,2020-02-13,48,derived
-West Midlands,681,62.12,42304,2020-03-01,16,0.2226,3.11,0.97,24,2020-02-14,51,derived
-East Midlands,245,60.65,14859,2020-03-01,16,0.2013,3.44,0.92,19,2020-02-16,49,derived
-Scotland,297,60.04,17832,2020-03-01,16,0.2035,3.41,0.94,19,2020-02-16,52,derived
-South West,194,52.40,10166,2020-03-01,16,0.1930,3.59,0.94,19,2020-02-17,50,derived
-Wales,174,56.14,9768,2020-03-01,16,0.1947,3.56,0.88,17,2020-02-17,49,derived
-North East,132,58.76,7756,2020-03-01,16,0.2051,3.38,0.82,13,2020-02-20,49,derived
-Yorkshire and The Humber,203,62.20,12627,2020-03-01,16,0.2335,2.97,0.87,17,2020-02-21,48,derived
+xlgu,march_deaths,infections_per_death,implied_infections,ifr_importation,ifr_wave_one,ifr_at_ignition,anchor_date,lag_days,growth_rate_per_day,doubling_time_days,fit_r_squared,fit_non_zero_days,ignition_date,ignition_cases,basis
+South East,596,72.82,43401,0.005260,0.013035,0.005806,2020-03-01,16,0.1807,3.84,0.93,21,2020-02-08,162,derived
+London,1667,120.74,201274,0.003352,0.007044,0.003632,2020-03-01,16,0.2322,2.99,0.95,25,2020-02-09,159,derived
+East of England,403,72.89,29375,0.005311,0.012585,0.006059,2020-03-01,16,0.1864,3.72,0.84,23,2020-02-13,167,derived
+North West,480,76.86,36893,0.005073,0.012531,0.005840,2020-03-01,16,0.2050,3.38,0.97,21,2020-02-13,150,derived
+West Midlands,681,76.02,51770,0.005088,0.012165,0.005871,2020-03-01,16,0.2226,3.11,0.97,24,2020-02-14,161,derived
+East Midlands,245,73.92,18110,0.005259,0.012628,0.006204,2020-03-01,16,0.2013,3.44,0.92,19,2020-02-16,150,derived
+Scotland,297,73.02,21687,0.005360,0.012941,0.006333,2020-03-01,16,0.2035,3.41,0.94,19,2020-02-16,158,derived
+South West,194,64.04,12424,0.005949,0.014706,0.007156,2020-03-01,16,0.1930,3.59,0.94,19,2020-02-17,154,derived
+Wales,174,68.68,11950,0.005722,0.013257,0.006760,2020-03-01,16,0.1947,3.56,0.88,17,2020-02-17,147,derived
+North East,132,71.05,9379,0.005504,0.013913,0.007038,2020-03-01,16,0.2051,3.38,0.82,13,2020-02-21,168,derived
+Yorkshire and The Humber,203,75.97,15422,0.005140,0.012351,0.006547,2020-03-01,16,0.2335,2.97,0.87,17,2020-02-22,174,derived

@@ -1,0 +1,13 @@
+sex,age_group,ethnicity,population_thousands,seroprevalence_percent,seroprevalence_lower_95ci,seroprevalence_upper_95ci,deaths,ifr_percent,ifr_lower_95ci,ifr_upper_95ci,infections_thousands,infections_lower_95ci_thousands,infections_upper_95ci_thousands
+female,<65,white,19624,5.53,5.17,5.88,1252,0.12,0.11,0.12,1086,1017,1154
+female,<65,asian,2057,11.03,8.94,13.12,255,0.11,0.09,0.13,227,184,270
+female,<65,black,951,17.76,12.82,22.70,206,0.12,0.09,0.16,169,122,216
+female,65+,white,4885,3.22,2.56,3.88,18315,10.44,8.52,12.36,175,143,208
+female,65+,asian,130,5.60,0,12.64,852,10.51,1.10,19.91,8,1,15
+female,65+,black,66,10.44,0,24.68,530,7.10,0.50,13.69,7,1,14
+male,<65,white,19694,5.75,5.32,6.19,2071,0.18,0.17,0.20,1135,1050,1221
+male,<65,asian,2091,13.72,10.71,16.74,545,0.19,0.15,0.23,287,224,351
+male,<65,black,888,18.43,13.00,23.86,333,0.20,0.14,0.26,164,116,212
+male,65+,white,3875,2.68,2.08,3.29,21383,17.05,13.84,20.26,125,102,149
+male,65+,asian,121,4.55,0,9.22,1361,19.79,3.92,35.67,7,1,12
+male,65+,black,55,7.60,0,19.48,867,17.13,2.93,31.33,5,1,9

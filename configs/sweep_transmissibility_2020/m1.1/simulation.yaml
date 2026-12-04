@@ -26,9 +26,12 @@ output:
     stats_interval_days: 1
     flush_interval_days: 7
     max_event_buffer_size: 100000
-    # Largest H5 dataset; default off repo-wide. Kept on here so
-    # test_mpi_full_reproducibility.sh's coordinated_encounters check
-    # (E2) has a dataset to diff across rank counts.
+    # Largest H5 dataset by far - tens of GB over a Wave window, and larger
+    # than the world file. Off, because nothing here reads it: the validation
+    # panels come from events/deaths and events/symptom_changes. On only for
+    # test_mpi_full_reproducibility.sh's coordinated_encounters check (E2),
+    # which needs a dataset to diff across rank counts, and is not run against
+    # this config.
     save_coordinated_encounters: false
 
 #Regional Risk Factors

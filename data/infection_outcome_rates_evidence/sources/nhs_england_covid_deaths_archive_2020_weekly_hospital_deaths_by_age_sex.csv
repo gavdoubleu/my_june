@@ -1,0 +1,771 @@
+week_ending_death,sex,age_group,hospital_deaths
+up to 2020-03-01,total,all ages,0
+2020-03-08,total,all ages,11
+2020-03-15,total,all ages,97
+2020-03-22,total,all ages,573
+2020-03-29,total,all ages,2102
+2020-04-05,total,all ages,4589
+2020-04-12,total,all ages,5474
+2020-04-19,total,all ages,4377
+2020-04-26,total,all ages,3210
+2020-05-03,total,all ages,2151
+2020-05-10,total,all ages,1650
+2020-05-17,total,all ages,1168
+2020-05-24,total,all ages,974
+2020-05-31,total,all ages,811
+2020-06-07,total,all ages,646
+2020-06-14,total,all ages,422
+2020-06-21,total,all ages,342
+2020-06-28,total,all ages,304
+2020-07-05,total,all ages,181
+2020-07-12,total,all ages,151
+2020-07-19,total,all ages,105
+2020-07-26,total,all ages,80
+up to 2020-03-01,total,0 - 19,0
+2020-03-08,total,0 - 19,0
+2020-03-15,total,0 - 19,0
+2020-03-22,total,0 - 19,1
+2020-03-29,total,0 - 19,3
+2020-04-05,total,0 - 19,3
+2020-04-12,total,0 - 19,4
+2020-04-19,total,0 - 19,0
+2020-04-26,total,0 - 19,1
+2020-05-03,total,0 - 19,1
+2020-05-10,total,0 - 19,0
+2020-05-17,total,0 - 19,3
+2020-05-24,total,0 - 19,1
+2020-05-31,total,0 - 19,0
+2020-06-07,total,0 - 19,2
+2020-06-14,total,0 - 19,0
+2020-06-21,total,0 - 19,1
+2020-06-28,total,0 - 19,0
+2020-07-05,total,0 - 19,0
+2020-07-12,total,0 - 19,0
+2020-07-19,total,0 - 19,0
+2020-07-26,total,0 - 19,0
+up to 2020-03-01,total,20 - 39,0
+2020-03-08,total,20 - 39,0
+2020-03-15,total,20 - 39,1
+2020-03-22,total,20 - 39,6
+2020-03-29,total,20 - 39,20
+2020-04-05,total,20 - 39,31
+2020-04-12,total,20 - 39,47
+2020-04-19,total,20 - 39,23
+2020-04-26,total,20 - 39,26
+2020-05-03,total,20 - 39,13
+2020-05-10,total,20 - 39,13
+2020-05-17,total,20 - 39,6
+2020-05-24,total,20 - 39,2
+2020-05-31,total,20 - 39,5
+2020-06-07,total,20 - 39,5
+2020-06-14,total,20 - 39,9
+2020-06-21,total,20 - 39,2
+2020-06-28,total,20 - 39,0
+2020-07-05,total,20 - 39,2
+2020-07-12,total,20 - 39,0
+2020-07-19,total,20 - 39,1
+2020-07-26,total,20 - 39,1
+up to 2020-03-01,total,40 - 59,0
+2020-03-08,total,40 - 59,1
+2020-03-15,total,40 - 59,5
+2020-03-22,total,40 - 59,44
+2020-03-29,total,40 - 59,164
+2020-04-05,total,40 - 59,329
+2020-04-12,total,40 - 59,462
+2020-04-19,total,40 - 59,368
+2020-04-26,total,40 - 59,290
+2020-05-03,total,40 - 59,159
+2020-05-10,total,40 - 59,106
+2020-05-17,total,40 - 59,96
+2020-05-24,total,40 - 59,57
+2020-05-31,total,40 - 59,53
+2020-06-07,total,40 - 59,39
+2020-06-14,total,40 - 59,25
+2020-06-21,total,40 - 59,24
+2020-06-28,total,40 - 59,14
+2020-07-05,total,40 - 59,17
+2020-07-12,total,40 - 59,12
+2020-07-19,total,40 - 59,7
+2020-07-26,total,40 - 59,8
+up to 2020-03-01,total,60 - 79,0
+2020-03-08,total,60 - 79,6
+2020-03-15,total,60 - 79,41
+2020-03-22,total,60 - 79,188
+2020-03-29,total,60 - 79,849
+2020-04-05,total,60 - 79,1864
+2020-04-12,total,60 - 79,2220
+2020-04-19,total,60 - 79,1645
+2020-04-26,total,60 - 79,1193
+2020-05-03,total,60 - 79,783
+2020-05-10,total,60 - 79,597
+2020-05-17,total,60 - 79,396
+2020-05-24,total,60 - 79,326
+2020-05-31,total,60 - 79,285
+2020-06-07,total,60 - 79,222
+2020-06-14,total,60 - 79,136
+2020-06-21,total,60 - 79,125
+2020-06-28,total,60 - 79,109
+2020-07-05,total,60 - 79,67
+2020-07-12,total,60 - 79,58
+2020-07-19,total,60 - 79,44
+2020-07-26,total,60 - 79,29
+up to 2020-03-01,total,80+,0
+2020-03-08,total,80+,4
+2020-03-15,total,80+,50
+2020-03-22,total,80+,334
+2020-03-29,total,80+,1066
+2020-04-05,total,80+,2362
+2020-04-12,total,80+,2741
+2020-04-19,total,80+,2341
+2020-04-26,total,80+,1700
+2020-05-03,total,80+,1195
+2020-05-10,total,80+,934
+2020-05-17,total,80+,667
+2020-05-24,total,80+,588
+2020-05-31,total,80+,468
+2020-06-07,total,80+,378
+2020-06-14,total,80+,252
+2020-06-21,total,80+,190
+2020-06-28,total,80+,181
+2020-07-05,total,80+,95
+2020-07-12,total,80+,81
+2020-07-19,total,80+,53
+2020-07-26,total,80+,42
+up to 2020-03-01,total,Unknown age,0
+2020-03-08,total,Unknown age,0
+2020-03-15,total,Unknown age,0
+2020-03-22,total,Unknown age,0
+2020-03-29,total,Unknown age,0
+2020-04-05,total,Unknown age,0
+2020-04-12,total,Unknown age,0
+2020-04-19,total,Unknown age,0
+2020-04-26,total,Unknown age,0
+2020-05-03,total,Unknown age,0
+2020-05-10,total,Unknown age,0
+2020-05-17,total,Unknown age,0
+2020-05-24,total,Unknown age,0
+2020-05-31,total,Unknown age,0
+2020-06-07,total,Unknown age,0
+2020-06-14,total,Unknown age,0
+2020-06-21,total,Unknown age,0
+2020-06-28,total,Unknown age,0
+2020-07-05,total,Unknown age,0
+2020-07-12,total,Unknown age,0
+2020-07-19,total,Unknown age,0
+2020-07-26,total,Unknown age,0
+up to 2020-03-01,female,all ages,0
+2020-03-08,female,all ages,6
+2020-03-15,female,all ages,27
+2020-03-22,female,all ages,239
+2020-03-29,female,all ages,769
+2020-04-05,female,all ages,1641
+2020-04-12,female,all ages,2033
+2020-04-19,female,all ages,1701
+2020-04-26,female,all ages,1313
+2020-05-03,female,all ages,894
+2020-05-10,female,all ages,677
+2020-05-17,female,all ages,506
+2020-05-24,female,all ages,436
+2020-05-31,female,all ages,352
+2020-06-07,female,all ages,291
+2020-06-14,female,all ages,187
+2020-06-21,female,all ages,141
+2020-06-28,female,all ages,105
+2020-07-05,female,all ages,76
+2020-07-12,female,all ages,62
+2020-07-19,female,all ages,43
+2020-07-26,female,all ages,33
+up to 2020-03-01,female,0 - 19,0
+2020-03-08,female,0 - 19,0
+2020-03-15,female,0 - 19,0
+2020-03-22,female,0 - 19,0
+2020-03-29,female,0 - 19,1
+2020-04-05,female,0 - 19,2
+2020-04-12,female,0 - 19,1
+2020-04-19,female,0 - 19,0
+2020-04-26,female,0 - 19,0
+2020-05-03,female,0 - 19,0
+2020-05-10,female,0 - 19,0
+2020-05-17,female,0 - 19,3
+2020-05-24,female,0 - 19,0
+2020-05-31,female,0 - 19,0
+2020-06-07,female,0 - 19,1
+2020-06-14,female,0 - 19,0
+2020-06-21,female,0 - 19,1
+2020-06-28,female,0 - 19,0
+2020-07-05,female,0 - 19,0
+2020-07-12,female,0 - 19,0
+2020-07-19,female,0 - 19,0
+2020-07-26,female,0 - 19,0
+up to 2020-03-01,female,20 - 39,0
+2020-03-08,female,20 - 39,0
+2020-03-15,female,20 - 39,1
+2020-03-22,female,20 - 39,3
+2020-03-29,female,20 - 39,10
+2020-04-05,female,20 - 39,11
+2020-04-12,female,20 - 39,20
+2020-04-19,female,20 - 39,8
+2020-04-26,female,20 - 39,16
+2020-05-03,female,20 - 39,4
+2020-05-10,female,20 - 39,4
+2020-05-17,female,20 - 39,4
+2020-05-24,female,20 - 39,0
+2020-05-31,female,20 - 39,3
+2020-06-07,female,20 - 39,2
+2020-06-14,female,20 - 39,2
+2020-06-21,female,20 - 39,1
+2020-06-28,female,20 - 39,0
+2020-07-05,female,20 - 39,1
+2020-07-12,female,20 - 39,0
+2020-07-19,female,20 - 39,0
+2020-07-26,female,20 - 39,1
+up to 2020-03-01,female,40 - 59,0
+2020-03-08,female,40 - 59,0
+2020-03-15,female,40 - 59,3
+2020-03-22,female,40 - 59,16
+2020-03-29,female,40 - 59,62
+2020-04-05,female,40 - 59,110
+2020-04-12,female,40 - 59,155
+2020-04-19,female,40 - 59,114
+2020-04-26,female,40 - 59,89
+2020-05-03,female,40 - 59,55
+2020-05-10,female,40 - 59,34
+2020-05-17,female,40 - 59,28
+2020-05-24,female,40 - 59,18
+2020-05-31,female,40 - 59,25
+2020-06-07,female,40 - 59,21
+2020-06-14,female,40 - 59,9
+2020-06-21,female,40 - 59,7
+2020-06-28,female,40 - 59,4
+2020-07-05,female,40 - 59,4
+2020-07-12,female,40 - 59,4
+2020-07-19,female,40 - 59,2
+2020-07-26,female,40 - 59,3
+up to 2020-03-01,female,60 - 79,0
+2020-03-08,female,60 - 79,4
+2020-03-15,female,60 - 79,12
+2020-03-22,female,60 - 79,69
+2020-03-29,female,60 - 79,289
+2020-04-05,female,60 - 79,596
+2020-04-12,female,60 - 79,745
+2020-04-19,female,60 - 79,547
+2020-04-26,female,60 - 79,406
+2020-05-03,female,60 - 79,288
+2020-05-10,female,60 - 79,190
+2020-05-17,female,60 - 79,150
+2020-05-24,female,60 - 79,134
+2020-05-31,female,60 - 79,108
+2020-06-07,female,60 - 79,91
+2020-06-14,female,60 - 79,62
+2020-06-21,female,60 - 79,55
+2020-06-28,female,60 - 79,34
+2020-07-05,female,60 - 79,24
+2020-07-12,female,60 - 79,28
+2020-07-19,female,60 - 79,18
+2020-07-26,female,60 - 79,14
+up to 2020-03-01,female,80+,0
+2020-03-08,female,80+,2
+2020-03-15,female,80+,11
+2020-03-22,female,80+,151
+2020-03-29,female,80+,407
+2020-04-05,female,80+,922
+2020-04-12,female,80+,1112
+2020-04-19,female,80+,1032
+2020-04-26,female,80+,802
+2020-05-03,female,80+,547
+2020-05-10,female,80+,449
+2020-05-17,female,80+,321
+2020-05-24,female,80+,284
+2020-05-31,female,80+,216
+2020-06-07,female,80+,176
+2020-06-14,female,80+,114
+2020-06-21,female,80+,77
+2020-06-28,female,80+,67
+2020-07-05,female,80+,47
+2020-07-12,female,80+,30
+2020-07-19,female,80+,23
+2020-07-26,female,80+,15
+up to 2020-03-01,female,Unknown age,0
+2020-03-08,female,Unknown age,0
+2020-03-15,female,Unknown age,0
+2020-03-22,female,Unknown age,0
+2020-03-29,female,Unknown age,0
+2020-04-05,female,Unknown age,0
+2020-04-12,female,Unknown age,0
+2020-04-19,female,Unknown age,0
+2020-04-26,female,Unknown age,0
+2020-05-03,female,Unknown age,0
+2020-05-10,female,Unknown age,0
+2020-05-17,female,Unknown age,0
+2020-05-24,female,Unknown age,0
+2020-05-31,female,Unknown age,0
+2020-06-07,female,Unknown age,0
+2020-06-14,female,Unknown age,0
+2020-06-21,female,Unknown age,0
+2020-06-28,female,Unknown age,0
+2020-07-05,female,Unknown age,0
+2020-07-12,female,Unknown age,0
+2020-07-19,female,Unknown age,0
+2020-07-26,female,Unknown age,0
+up to 2020-03-01,male,all ages,0
+2020-03-08,male,all ages,4
+2020-03-15,male,all ages,70
+2020-03-22,male,all ages,334
+2020-03-29,male,all ages,1333
+2020-04-05,male,all ages,2948
+2020-04-12,male,all ages,3441
+2020-04-19,male,all ages,2676
+2020-04-26,male,all ages,1897
+2020-05-03,male,all ages,1257
+2020-05-10,male,all ages,973
+2020-05-17,male,all ages,662
+2020-05-24,male,all ages,538
+2020-05-31,male,all ages,459
+2020-06-07,male,all ages,355
+2020-06-14,male,all ages,235
+2020-06-21,male,all ages,201
+2020-06-28,male,all ages,199
+2020-07-05,male,all ages,105
+2020-07-12,male,all ages,89
+2020-07-19,male,all ages,62
+2020-07-26,male,all ages,47
+up to 2020-03-01,male,0 - 19,0
+2020-03-08,male,0 - 19,0
+2020-03-15,male,0 - 19,0
+2020-03-22,male,0 - 19,1
+2020-03-29,male,0 - 19,2
+2020-04-05,male,0 - 19,1
+2020-04-12,male,0 - 19,3
+2020-04-19,male,0 - 19,0
+2020-04-26,male,0 - 19,1
+2020-05-03,male,0 - 19,1
+2020-05-10,male,0 - 19,0
+2020-05-17,male,0 - 19,0
+2020-05-24,male,0 - 19,1
+2020-05-31,male,0 - 19,0
+2020-06-07,male,0 - 19,1
+2020-06-14,male,0 - 19,0
+2020-06-21,male,0 - 19,0
+2020-06-28,male,0 - 19,0
+2020-07-05,male,0 - 19,0
+2020-07-12,male,0 - 19,0
+2020-07-19,male,0 - 19,0
+2020-07-26,male,0 - 19,0
+up to 2020-03-01,male,20 - 39,0
+2020-03-08,male,20 - 39,0
+2020-03-15,male,20 - 39,0
+2020-03-22,male,20 - 39,3
+2020-03-29,male,20 - 39,10
+2020-04-05,male,20 - 39,20
+2020-04-12,male,20 - 39,27
+2020-04-19,male,20 - 39,15
+2020-04-26,male,20 - 39,10
+2020-05-03,male,20 - 39,9
+2020-05-10,male,20 - 39,9
+2020-05-17,male,20 - 39,2
+2020-05-24,male,20 - 39,2
+2020-05-31,male,20 - 39,2
+2020-06-07,male,20 - 39,3
+2020-06-14,male,20 - 39,7
+2020-06-21,male,20 - 39,1
+2020-06-28,male,20 - 39,0
+2020-07-05,male,20 - 39,1
+2020-07-12,male,20 - 39,0
+2020-07-19,male,20 - 39,1
+2020-07-26,male,20 - 39,0
+up to 2020-03-01,male,40 - 59,0
+2020-03-08,male,40 - 59,1
+2020-03-15,male,40 - 59,2
+2020-03-22,male,40 - 59,28
+2020-03-29,male,40 - 59,102
+2020-04-05,male,40 - 59,219
+2020-04-12,male,40 - 59,307
+2020-04-19,male,40 - 59,254
+2020-04-26,male,40 - 59,201
+2020-05-03,male,40 - 59,104
+2020-05-10,male,40 - 59,72
+2020-05-17,male,40 - 59,68
+2020-05-24,male,40 - 59,39
+2020-05-31,male,40 - 59,28
+2020-06-07,male,40 - 59,18
+2020-06-14,male,40 - 59,16
+2020-06-21,male,40 - 59,17
+2020-06-28,male,40 - 59,10
+2020-07-05,male,40 - 59,13
+2020-07-12,male,40 - 59,8
+2020-07-19,male,40 - 59,5
+2020-07-26,male,40 - 59,5
+up to 2020-03-01,male,60 - 79,0
+2020-03-08,male,60 - 79,2
+2020-03-15,male,60 - 79,29
+2020-03-22,male,60 - 79,119
+2020-03-29,male,60 - 79,560
+2020-04-05,male,60 - 79,1268
+2020-04-12,male,60 - 79,1475
+2020-04-19,male,60 - 79,1098
+2020-04-26,male,60 - 79,787
+2020-05-03,male,60 - 79,495
+2020-05-10,male,60 - 79,407
+2020-05-17,male,60 - 79,246
+2020-05-24,male,60 - 79,192
+2020-05-31,male,60 - 79,177
+2020-06-07,male,60 - 79,131
+2020-06-14,male,60 - 79,74
+2020-06-21,male,60 - 79,70
+2020-06-28,male,60 - 79,75
+2020-07-05,male,60 - 79,43
+2020-07-12,male,60 - 79,30
+2020-07-19,male,60 - 79,26
+2020-07-26,male,60 - 79,15
+up to 2020-03-01,male,80+,0
+2020-03-08,male,80+,1
+2020-03-15,male,80+,39
+2020-03-22,male,80+,183
+2020-03-29,male,80+,659
+2020-04-05,male,80+,1440
+2020-04-12,male,80+,1629
+2020-04-19,male,80+,1309
+2020-04-26,male,80+,898
+2020-05-03,male,80+,648
+2020-05-10,male,80+,485
+2020-05-17,male,80+,346
+2020-05-24,male,80+,304
+2020-05-31,male,80+,252
+2020-06-07,male,80+,202
+2020-06-14,male,80+,138
+2020-06-21,male,80+,113
+2020-06-28,male,80+,114
+2020-07-05,male,80+,48
+2020-07-12,male,80+,51
+2020-07-19,male,80+,30
+2020-07-26,male,80+,27
+up to 2020-03-01,male,Unknown age,0
+2020-03-08,male,Unknown age,0
+2020-03-15,male,Unknown age,0
+2020-03-22,male,Unknown age,0
+2020-03-29,male,Unknown age,0
+2020-04-05,male,Unknown age,0
+2020-04-12,male,Unknown age,0
+2020-04-19,male,Unknown age,0
+2020-04-26,male,Unknown age,0
+2020-05-03,male,Unknown age,0
+2020-05-10,male,Unknown age,0
+2020-05-17,male,Unknown age,0
+2020-05-24,male,Unknown age,0
+2020-05-31,male,Unknown age,0
+2020-06-07,male,Unknown age,0
+2020-06-14,male,Unknown age,0
+2020-06-21,male,Unknown age,0
+2020-06-28,male,Unknown age,0
+2020-07-05,male,Unknown age,0
+2020-07-12,male,Unknown age,0
+2020-07-19,male,Unknown age,0
+2020-07-26,male,Unknown age,0
+up to 2020-03-01,indeterminate,all ages,0
+2020-03-08,indeterminate,all ages,0
+2020-03-15,indeterminate,all ages,0
+2020-03-22,indeterminate,all ages,0
+2020-03-29,indeterminate,all ages,0
+2020-04-05,indeterminate,all ages,0
+2020-04-12,indeterminate,all ages,0
+2020-04-19,indeterminate,all ages,0
+2020-04-26,indeterminate,all ages,0
+2020-05-03,indeterminate,all ages,0
+2020-05-10,indeterminate,all ages,0
+2020-05-17,indeterminate,all ages,0
+2020-05-24,indeterminate,all ages,0
+2020-05-31,indeterminate,all ages,0
+2020-06-07,indeterminate,all ages,0
+2020-06-14,indeterminate,all ages,0
+2020-06-21,indeterminate,all ages,0
+2020-06-28,indeterminate,all ages,0
+2020-07-05,indeterminate,all ages,0
+2020-07-12,indeterminate,all ages,0
+2020-07-19,indeterminate,all ages,0
+2020-07-26,indeterminate,all ages,0
+up to 2020-03-01,indeterminate,0 - 19,0
+2020-03-08,indeterminate,0 - 19,0
+2020-03-15,indeterminate,0 - 19,0
+2020-03-22,indeterminate,0 - 19,0
+2020-03-29,indeterminate,0 - 19,0
+2020-04-05,indeterminate,0 - 19,0
+2020-04-12,indeterminate,0 - 19,0
+2020-04-19,indeterminate,0 - 19,0
+2020-04-26,indeterminate,0 - 19,0
+2020-05-03,indeterminate,0 - 19,0
+2020-05-10,indeterminate,0 - 19,0
+2020-05-17,indeterminate,0 - 19,0
+2020-05-24,indeterminate,0 - 19,0
+2020-05-31,indeterminate,0 - 19,0
+2020-06-07,indeterminate,0 - 19,0
+2020-06-14,indeterminate,0 - 19,0
+2020-06-21,indeterminate,0 - 19,0
+2020-06-28,indeterminate,0 - 19,0
+2020-07-05,indeterminate,0 - 19,0
+2020-07-12,indeterminate,0 - 19,0
+2020-07-19,indeterminate,0 - 19,0
+2020-07-26,indeterminate,0 - 19,0
+up to 2020-03-01,indeterminate,20 - 39,0
+2020-03-08,indeterminate,20 - 39,0
+2020-03-15,indeterminate,20 - 39,0
+2020-03-22,indeterminate,20 - 39,0
+2020-03-29,indeterminate,20 - 39,0
+2020-04-05,indeterminate,20 - 39,0
+2020-04-12,indeterminate,20 - 39,0
+2020-04-19,indeterminate,20 - 39,0
+2020-04-26,indeterminate,20 - 39,0
+2020-05-03,indeterminate,20 - 39,0
+2020-05-10,indeterminate,20 - 39,0
+2020-05-17,indeterminate,20 - 39,0
+2020-05-24,indeterminate,20 - 39,0
+2020-05-31,indeterminate,20 - 39,0
+2020-06-07,indeterminate,20 - 39,0
+2020-06-14,indeterminate,20 - 39,0
+2020-06-21,indeterminate,20 - 39,0
+2020-06-28,indeterminate,20 - 39,0
+2020-07-05,indeterminate,20 - 39,0
+2020-07-12,indeterminate,20 - 39,0
+2020-07-19,indeterminate,20 - 39,0
+2020-07-26,indeterminate,20 - 39,0
+up to 2020-03-01,indeterminate,40 - 59,0
+2020-03-08,indeterminate,40 - 59,0
+2020-03-15,indeterminate,40 - 59,0
+2020-03-22,indeterminate,40 - 59,0
+2020-03-29,indeterminate,40 - 59,0
+2020-04-05,indeterminate,40 - 59,0
+2020-04-12,indeterminate,40 - 59,0
+2020-04-19,indeterminate,40 - 59,0
+2020-04-26,indeterminate,40 - 59,0
+2020-05-03,indeterminate,40 - 59,0
+2020-05-10,indeterminate,40 - 59,0
+2020-05-17,indeterminate,40 - 59,0
+2020-05-24,indeterminate,40 - 59,0
+2020-05-31,indeterminate,40 - 59,0
+2020-06-07,indeterminate,40 - 59,0
+2020-06-14,indeterminate,40 - 59,0
+2020-06-21,indeterminate,40 - 59,0
+2020-06-28,indeterminate,40 - 59,0
+2020-07-05,indeterminate,40 - 59,0
+2020-07-12,indeterminate,40 - 59,0
+2020-07-19,indeterminate,40 - 59,0
+2020-07-26,indeterminate,40 - 59,0
+up to 2020-03-01,indeterminate,60 - 79,0
+2020-03-08,indeterminate,60 - 79,0
+2020-03-15,indeterminate,60 - 79,0
+2020-03-22,indeterminate,60 - 79,0
+2020-03-29,indeterminate,60 - 79,0
+2020-04-05,indeterminate,60 - 79,0
+2020-04-12,indeterminate,60 - 79,0
+2020-04-19,indeterminate,60 - 79,0
+2020-04-26,indeterminate,60 - 79,0
+2020-05-03,indeterminate,60 - 79,0
+2020-05-10,indeterminate,60 - 79,0
+2020-05-17,indeterminate,60 - 79,0
+2020-05-24,indeterminate,60 - 79,0
+2020-05-31,indeterminate,60 - 79,0
+2020-06-07,indeterminate,60 - 79,0
+2020-06-14,indeterminate,60 - 79,0
+2020-06-21,indeterminate,60 - 79,0
+2020-06-28,indeterminate,60 - 79,0
+2020-07-05,indeterminate,60 - 79,0
+2020-07-12,indeterminate,60 - 79,0
+2020-07-19,indeterminate,60 - 79,0
+2020-07-26,indeterminate,60 - 79,0
+up to 2020-03-01,indeterminate,80+,0
+2020-03-08,indeterminate,80+,0
+2020-03-15,indeterminate,80+,0
+2020-03-22,indeterminate,80+,0
+2020-03-29,indeterminate,80+,0
+2020-04-05,indeterminate,80+,0
+2020-04-12,indeterminate,80+,0
+2020-04-19,indeterminate,80+,0
+2020-04-26,indeterminate,80+,0
+2020-05-03,indeterminate,80+,0
+2020-05-10,indeterminate,80+,0
+2020-05-17,indeterminate,80+,0
+2020-05-24,indeterminate,80+,0
+2020-05-31,indeterminate,80+,0
+2020-06-07,indeterminate,80+,0
+2020-06-14,indeterminate,80+,0
+2020-06-21,indeterminate,80+,0
+2020-06-28,indeterminate,80+,0
+2020-07-05,indeterminate,80+,0
+2020-07-12,indeterminate,80+,0
+2020-07-19,indeterminate,80+,0
+2020-07-26,indeterminate,80+,0
+up to 2020-03-01,indeterminate,Unknown age,0
+2020-03-08,indeterminate,Unknown age,0
+2020-03-15,indeterminate,Unknown age,0
+2020-03-22,indeterminate,Unknown age,0
+2020-03-29,indeterminate,Unknown age,0
+2020-04-05,indeterminate,Unknown age,0
+2020-04-12,indeterminate,Unknown age,0
+2020-04-19,indeterminate,Unknown age,0
+2020-04-26,indeterminate,Unknown age,0
+2020-05-03,indeterminate,Unknown age,0
+2020-05-10,indeterminate,Unknown age,0
+2020-05-17,indeterminate,Unknown age,0
+2020-05-24,indeterminate,Unknown age,0
+2020-05-31,indeterminate,Unknown age,0
+2020-06-07,indeterminate,Unknown age,0
+2020-06-14,indeterminate,Unknown age,0
+2020-06-21,indeterminate,Unknown age,0
+2020-06-28,indeterminate,Unknown age,0
+2020-07-05,indeterminate,Unknown age,0
+2020-07-12,indeterminate,Unknown age,0
+2020-07-19,indeterminate,Unknown age,0
+2020-07-26,indeterminate,Unknown age,0
+up to 2020-03-01,unknown,all ages,0
+2020-03-08,unknown,all ages,1
+2020-03-15,unknown,all ages,0
+2020-03-22,unknown,all ages,0
+2020-03-29,unknown,all ages,0
+2020-04-05,unknown,all ages,0
+2020-04-12,unknown,all ages,0
+2020-04-19,unknown,all ages,0
+2020-04-26,unknown,all ages,0
+2020-05-03,unknown,all ages,0
+2020-05-10,unknown,all ages,0
+2020-05-17,unknown,all ages,0
+2020-05-24,unknown,all ages,0
+2020-05-31,unknown,all ages,0
+2020-06-07,unknown,all ages,0
+2020-06-14,unknown,all ages,0
+2020-06-21,unknown,all ages,0
+2020-06-28,unknown,all ages,0
+2020-07-05,unknown,all ages,0
+2020-07-12,unknown,all ages,0
+2020-07-19,unknown,all ages,0
+2020-07-26,unknown,all ages,0
+up to 2020-03-01,unknown,0 - 19,0
+2020-03-08,unknown,0 - 19,0
+2020-03-15,unknown,0 - 19,0
+2020-03-22,unknown,0 - 19,0
+2020-03-29,unknown,0 - 19,0
+2020-04-05,unknown,0 - 19,0
+2020-04-12,unknown,0 - 19,0
+2020-04-19,unknown,0 - 19,0
+2020-04-26,unknown,0 - 19,0
+2020-05-03,unknown,0 - 19,0
+2020-05-10,unknown,0 - 19,0
+2020-05-17,unknown,0 - 19,0
+2020-05-24,unknown,0 - 19,0
+2020-05-31,unknown,0 - 19,0
+2020-06-07,unknown,0 - 19,0
+2020-06-14,unknown,0 - 19,0
+2020-06-21,unknown,0 - 19,0
+2020-06-28,unknown,0 - 19,0
+2020-07-05,unknown,0 - 19,0
+2020-07-12,unknown,0 - 19,0
+2020-07-19,unknown,0 - 19,0
+2020-07-26,unknown,0 - 19,0
+up to 2020-03-01,unknown,20 - 39,0
+2020-03-08,unknown,20 - 39,0
+2020-03-15,unknown,20 - 39,0
+2020-03-22,unknown,20 - 39,0
+2020-03-29,unknown,20 - 39,0
+2020-04-05,unknown,20 - 39,0
+2020-04-12,unknown,20 - 39,0
+2020-04-19,unknown,20 - 39,0
+2020-04-26,unknown,20 - 39,0
+2020-05-03,unknown,20 - 39,0
+2020-05-10,unknown,20 - 39,0
+2020-05-17,unknown,20 - 39,0
+2020-05-24,unknown,20 - 39,0
+2020-05-31,unknown,20 - 39,0
+2020-06-07,unknown,20 - 39,0
+2020-06-14,unknown,20 - 39,0
+2020-06-21,unknown,20 - 39,0
+2020-06-28,unknown,20 - 39,0
+2020-07-05,unknown,20 - 39,0
+2020-07-12,unknown,20 - 39,0
+2020-07-19,unknown,20 - 39,0
+2020-07-26,unknown,20 - 39,0
+up to 2020-03-01,unknown,40 - 59,0
+2020-03-08,unknown,40 - 59,0
+2020-03-15,unknown,40 - 59,0
+2020-03-22,unknown,40 - 59,0
+2020-03-29,unknown,40 - 59,0
+2020-04-05,unknown,40 - 59,0
+2020-04-12,unknown,40 - 59,0
+2020-04-19,unknown,40 - 59,0
+2020-04-26,unknown,40 - 59,0
+2020-05-03,unknown,40 - 59,0
+2020-05-10,unknown,40 - 59,0
+2020-05-17,unknown,40 - 59,0
+2020-05-24,unknown,40 - 59,0
+2020-05-31,unknown,40 - 59,0
+2020-06-07,unknown,40 - 59,0
+2020-06-14,unknown,40 - 59,0
+2020-06-21,unknown,40 - 59,0
+2020-06-28,unknown,40 - 59,0
+2020-07-05,unknown,40 - 59,0
+2020-07-12,unknown,40 - 59,0
+2020-07-19,unknown,40 - 59,0
+2020-07-26,unknown,40 - 59,0
+up to 2020-03-01,unknown,60 - 79,0
+2020-03-08,unknown,60 - 79,0
+2020-03-15,unknown,60 - 79,0
+2020-03-22,unknown,60 - 79,0
+2020-03-29,unknown,60 - 79,0
+2020-04-05,unknown,60 - 79,0
+2020-04-12,unknown,60 - 79,0
+2020-04-19,unknown,60 - 79,0
+2020-04-26,unknown,60 - 79,0
+2020-05-03,unknown,60 - 79,0
+2020-05-10,unknown,60 - 79,0
+2020-05-17,unknown,60 - 79,0
+2020-05-24,unknown,60 - 79,0
+2020-05-31,unknown,60 - 79,0
+2020-06-07,unknown,60 - 79,0
+2020-06-14,unknown,60 - 79,0
+2020-06-21,unknown,60 - 79,0
+2020-06-28,unknown,60 - 79,0
+2020-07-05,unknown,60 - 79,0
+2020-07-12,unknown,60 - 79,0
+2020-07-19,unknown,60 - 79,0
+2020-07-26,unknown,60 - 79,0
+up to 2020-03-01,unknown,80+,0
+2020-03-08,unknown,80+,1
+2020-03-15,unknown,80+,0
+2020-03-22,unknown,80+,0
+2020-03-29,unknown,80+,0
+2020-04-05,unknown,80+,0
+2020-04-12,unknown,80+,0
+2020-04-19,unknown,80+,0
+2020-04-26,unknown,80+,0
+2020-05-03,unknown,80+,0
+2020-05-10,unknown,80+,0
+2020-05-17,unknown,80+,0
+2020-05-24,unknown,80+,0
+2020-05-31,unknown,80+,0
+2020-06-07,unknown,80+,0
+2020-06-14,unknown,80+,0
+2020-06-21,unknown,80+,0
+2020-06-28,unknown,80+,0
+2020-07-05,unknown,80+,0
+2020-07-12,unknown,80+,0
+2020-07-19,unknown,80+,0
+2020-07-26,unknown,80+,0
+up to 2020-03-01,unknown,Unknown age,0
+2020-03-08,unknown,Unknown age,0
+2020-03-15,unknown,Unknown age,0
+2020-03-22,unknown,Unknown age,0
+2020-03-29,unknown,Unknown age,0
+2020-04-05,unknown,Unknown age,0
+2020-04-12,unknown,Unknown age,0
+2020-04-19,unknown,Unknown age,0
+2020-04-26,unknown,Unknown age,0
+2020-05-03,unknown,Unknown age,0
+2020-05-10,unknown,Unknown age,0
+2020-05-17,unknown,Unknown age,0
+2020-05-24,unknown,Unknown age,0
+2020-05-31,unknown,Unknown age,0
+2020-06-07,unknown,Unknown age,0
+2020-06-14,unknown,Unknown age,0
+2020-06-21,unknown,Unknown age,0
+2020-06-28,unknown,Unknown age,0
+2020-07-05,unknown,Unknown age,0
+2020-07-12,unknown,Unknown age,0
+2020-07-19,unknown,Unknown age,0
+2020-07-26,unknown,Unknown age,0

@@ -30,9 +30,8 @@ Only the two files that differ from the base:
                     so policies, seeds, contact matrices and schedules are
                     shared and cannot drift between arms
 
-The arms also switch off `save_coordinated_encounters` (the base keeps it on
-only so the MPI reproducibility test has a dataset to diff, which is not run
-against these) and checkpointing.
+The arms also pin `save_coordinated_encounters` off - the base is off too now,
+but the arms set it rather than inherit it - and switch off checkpointing.
 
 `random_seed` is left at the base's value in every arm. Common random numbers:
 each arm draws the same stochastic stream, so a difference between arms is the
@@ -171,11 +170,13 @@ coordinated encounters — is read straight out of `configs/config_2020_covid`
 by each arm's `simulation.yaml`, so it is shared and cannot drift between
 arms.
 
-Each arm's `simulation.yaml` also differs from the base in three places:
-`disease_file` points at the arm's own disease config,
-`save_coordinated_encounters` is `false`, and `checkpoint.enabled` is `false`.
-The base keeps the first of those on only so the MPI reproducibility test has
-a dataset to diff, which is not run against these arms.
+Each arm's `simulation.yaml` also differs from the base in two places:
+`disease_file` points at the arm's own disease config, and `checkpoint.enabled`
+is `false`. `save_coordinated_encounters` is `false` in the arms and in the
+base alike — it is by far the largest dataset a run writes, nothing downstream
+reads it, and only `test_mpi_full_reproducibility.sh` needs it on. The arms
+pin it rather than inherit it, so an arm cannot pick the base's value up by
+accident.
 
 `random_seed` is the base's in every arm. Common random numbers: each arm
 draws the same stochastic stream, so a difference between arms is the

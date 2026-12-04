@@ -1,0 +1,8 @@
+home_outbreak_status,infection_status,deaths,residents,deaths_percent,hazard_ratio_univariate,hazard_ratio_univariate_lower_95ci,hazard_ratio_univariate_upper_95ci,hazard_ratio_multivariate,hazard_ratio_multivariate_lower_95ci,hazard_ratio_multivariate_upper_95ci
+non-outbreak home,uninfected,646,2819,22.9,1.00,,,1.00,,
+non-outbreak home,symptomatic not confirmed,34,131,26.0,4.77,3.35,6.77,4.62,2.91,7.33
+outbreak home,uninfected,636,4723,13.5,2.16,1.89,2.47,2.19,1.83,2.62
+outbreak home,symptomatic not confirmed,161,433,37.2,9.95,8.21,12.1,9.88,7.01,13.9
+outbreak home,laboratory-confirmed asymptomatic,15,133,11.3,3.68,2.18,6.20,3.84,2.31,6.40
+outbreak home,laboratory-confirmed symptomatic,202,474,42.6,13.8,11.5,16.5,13.9,10.8,17.8
+any,laboratory-confirmed (asymptomatic + symptomatic),217,607,35.7,,,,,,

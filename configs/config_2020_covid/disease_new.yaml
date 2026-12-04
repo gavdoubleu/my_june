@@ -36,7 +36,7 @@ disease:
   - name: dead_icu
     value: 8
   outcome_rates_csv:
-    file: ../../data/infection_outcome_rates_covid19.csv
+    file: ../../data/data/infection_outcome_rates_covid19.csv
     age_column_index: 0
     populations:
       gp:
