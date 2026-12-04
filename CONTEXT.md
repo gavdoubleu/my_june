@@ -407,6 +407,47 @@ factor of about 2.4 — see
 The headcounts it is computed from are committed at
 `data/xlgu_outcome_row_headcount.csv`, so reweighting needs no world file.
 
+### Homeworking share
+
+The share of an XLGU's **workers** who worked from home in the past seven days
+*because of the pandemic*, as the ONS Opinions and Lifestyle Survey measures it.
+It is the headline measure of working from home here, and it is compared
+between XLGUs against **Great Britain**, not against England.
+
+It is distinct from three neighbouring quantities that are easily confused with
+it:
+
+- **Any homeworking** (ONS Labour Market Survey) counts a single day at home
+  for any reason, so it runs higher.
+- **Avoided working outside home** (YouGov) counts furloughed people, who
+  avoided the workplace without working at all.
+- **Homeworking if able** divides by workers who could have worked from home.
+  It is closer to adherence, but "able" is self-assessed.
+
+**Furlough** is a separate Measure, not part of the share. Furloughed
+employees *are* in the share's denominator, counted as workers who did not
+work from home, so the share of workers away from their workplace is the
+homeworking share plus the furlough share, not a product of the two. Evidence
+in
+[the regional evidence](data/regional_adherence_evidence/evidence.md#furlough-and-the-ons-base).
+
+### Homeworking band
+
+A group of XLGUs that share one level of time away from the workplace
+(homeworking plus furlough). There are six: **London**, **South East**,
+**North East**, **Wales**, **Scotland**, and **Rest of England** (Yorkshire
+and The Humber, North West, South West, East of England, West Midlands, East
+Midlands).
+
+London and the North East are the only XLGUs the survey evidence separates
+cleanly from Great Britain. The South East is kept apart as the
+second-highest. Wales and Scotland are kept apart because they are Nations,
+not because their levels are statistically distinct. The remaining six cannot
+be told apart and share a level.
+
+A band is a grouping for levels only. It is not a policy-setting body; the
+policy-setting unit is still the Nation.
+
 ### Expressible
 
 A Measure is Expressible when it can be stated as a Policy. The engine's only
