@@ -101,6 +101,10 @@ the result as a CSV that the evidence build reads.
       - Deviation: these are **GB** totals, and the comment's M is all
         `Normal` workers. User chose M = `Normal` at office or company
         (19,553,131 GB) on 2026-11-03.
+      - Superseded 2026-12-04 (docs/adr/0004): M = `Normal` whose
+        `primary_activity` venue is an office, matching the Policies'
+        `primary_activity.venue_type == office` selector. Column renamed
+        `normal_office`. `company` is nobody's primary venue, so no count moves.
 - [x] `Normal` workers outside office and company venues: 2.7% at other venues
       plus 21.1% with no `primary_activity`, 23.8% in all (not ~4%). Recorded
       in the PRD and the README.

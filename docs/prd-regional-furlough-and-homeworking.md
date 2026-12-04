@@ -186,9 +186,9 @@ Rate:
 - r = ((W_band + F_band) × N − H) / M, clamped to [0, 1].
 - Any clamp is recorded in the derivation table and in a YAML comment.
 - Outcome (2026-11-03): London spring gives W + F ≈ 0.91 but r = 1.127
-  unclamped, so it clamps to 1. Moving every office and company `Normal`
-  worker home reaches only (H + M) / N = 0.81 of London's workers, because
-  23.8% of `Normal` workers are outside the venue gate. South East spring is
+  unclamped, so it clamps to 1. Moving every office `Normal` worker home
+  reaches only (H + M) / N = 0.81 of London's workers, because 23.8% of
+  `Normal` workers are outside the Policies' primary-activity-venue selector. South East spring is
   0.99; every other row is below 0.91.
 
 **Derived rates live in a committed table, not only in comments.**
@@ -259,7 +259,7 @@ East lowest, as in the evidence, with the South East second.
 **Which venues empty is wrong, even when the total is right.** Furlough fell
 mostly on hospitality and retail, but those workers sit in generic `office`
 venues in this world. The merged rate puts the right number of people at home
-in each band, drawn uniformly from office and company workers. It cannot say
+in each band, drawn uniformly from office workers. It cannot say
 which kinds of workplace emptied.
 
 **Geography matches.** HMRC and ONS both assign people by home address, and so

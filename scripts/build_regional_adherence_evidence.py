@@ -585,7 +585,7 @@ def build_away_from_work_derivation(ons, furlough, summer_factor):
     W_band: ONS OPN Table 3 "All workers" worked-from-home share, member XLGUs weighted by
     world workers N. F_band: HMRC furloughed / eligible, summed over members; spring is
     ever furloughed by 30 Jun, summer is 31 Jul take-up x the UK summer factor. The Policy
-    draws on Normal workers and moves those at an office or company, so
+    draws on Normal workers and moves those whose primary venue is an office, so
     r = ((W + F) N - H) / M, clamped to [0, 1]. Self-checks fail the build.
     """
     workforce = pd.read_csv(SOURCES_DIR / WORLD_WORKFORCE_TABLE).set_index("xlgu")
@@ -610,7 +610,7 @@ def build_away_from_work_derivation(ons, furlough, summer_factor):
             furlough_share = factor * float(take_up.loc[areas, "furloughed"].sum()
                                             / take_up.loc[areas, "eligible"].sum())
             home_workers = int(workforce.loc[areas, "home_workers"].sum())
-            movable = int(workforce.loc[areas, "normal_office_or_company"].sum())
+            movable = int(workforce.loc[areas, "normal_office"].sum())
             unclamped = (((homeworking_share + furlough_share) * workers.sum() - home_workers)
                          / movable)
             rate = min(max(unclamped, 0.0), 1.0)
@@ -622,7 +622,7 @@ def build_away_from_work_derivation(ons, furlough, summer_factor):
                 "summer_furlough_factor": factor if phase == "summer" else None,
                 "away_from_work_share": homeworking_share + furlough_share,
                 "workers": int(workers.sum()), "home_workers": home_workers,
-                "normal_office_or_company": movable,
+                "normal_office": movable,
                 "rate_unclamped": unclamped, "rate": rate, "clamped": rate != unclamped,
             })
     table = pd.DataFrame(rows)

@@ -61,13 +61,39 @@ Nations on different timetables becomes several Policies.
 ### Policy
 
 One entry in a `policies.yaml` file: an instruction of the form "replace
-activity X with activity Y, optionally only at venue types Z, for people
-matching criteria C, at compliance rate R", scoped either to a symptom
-(**symptom policy**) or to a date range (**temporal policy**).
+activity X with activity Y, optionally only while the person is at venue
+types Z, for people matching criteria C, at compliance rate R", scoped either
+to a symptom (**symptom policy**) or to a date range (**temporal policy**).
 
 A Policy is the engine's vocabulary, not the government's. Several
 government announcements may collapse into one Policy, and one announcement
 may need several.
+
+### Venue gate
+
+The "only while at venue types Z" part of a Policy: the override fires only in
+a slot where the person **occupies** a venue of a listed type (or, in the
+exempt direction, does not). It is a question about where the person is at
+that moment, not about who they are.
+
+It suits closing places people visit — pubs, gyms, care-home visits — where
+whoever is inside should be elsewhere. It cannot reach an activity that
+happens somewhere else: a commute occupies a transit venue, never the
+workplace, so a venue gate on the workplace never stops the commute to it.
+
+_Avoid_: reading "at venue types Z" as "people who work or study at Z" — that
+is a **primary-activity-venue selector**.
+
+### Primary-activity-venue selector
+
+A selection criterion that picks people by the venue type of their **primary
+activity** — where they work or study. It is a fixed fact about the person, so
+it holds in every slot, whatever venue they occupy.
+
+It suits "stay away from your workplace or school" Measures, where every
+activity tied to that place, the commute included, should stop for the same
+people. A Measure of that shape is stated with a primary-activity-venue
+selector, not a **venue gate**.
 
 ### Leisure
 

@@ -17,24 +17,37 @@
 # nothing errors. Keep the two in step.
 #
 # -----------------------------------------------------------------------------
-# VERIFIED AGAINST JUNE2 47e8193 (main, 2026-08-19)
+# VERIFIED AGAINST JUNE2 4589299 (slim-events-output, 2026-12-04)
 # -----------------------------------------------------------------------------
 # This file makes assumptions about engine behaviour that are invisible in the
 # YAML. All were checked against that commit:
 #
 #   - `geo_unit.<LEVEL>` selection criteria, compared by unit name, supporting
-#     ==, != and in. src/core/config.cpp:43, PropertyType::GEO_ANCESTOR.
+#     ==, != and in. src/core/config.cpp:86, PropertyType::GEO_ANCESTOR.
 #     A bad level or unit name aborts at load naming the block.
 #   - start_date/end_date on symptom policies as well as temporal ones, via a
-#     shared ActiveWindow. include/loaders/policy_loader.h:208.
-#   - override_venue_types and exempt_venue_types, mutually exclusive; a venue
-#     type not present in the world aborts at load.
+#     shared ActiveWindow. src/loaders/policy_loader.cpp:158.
+#   - override_venue_types and exempt_venue_types, mutually exclusive
+#     (include/epidemiology/policy.h:314); a venue type not present in the
+#     world aborts at load.
 #   - applies_to is precomputed once into a bitmask, so criteria read only
-#     static person attributes. src/epidemiology/policy.cpp:323.
-#   - Both policy lists cap at 128 (kMaxPoliciesPerKind, raised in JUNE2
-#     4ffa016), enforced with a throw naming the first policy that would never
-#     take effect. One person may match at most 32 per list
-#     (kMaxApplicablePoliciesPerKind).
+#     static person attributes. src/epidemiology/policy.cpp:849.
+#   - A venue gate (override_venue_types) tests the venue the person OCCUPIES
+#     in the slot (PolicyAction::passesVenueGate, include/epidemiology/
+#     policy.h:231). A commute occupies a bus_line, tube_line or train_line,
+#     so a gate on the workplace never stops the commute to it. Measures that
+#     keep people away from a workplace or school therefore use a
+#     primary-activity-venue selector instead - docs/adr/0004.
+#   - `activities.primary_activity.venue_type` selectors are evaluated against
+#     the world when the applicability masks are built
+#     (src/epidemiology/policy.cpp:856), comparing venue-type names with ==
+#     only (`in` takes integers, not names). src/core/config.cpp:372.
+#   - Both policy lists cap at 128 (kMaxPoliciesPerKind,
+#     include/core/types.h:295), enforced with a throw naming the first policy
+#     that would never take effect. One person may match at most 32 per list
+#     (kMaxApplicablePoliciesPerKind,
+#     include/core/applicable_policy_state.h:21); exceeding it stops the run
+#     at startup naming the person.
 #
 # If the engine moves, re-check these before trusting a run.
 # -----------------------------------------------------------------------------
@@ -372,9 +385,12 @@ policies:
       end_date: "2020-03-23"
 
       # commute is overridden alongside primary_activity so that people sent
-      # home do not still board a train to a workplace they never reach.
+      # home do not still board a train to a workplace they never reach. That
+      # needs a primary-activity-venue selector in applies_to, not a venue
+      # gate: a commute occupies a transit venue, never the office, so an
+      # office gate would never stop it. Same for every Policy below that
+      # overrides commute. See docs/adr/0004.
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
 
       # [GUESS] Homeworking rose sharply but incompletely in the week before
@@ -382,6 +398,9 @@ policies:
       compliance_rate: 0.25
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -540,8 +559,11 @@ policies:
           value: "Wales"
 
     # --- School closure, by nation -------------------------------------------
-    # Schools and classrooms are both gated: a pupil's primary_activity may
-    # resolve to either. Universities are handled separately below.
+    # Selected by primary-activity venue, not by venue gate (docs/adr/0004).
+    # In this world every pupil's and teacher's primary_activity venue is a
+    # classroom; the school venue type exists but is nobody's primary venue.
+    # Teachers are therefore sent home with their pupils, and only teachers
+    # commute. Universities are handled separately below.
     #
     # England: closed 20 Mar; phased partial return from 1 Jun (Reception,
     # Year 1 and Year 6 only, with low take-up).
@@ -551,7 +573,6 @@ policies:
       end_date: "2020-06-01"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["school", "classroom"]
       replacement: "residence"
 
       # [LEGAL] Closed to all but key workers' and vulnerable children, who
@@ -559,6 +580,9 @@ policies:
       compliance_rate: 0.97
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "classroom"
         - property: "geo_unit.XLGU"
           operator: "in"
           value: ["London", "North West", "Yorkshire and The Humber",
@@ -571,7 +595,6 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["school", "classroom"]
       replacement: "residence"
 
       # [GUESS] Only three year groups were invited back and attendance among
@@ -579,6 +602,9 @@ policies:
       compliance_rate: 0.80
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "classroom"
         - property: "geo_unit.XLGU"
           operator: "in"
           value: ["London", "North West", "Yorkshire and The Humber",
@@ -593,11 +619,13 @@ policies:
       end_date: "2020-06-29"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["school", "classroom"]
       replacement: "residence"
       compliance_rate: 0.97  # [LEGAL] key-worker provision only
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "classroom"
         - property: "geo_unit.XLGU"
           operator: "=="
           value: "Wales"
@@ -608,7 +636,6 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["school", "classroom"]
       replacement: "residence"
 
       # [GUESS] Pupils attended on a rota for part of a week only, and term
@@ -616,6 +643,9 @@ policies:
       compliance_rate: 0.85
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "classroom"
         - property: "geo_unit.XLGU"
           operator: "=="
           value: "Wales"
@@ -628,11 +658,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["school", "classroom"]
       replacement: "residence"
       compliance_rate: 0.97  # [LEGAL] key-worker provision only
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "classroom"
         - property: "geo_unit.XLGU"
           operator: "=="
           value: "Scotland"
@@ -641,15 +673,22 @@ policies:
     # Universities moved to remote teaching in March and did not return to
     # in-person teaching in any nation before the autumn, so this needs no
     # nation scoping and no end date within the window.
+    # Students' primary_activity venue is a uni_groups_by_year (the university
+    # type is nobody's primary venue). No student commutes in this world, so
+    # the commute override is inert here, kept for the shape of docs/adr/0004.
     - name: "university_closure_uk"
 
       start_date: "2020-03-20"
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["university", "uni_groups_by_year"]
       replacement: "residence"
       compliance_rate: 1.0  # [LEGAL] campuses closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "uni_groups_by_year"
 
     # =========================================================================
     # 23 MAR 2020 - NATIONAL LOCKDOWN
@@ -678,8 +717,10 @@ policies:
     # Rate: r = ((W + F) x N - H) / M, clamped to [0, 1], where per band
     #   N  workers with a work_mode
     #   H  From_Home + Hybrid (already home)
-    #   M  Normal workers whose primary_activity is an office or company,
-    #      the only ones these Policies can move.
+    #   M  Normal workers whose primary_activity venue is an office, the
+    #      only ones these Policies can move (their selector is
+    #      primary_activity.venue_type == office; the company venue type is
+    #      nobody's primary venue in the run world).
     #
     # Every number is in
     #   data/regional_adherence_evidence/sources/away_from_work_derivation_first_wave.csv
@@ -701,8 +742,8 @@ policies:
     #   - The venue mix is wrong even where the total is right. 23.8% of GB
     #     Normal workers are out of reach (21.1% have no primary_activity
     #     venue; 2.7% are at a care home, classroom or hospital). Furlough and
-    #     homeworking really hit those workers too; here the office and
-    #     company workers make up their share instead.
+    #     homeworking really hit those workers too; here the office workers
+    #     make up their share instead.
     #   - Spring F is cumulative to 30 Jun, so it overstates the spring
     #     average by about 2 points (UK daily mean 8.37m against 8.86m peak).
     #   - Summer is pooled 4 Jun - 31 Jul. GB homeworking fell from about 42%
@@ -724,11 +765,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 1.0  # [GUESS] already part-remote; assumed fully remote
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Hybrid"
@@ -739,12 +782,14 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       # Clamped from 1.1274; see CLAMP above.
       compliance_rate: 1.0000  # [ONS][HMRC] W 0.6100 + F 0.2982
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -758,11 +803,13 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.9900  # [ONS][HMRC] W 0.4800 + F 0.2862
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -776,11 +823,13 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.8328  # [ONS][HMRC] W 0.3200 + F 0.2955
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -794,11 +843,13 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.8813  # [ONS][HMRC] W 0.3600 + F 0.2885
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -812,11 +863,13 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.8963  # [ONS][HMRC] W 0.3900 + F 0.2980
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -830,11 +883,13 @@ policies:
       end_date: "2020-06-04"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.8984  # [ONS][HMRC] W 0.3969 + F 0.2999
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -849,11 +904,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.9087  # [ONS][HMRC] W 0.5000 + F 0.2464
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -867,11 +924,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.8021  # [ONS][HMRC] W 0.4300 + F 0.2032
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -885,11 +944,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.6574  # [ONS][HMRC] W 0.3100 + F 0.1865
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -903,11 +964,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.7719  # [ONS][HMRC] W 0.3600 + F 0.2145
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -921,11 +984,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.7319  # [ONS][HMRC] W 0.3600 + F 0.2125
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
@@ -939,11 +1004,13 @@ policies:
       end_date: "2020-07-31"
 
       override_activities: ["primary_activity", "commute"]
-      override_venue_types: ["company", "office"]
       replacement: "residence"
       compliance_rate: 0.6904  # [ONS][HMRC] W 0.3483 + F 0.2001
 
       applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "office"
         - property: "properties.work_mode"
           operator: "=="
           value: "Normal"
