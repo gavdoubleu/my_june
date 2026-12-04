@@ -93,8 +93,10 @@ has no multiplier of any kind, so none can be approximated by replacement.
 | --- | --- | --- |
 | Face coverings, transport | 15 Jun England, 22 Jun Scotland | transmission multiplier |
 | Face coverings, shops | 10 Jul Scotland, 24 Jul England | transmission multiplier |
-| 2m rule, and 23 Jun relaxation to "1m+" | throughout | contact scaling |
-| Rule of 6 and gathering-size limits | 14 Sep (outside window) | group-size cap |
+| Face coverings, expanded indoor settings (cinemas, places of worship, etc.) | from 24 Sep England, similar dates other nations | transmission multiplier |
+| 2m rule, and 23 Jun relaxation to "1m+" | throughout, incl. second wave | contact scaling |
+| Rule of 6 and gathering-size limits (indoor/outdoor caps varying by tier/level) | 14 Sep onward, reappears each roadmap step | group-size cap |
+| Hospitality curfews (10pm England/Scotland/Wales, 11pm NI) | from 22 Sep 2020, tier-dependent thereafter | intra-day (partial-day) venue closure — `ActiveWindow` grants whole days only, so a venue can be open or closed for a day, never open until a clock time and closed after it |
 
 ---
 
@@ -104,8 +106,9 @@ has no multiplier of any kind, so none can be approximated by replacement.
 | --- | --- | --- |
 | NHS Test & Trace contact isolation | 28 May onward | contact tracing; isolating a person because of *another* person's test result |
 | Household support bubbles | 13 Jun England | a household-pairing concept, and dynamic criteria as in §1 |
+| Christmas bubbles (up to 3 households mixing indoors) | 23–27 Dec 2020 (England/Scotland/Wales; NI similar) | same household-pairing concept as support bubbles, plus a 3-way (not pairwise) grouping |
 
-Both fail the same precomputed-criteria limit as whole-household isolation.
+All three fail the same precomputed-criteria limit as whole-household isolation.
 
 ---
 
@@ -154,3 +157,53 @@ which offers only `pub`, `gym`, `cinema`, `grocery` for leisure.
   `pub` where they behave similarly, otherwise absent.
 
 Adding these needs world-building changes, not policy changes.
+
+---
+
+## 7. Tier and alert-level systems (Oct 2020 – Apr 2021)
+
+**Measure.** England's 3-tier system (14 Oct), then Tier 4 (20 Dec); Scotland's
+0–4 local-levels system (Nov 2020); Wales's 4-level alert system (21 Dec) —
+each assigns a bundle of restrictions per local authority area, reviewed and
+reassigned periodically as case rates changed. See
+`docs/covid_uk_policy_timeline.txt`, "Autumn 2020 – April 2021 extension".
+
+**What is expressible.** Area assignment itself is not the problem: `applies_to`
+supports `geo_unit.<LEVEL>` (`geo_unit.XLGU` and equivalents), a static
+per-person ancestor-geography criterion resolved once and cached
+(`config.h:66`, `buildGeoAncestorMask`). A `TemporalPolicy` scoped to the local
+authorities in Tier 3 for the weeks they were in Tier 3 is a legitimate
+`applies_to` + `ActiveWindow` pairing, the same shape as any other policy in
+`policies.yaml`.
+
+**Why the bundle still cannot be expressed.** A tier is not one restriction but
+several, layered: venue closures (expressible — override_venue_types), plus a
+household-mixing ban and a hospitality curfew, which hit limits already
+recorded above:
+
+- No household mixing indoors — the same dynamic, per-timestep criterion
+  problem as §1 (whole-household isolation) and §4 (bubbles): "mixing" needs
+  to know who a person is currently near, not a static attribute.
+- Hospitality curfew (10pm/11pm) — partial-day venue closure, §3.
+- Gathering-size caps carried into tiers (Rule of 6 remains the baseline in
+  the lowest tier) — group-size cap, §3.
+
+So a tier can be *approximated* only by its venue-closure component (as the
+config already does for indoor/outdoor operation, §5); the mixing-ban and
+curfew components are omitted the same way household isolation and bubbles
+are, not approximated.
+
+**Scale problem, separate from expressibility.** Tiers were reassigned by area
+roughly fortnightly (England) or more often (Scotland's local levels).
+Expressing that faithfully means one `TemporalPolicy` per area per tier-window,
+which is exactly what [ADR 0001](adr/0001-nation-divergence-as-policy-filters.md)'s
+29/32-slot count is already straining against for the *first* wave's nation-filtered
+policies alone. This mission does not resolve the cap (see its "Out
+of scope"); flagged here because tiers make the cap binding in a new way —
+not one national policy needing one slot, but potentially dozens of
+area-scoped ones.
+
+**What would fix it.** The curfew and mixing-ban components need the same
+engine changes as §1, §3 and §4 (dynamic per-timestep criteria, a time-of-day
+gate on `PolicyAction`, a group-size cap). The area-assignment mechanism
+itself needs nothing new.

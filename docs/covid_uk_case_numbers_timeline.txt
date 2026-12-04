@@ -181,3 +181,102 @@ For the **pre-lockdown story**, the UK COVID Inquiry is unusually useful because
 [5]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19englandandwales/deathsoccurringinmarch2020?utm_source=chatgpt.com "Deaths involving COVID-19, England and Wales - Office for National Statistics"
 [6]: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19uk/latest?utm_source=chatgpt.com "Deaths involving COVID-19, UK - Office for National Statistics"
 [7]: https://www.gov.uk/government/publications/covid-19-track-coronavirus-cases?utm_source=chatgpt.com "COVID-19: track coronavirus cases - GOV.UK"
+
+---
+
+## Autumn 2020 – April 2021 extension: headline milestones only (daily series not yet extracted)
+
+For [[mission_second_wave_sources]]'s category 2. This is a milestone anchor, not
+a rebuilt daily table like the March 2020 section above — the full daily
+by-nation/by-XLGU series for this window has now been pulled from the UKHSA
+archive the same way `data/infection_seeds_evidence/cases_by_xlgu.csv` did for
+the first wave (see the "further correction" note above); that was category 6's
+job (validation series), done 2026-09-10 — see
+`data/infection_seeds_evidence/README.md`'s "Second-wave extension" section.
+The milestone rows below are not re-derived from it here.
+
+| Date          | UK daily cases | UK daily deaths (within 28 days of positive test) | Context |
+|---------------|----------------|-----------------------------------------------------|---------|
+| late Sep 2020 | ~6,000/day, doubling ~weekly | — | Cases doubling roughly every 7 days through September. ([Reuters/press reporting][C1]) |
+| 31 Oct 2020   | ~21,900 announced at 2nd-lockdown press conference; CMO cited ~51,900/day "and rising" as the modelled current rate, not the reported count | — | England 2nd lockdown announced. ([Reuters][C2]) |
+| 8 Jan 2021    | **68,053** (then a pandemic-era record) | 1,325 | Peak of the Alpha-variant surge, two days after the 3rd lockdown started. ([press reporting, multiple outlets][C3]) |
+| 19–20 Jan 2021| ~33,000s, falling | **1,820** (record) | Deaths peak lags the case peak by ~11 days, consistent with the reporting-to-death interval. ([press reporting][C3]) |
+| through Apr 2021 | falling | falling | Roadmap reopening (P10-P13 in `docs/covid_uk_policy_timeline.txt`) proceeds against a declining case/death background. |
+
+**Provenance caveat:** [C1]-[C3] are contemporaneous news reporting of the
+official daily dashboard figures, not the archive itself — good enough to
+anchor the shape of the curve for this source-gathering pass, but not the
+config-facing series. That now comes from the UKHSA archive
+(https://ukhsa-dashboard.data.gov.uk/covid-19-archive-data-download) and ONS
+occurrence-basis deaths, per ADR 0002, exactly as the first wave's series was
+built — `data/infection_seeds_evidence/deaths_by_xlgu.csv` and
+`cases_by_xlgu.csv`, extended through 30 April 2021 by category 6.
+
+[C1]: https://gulfnews.com/world/europe/uk-reports-highest-daily-covid-19-cases-since-february-1.1623317626224 — corroborates the doubling-time framing; the specific "~50,000 by mid-October if unchecked" warning is widely reported from SAGE advice in September 2020.
+[C2]: https://www.globalnews.ca/news/7460727/coronavirus-lockdown-britain-cases/ and contemporaneous BBC/Reuters coverage of the 31 Oct 2020 announcement — CMO Chris Whitty cited a modelled ~51,900 cases/day estimate distinct from the lower reported daily count at that press conference.
+[C3]: https://www.globalsecurity.org/security/library/news/2021/01/sec-210120-spa02.htm (1,820 deaths, 20 Jan 2021) and https://www.pressreader.com/uk/metro-uk/20210114/281479279057528 (record daily figures through mid-January) — both syndicating the official coronavirus.data.gov.uk dashboard's contemporaneous daily figures.
+
+#### Uncertainties
+
+- All three milestone rows need re-verifying against the UKHSA archive or
+  the National Archives' snapshot of the retired dashboard directly — press
+  reporting is used here only to fix the shape of the curve, not as the
+  citable source for a config-facing number.
+- ~~No Scotland/Wales/NI breakdown gathered for this window yet~~ **Closed for
+  deaths and cases** by category 6's `data/infection_seeds_evidence/` extension
+  (Wales, Scotland by XLGU; Northern Ireland stays out of scope). These
+  milestone rows themselves are still UK-total press figures, not re-derived
+  from it.
+- Hospital admissions and ONS occurrence-basis deaths (as opposed to
+  within-28-days-of-positive-test deaths) not looked at for this window.
+
+### Re-verification against the live UKHSA archive API (2026-09-10)
+
+The retired `coronavirus.data.gov.uk` API (used for the March 2020 section
+above) is decommissioned — `api.coronavirus.data.gov.uk` no longer resolves.
+Its replacement, the UKHSA data dashboard API
+(`api.ukhsa-dashboard.data.gov.uk`), is queryable directly and was used to
+check the milestone rows above. Two structural facts change what "verified"
+means for this window:
+
+- **The replacement API is England-only.** Its `Nation` geography type has
+  a single geography, `England` — Scotland, Wales and NI dropped out when
+  UKHSA took over from the four-nation coronavirus dashboard in Dec 2023.
+  There is no UK-total figure to pull for this window; a UK total still
+  needs the National Archives' snapshot of the retired dashboard.
+- **The metric basis differs from the press figures above.** The archive
+  exposes `COVID-19_cases_casesByDay` (cases **by specimen date**, England)
+  and `COVID-19_deaths_ONSByDay` (deaths **by date of occurrence**, ONS
+  basis, England) — not the "by publish date" / "within 28 days of a
+  positive test" UK figures the press milestones quote. Specimen-date and
+  occurrence-date series peak earlier than report-date series and are not
+  directly comparable to the numbers above.
+
+England figures pulled from the archive API for the same dates:
+
+| Date        | England cases (by specimen date) | England deaths (ONS, by date of occurrence) |
+|-------------|----------------------------------:|---------------------------------------------:|
+| 13 Sep 2020 | 1,722 | — |
+| 20 Sep 2020 | 4,652 | — |
+| 27 Sep 2020 | 6,084 | — |
+| 31 Oct 2020 | 14,565 | — |
+| 8 Jan 2021  | 43,494 | — |
+| 19 Jan 2021 | — | 1,328 |
+| 20 Jan 2021 | — | 1,237 |
+
+This corroborates the shape the press milestones claimed without matching
+their numbers: cases roughly 3.5× over 13–27 Sep (consistent with "doubling
+~weekly" over that fortnight), and England's ONS-occurrence death series
+already past its local peak by 19–20 Jan rather than peaking there — as
+expected, since occurrence-date deaths lead report-date deaths, which is
+what the press figures used. Queried via
+`https://api.ukhsa-dashboard.data.gov.uk/themes/infectious_disease/sub_themes/respiratory/topics/COVID-19/geography_types/Nation/geographies/England/metrics/{COVID-19_cases_casesByDay,COVID-19_deaths_ONSByDay}?date=<date>&format=json`
+(API docs: <https://api.ukhsa-dashboard.data.gov.uk/api/swagger/>).
+
+**Consequence for category 6 (validation series):** these two metrics are
+exactly the England-level, occurrence/specimen-date series ADR 0002 wants —
+pull them by date range for the full window rather than re-deriving from
+the retired dashboard's archive download. Scotland/Wales/NI still need
+their own national sources (NRS for Scotland, as already used above; Public
+Health Wales and NI's DoH dashboards for the other two) since the UKHSA API
+no longer carries them.

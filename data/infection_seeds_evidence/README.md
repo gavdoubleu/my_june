@@ -9,6 +9,28 @@ definitions fixed by
 consumed by
 [prd-february-2020-seeding-schedule.md](../../docs/prd-february-2020-seeding-schedule.md).
 
+## Second-wave extension (2026-09-10)
+
+[mission_second_wave_sources.md](../../docs/missions/mission_second_wave_sources.md)'s
+category 6 (validation series) widened `deaths_by_xlgu.csv`'s primary series and
+`cases_by_xlgu.csv` from 2020-only to **2020-01-01–2021-04-30**, on the same
+`source_id`s, definitions and area conventions ADR 0002 already fixed — no new
+directory, no new decision, just more of the same daily archive extract. All
+eleven XLGUs now have daily deaths and cases through 30 April 2021.
+
+This also closed a gap the first-wave build recorded as unsolved: `cases_by_xlgu.csv`
+was nine English regions only, because the first-wave build assumed no Welsh or
+Scottish case series existed at comparable footing. It does —
+`nation_newCasesBySpecimenDate.csv` is in the same archive `cases.zip` the regional
+file came from, giving Wales and Scotland daily specimen-date cases (`source_id =
+ukhsa_archive_cases_specimen_nation`). Northern Ireland remains out of scope.
+
+Not extended: the corroborating series (`ons_lahb_occurrences`,
+`ons_local_area_deprivation_2020-08-15`, `nomis_nm161_2020`, the NRS age/location
+tables) are first-wave-vintage releases with no equivalent second-wave edition
+gathered here — they stay as first-wave corroboration only, unlabelled beyond
+what they already say.
+
 ## Layout
 
 | File | What it is |
@@ -99,9 +121,9 @@ Known gaps:
 - **The UKHSA archive's own age files are empty.** Every value in
   `region_newDeaths28DaysByDeathDateAgeDemographics.csv` and its nation
   counterpart is blank, for all 10,920 rows. They are not extracted.
-- **No Welsh or Scottish case series here.** `cases_by_xlgu.csv` is nine English
-  regions. Neither Wales nor Scotland is an English region and the dashboard's
-  case series for them is not on the same footing.
+- ~~No Welsh or Scottish case series here~~ **Closed 2026-09-10.** See the
+  second-wave extension note above: `nation_newCasesBySpecimenDate.csv` gives
+  both, on the same specimen-date basis as the regional series.
 - **Northern Ireland** appears in the UKHSA extracts verbatim and in none of the
   derived tables.
 

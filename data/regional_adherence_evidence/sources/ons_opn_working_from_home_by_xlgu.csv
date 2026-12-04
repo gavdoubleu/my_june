@@ -1,0 +1,118 @@
+xlgu,period_start,period_end,answer,percent,ci_low,ci_high
+Great Britain,2020-03-20,2020-05-31,"Yes, worked from home",44,42,45
+Great Britain,2020-03-20,2020-05-31,Not able to work from home,31,29,32
+Great Britain,2020-03-20,2020-05-31,"No, did not work from home",26,24,27
+North East,2020-03-20,2020-05-31,"Yes, worked from home",32,25,40
+North East,2020-03-20,2020-05-31,Not able to work from home,34,27,42
+North East,2020-03-20,2020-05-31,"No, did not work from home",33,26,40
+North West,2020-03-20,2020-05-31,"Yes, worked from home",40,36,45
+North West,2020-03-20,2020-05-31,Not able to work from home,37,32,42
+North West,2020-03-20,2020-05-31,"No, did not work from home",23,19,27
+Yorkshire and The Humber,2020-03-20,2020-05-31,"Yes, worked from home",43,38,48
+Yorkshire and The Humber,2020-03-20,2020-05-31,Not able to work from home,31,26,36
+Yorkshire and The Humber,2020-03-20,2020-05-31,"No, did not work from home",26,22,31
+East Midlands,2020-03-20,2020-05-31,"Yes, worked from home",37,30,43
+East Midlands,2020-03-20,2020-05-31,Not able to work from home,37,31,44
+East Midlands,2020-03-20,2020-05-31,"No, did not work from home",26,21,32
+West Midlands,2020-03-20,2020-05-31,"Yes, worked from home",39,34,45
+West Midlands,2020-03-20,2020-05-31,Not able to work from home,33,27,38
+West Midlands,2020-03-20,2020-05-31,"No, did not work from home",28,23,33
+East of England,2020-03-20,2020-05-31,"Yes, worked from home",39,34,45
+East of England,2020-03-20,2020-05-31,Not able to work from home,32,27,37
+East of England,2020-03-20,2020-05-31,"No, did not work from home",28,24,33
+London,2020-03-20,2020-05-31,"Yes, worked from home",61,56,66
+London,2020-03-20,2020-05-31,Not able to work from home,19,15,23
+London,2020-03-20,2020-05-31,"No, did not work from home",20,16,24
+South East,2020-03-20,2020-05-31,"Yes, worked from home",48,44,52
+South East,2020-03-20,2020-05-31,Not able to work from home,28,24,32
+South East,2020-03-20,2020-05-31,"No, did not work from home",24,20,28
+South West,2020-03-20,2020-05-31,"Yes, worked from home",40,35,45
+South West,2020-03-20,2020-05-31,Not able to work from home,32,27,37
+South West,2020-03-20,2020-05-31,"No, did not work from home",28,23,33
+England,2020-03-20,2020-05-31,"Yes, worked from home",44,43,46
+England,2020-03-20,2020-05-31,Not able to work from home,30,29,32
+England,2020-03-20,2020-05-31,"No, did not work from home",25,24,27
+Wales,2020-03-20,2020-05-31,"Yes, worked from home",36,31,42
+Wales,2020-03-20,2020-05-31,Not able to work from home,36,31,42
+Wales,2020-03-20,2020-05-31,"No, did not work from home",27,22,33
+Scotland,2020-03-20,2020-05-31,"Yes, worked from home",39,34,44
+Scotland,2020-03-20,2020-05-31,Not able to work from home,32,27,37
+Scotland,2020-03-20,2020-05-31,"No, did not work from home",29,24,34
+Great Britain,2020-06-04,2020-08-02,"Yes, worked from home",38,37,40
+Great Britain,2020-06-04,2020-08-02,Not able to work from home,31,29,32
+Great Britain,2020-06-04,2020-08-02,"No, did not work from home",31,29,32
+North East,2020-06-04,2020-08-02,"Yes, worked from home",31,24,38
+North East,2020-06-04,2020-08-02,Not able to work from home,33,26,41
+North East,2020-06-04,2020-08-02,"No, did not work from home",36,29,44
+North West,2020-06-04,2020-08-02,"Yes, worked from home",36,32,41
+North West,2020-06-04,2020-08-02,Not able to work from home,32,27,37
+North West,2020-06-04,2020-08-02,"No, did not work from home",32,27,36
+Yorkshire and The Humber,2020-06-04,2020-08-02,"Yes, worked from home",36,30,42
+Yorkshire and The Humber,2020-06-04,2020-08-02,Not able to work from home,33,28,39
+Yorkshire and The Humber,2020-06-04,2020-08-02,"No, did not work from home",30,25,36
+East Midlands,2020-06-04,2020-08-02,"Yes, worked from home",37,31,43
+East Midlands,2020-06-04,2020-08-02,Not able to work from home,35,29,42
+East Midlands,2020-06-04,2020-08-02,"No, did not work from home",28,22,33
+West Midlands,2020-06-04,2020-08-02,"Yes, worked from home",32,26,38
+West Midlands,2020-06-04,2020-08-02,Not able to work from home,32,26,38
+West Midlands,2020-06-04,2020-08-02,"No, did not work from home",36,30,42
+East of England,2020-06-04,2020-08-02,"Yes, worked from home",35,30,40
+East of England,2020-06-04,2020-08-02,Not able to work from home,32,26,37
+East of England,2020-06-04,2020-08-02,"No, did not work from home",33,28,38
+London,2020-06-04,2020-08-02,"Yes, worked from home",50,45,55
+London,2020-06-04,2020-08-02,Not able to work from home,20,15,24
+London,2020-06-04,2020-08-02,"No, did not work from home",30,25,35
+South East,2020-06-04,2020-08-02,"Yes, worked from home",43,38,47
+South East,2020-06-04,2020-08-02,Not able to work from home,29,25,33
+South East,2020-06-04,2020-08-02,"No, did not work from home",28,24,32
+South West,2020-06-04,2020-08-02,"Yes, worked from home",33,28,38
+South West,2020-06-04,2020-08-02,Not able to work from home,39,34,45
+South West,2020-06-04,2020-08-02,"No, did not work from home",28,24,33
+England,2020-06-04,2020-08-02,"Yes, worked from home",39,37,40
+England,2020-06-04,2020-08-02,Not able to work from home,31,29,32
+England,2020-06-04,2020-08-02,"No, did not work from home",31,29,32
+Wales,2020-06-04,2020-08-02,"Yes, worked from home",36,29,42
+Wales,2020-06-04,2020-08-02,Not able to work from home,31,25,37
+Wales,2020-06-04,2020-08-02,"No, did not work from home",33,27,39
+Scotland,2020-06-04,2020-08-02,"Yes, worked from home",36,31,41
+Scotland,2020-06-04,2020-08-02,Not able to work from home,32,26,37
+Scotland,2020-06-04,2020-08-02,"No, did not work from home",32,27,37
+Great Britain,2021-01-07,2021-03-28,"Yes, worked from home",44,43,45
+Great Britain,2021-01-07,2021-03-28,Not able to work from home,30,29,31
+Great Britain,2021-01-07,2021-03-28,"No, did not work from home",26,25,27
+North East,2021-01-07,2021-03-28,"Yes, worked from home",36,33,40
+North East,2021-01-07,2021-03-28,Not able to work from home,35,32,39
+North East,2021-01-07,2021-03-28,"No, did not work from home",28,25,32
+North West,2021-01-07,2021-03-28,"Yes, worked from home",38,36,41
+North West,2021-01-07,2021-03-28,Not able to work from home,32,30,34
+North West,2021-01-07,2021-03-28,"No, did not work from home",30,28,32
+Yorkshire and The Humber,2021-01-07,2021-03-28,"Yes, worked from home",41,38,43
+Yorkshire and The Humber,2021-01-07,2021-03-28,Not able to work from home,31,29,33
+Yorkshire and The Humber,2021-01-07,2021-03-28,"No, did not work from home",28,26,31
+East Midlands,2021-01-07,2021-03-28,"Yes, worked from home",38,36,41
+East Midlands,2021-01-07,2021-03-28,Not able to work from home,33,30,35
+East Midlands,2021-01-07,2021-03-28,"No, did not work from home",29,27,31
+West Midlands,2021-01-07,2021-03-28,"Yes, worked from home",39,37,41
+West Midlands,2021-01-07,2021-03-28,Not able to work from home,33,30,35
+West Midlands,2021-01-07,2021-03-28,"No, did not work from home",28,26,31
+East of England,2021-01-07,2021-03-28,"Yes, worked from home",45,43,47
+East of England,2021-01-07,2021-03-28,Not able to work from home,30,28,32
+East of England,2021-01-07,2021-03-28,"No, did not work from home",25,23,27
+London,2021-01-07,2021-03-28,"Yes, worked from home",63,61,65
+London,2021-01-07,2021-03-28,Not able to work from home,19,17,20
+London,2021-01-07,2021-03-28,"No, did not work from home",19,17,20
+South East,2021-01-07,2021-03-28,"Yes, worked from home",46,44,48
+South East,2021-01-07,2021-03-28,Not able to work from home,29,27,31
+South East,2021-01-07,2021-03-28,"No, did not work from home",25,24,27
+South West,2021-01-07,2021-03-28,"Yes, worked from home",38,36,40
+South West,2021-01-07,2021-03-28,Not able to work from home,33,31,36
+South West,2021-01-07,2021-03-28,"No, did not work from home",28,26,30
+England,2021-01-07,2021-03-28,"Yes, worked from home",45,44,46
+England,2021-01-07,2021-03-28,Not able to work from home,29,28,30
+England,2021-01-07,2021-03-28,"No, did not work from home",26,25,27
+Wales,2021-01-07,2021-03-28,"Yes, worked from home",38,32,43
+Wales,2021-01-07,2021-03-28,Not able to work from home,32,27,38
+Wales,2021-01-07,2021-03-28,"No, did not work from home",30,24,35
+Scotland,2021-01-07,2021-03-28,"Yes, worked from home",40,36,43
+Scotland,2021-01-07,2021-03-28,Not able to work from home,36,32,40
+Scotland,2021-01-07,2021-03-28,"No, did not work from home",25,21,28

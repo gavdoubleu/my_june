@@ -2747,3 +2747,1083 @@ date,area_type,area_code,area_name,metric,metric_name,value
 2020-12-31,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
 2020-12-31,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
 2020-12-31,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-01,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-01,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,67.0
+2021-01-01,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,127.0
+2021-01-01,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-01-01,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-01-01,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-01-01,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-01-01,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-01-01,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,144.0
+2021-01-02,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,100.0
+2021-01-02,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-01-02,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,165.0
+2021-01-02,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,42.0
+2021-01-02,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,60.0
+2021-01-02,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-01-02,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,70.0
+2021-01-02,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,66.0
+2021-01-02,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,147.0
+2021-01-03,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,73.0
+2021-01-03,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-01-03,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-01-03,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,147.0
+2021-01-03,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-01-03,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-01-03,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,49.0
+2021-01-03,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,108.0
+2021-01-03,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,145.0
+2021-01-04,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,178.0
+2021-01-04,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-04,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,120.0
+2021-01-04,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-01-04,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-01-04,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-01-04,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-01-04,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-01-04,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,173.0
+2021-01-05,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,166.0
+2021-01-05,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-01-05,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,88.0
+2021-01-05,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-01-05,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-01-05,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-01-05,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,140.0
+2021-01-05,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,65.0
+2021-01-05,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,190.0
+2021-01-06,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,175.0
+2021-01-06,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,126.0
+2021-01-06,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,65.0
+2021-01-06,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-01-06,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-01-06,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,206.0
+2021-01-06,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,87.0
+2021-01-06,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-01-06,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,101.0
+2021-01-07,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-07,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-01-07,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-01-07,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-01-07,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,93.0
+2021-01-07,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,201.0
+2021-01-07,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,153.0
+2021-01-07,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-01-07,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,194.0
+2021-01-08,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,189.0
+2021-01-08,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,135.0
+2021-01-08,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-08,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-01-08,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,108.0
+2021-01-08,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-01-08,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,94.0
+2021-01-08,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-01-08,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,202.0
+2021-01-09,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,46.0
+2021-01-09,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-01-09,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-01-09,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,106.0
+2021-01-09,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,196.0
+2021-01-09,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,109.0
+2021-01-09,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,87.0
+2021-01-09,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,183.0
+2021-01-09,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,170.0
+2021-01-10,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,192.0
+2021-01-10,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,201.0
+2021-01-10,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-01-10,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-01-10,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-01-10,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,203.0
+2021-01-10,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,116.0
+2021-01-10,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-01-10,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,103.0
+2021-01-11,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-01-11,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,113.0
+2021-01-11,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,218.0
+2021-01-11,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-01-11,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,136.0
+2021-01-11,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-01-11,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,81.0
+2021-01-11,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,198.0
+2021-01-11,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,169.0
+2021-01-12,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,211.0
+2021-01-12,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,84.0
+2021-01-12,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,191.0
+2021-01-12,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,72.0
+2021-01-12,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,133.0
+2021-01-12,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,278.0
+2021-01-12,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-01-12,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,100.0
+2021-01-12,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-01-13,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-01-13,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-01-13,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,66.0
+2021-01-13,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,136.0
+2021-01-13,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,106.0
+2021-01-13,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,243.0
+2021-01-13,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,105.0
+2021-01-13,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,219.0
+2021-01-13,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,184.0
+2021-01-14,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,177.0
+2021-01-14,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,215.0
+2021-01-14,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,94.0
+2021-01-14,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,46.0
+2021-01-14,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,265.0
+2021-01-14,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-01-14,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,130.0
+2021-01-14,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-01-14,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,119.0
+2021-01-15,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,76.0
+2021-01-15,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,121.0
+2021-01-15,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,241.0
+2021-01-15,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,75.0
+2021-01-15,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-01-15,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,122.0
+2021-01-15,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,98.0
+2021-01-15,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,190.0
+2021-01-15,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,194.0
+2021-01-16,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,212.0
+2021-01-16,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,200.0
+2021-01-16,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,100.0
+2021-01-16,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,129.0
+2021-01-16,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,96.0
+2021-01-16,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-01-16,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-01-16,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,118.0
+2021-01-16,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,271.0
+2021-01-17,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,123.0
+2021-01-17,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-01-17,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,274.0
+2021-01-17,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,129.0
+2021-01-17,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-17,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,84.0
+2021-01-17,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,208.0
+2021-01-17,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,101.0
+2021-01-17,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,212.0
+2021-01-18,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-18,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,223.0
+2021-01-18,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,181.0
+2021-01-18,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-01-18,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,293.0
+2021-01-18,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-01-18,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-18,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,142.0
+2021-01-18,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,134.0
+2021-01-19,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,155.0
+2021-01-19,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,129.0
+2021-01-19,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,98.0
+2021-01-19,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,81.0
+2021-01-19,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-19,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,294.0
+2021-01-19,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,228.0
+2021-01-19,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,187.0
+2021-01-19,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-20,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,103.0
+2021-01-20,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,206.0
+2021-01-20,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,194.0
+2021-01-20,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-01-20,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,110.0
+2021-01-20,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-01-20,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,127.0
+2021-01-20,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,140.0
+2021-01-20,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,248.0
+2021-01-21,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,125.0
+2021-01-21,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,77.0
+2021-01-21,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,246.0
+2021-01-21,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-21,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,141.0
+2021-01-21,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-01-21,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,200.0
+2021-01-21,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-01-21,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,197.0
+2021-01-22,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,176.0
+2021-01-22,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-01-22,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,193.0
+2021-01-22,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,149.0
+2021-01-22,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-01-22,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,105.0
+2021-01-22,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,240.0
+2021-01-22,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-01-22,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,144.0
+2021-01-23,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,145.0
+2021-01-23,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,238.0
+2021-01-23,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,67.0
+2021-01-23,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-01-23,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-23,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,143.0
+2021-01-23,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,170.0
+2021-01-23,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,174.0
+2021-01-23,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-01-24,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,93.0
+2021-01-24,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,173.0
+2021-01-24,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,161.0
+2021-01-24,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-24,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,42.0
+2021-01-24,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,124.0
+2021-01-24,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,201.0
+2021-01-24,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,129.0
+2021-01-24,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-01-25,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-01-25,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,138.0
+2021-01-25,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,234.0
+2021-01-25,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,113.0
+2021-01-25,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,139.0
+2021-01-25,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-01-25,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,80.0
+2021-01-25,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,169.0
+2021-01-25,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,164.0
+2021-01-26,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,94.0
+2021-01-26,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,145.0
+2021-01-26,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,137.0
+2021-01-26,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-26,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,218.0
+2021-01-26,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,125.0
+2021-01-26,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-01-26,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-26,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,132.0
+2021-01-27,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,146.0
+2021-01-27,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-27,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-01-27,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,231.0
+2021-01-27,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-27,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,117.0
+2021-01-27,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,166.0
+2021-01-27,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,151.0
+2021-01-27,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,97.0
+2021-01-28,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-01-28,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,179.0
+2021-01-28,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,136.0
+2021-01-28,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-28,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-01-28,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,131.0
+2021-01-28,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,227.0
+2021-01-28,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-01-28,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,149.0
+2021-01-29,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,189.0
+2021-01-29,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,85.0
+2021-01-29,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,46.0
+2021-01-29,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,120.0
+2021-01-29,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,138.0
+2021-01-29,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-01-29,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,93.0
+2021-01-29,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,139.0
+2021-01-29,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,143.0
+2021-01-30,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,108.0
+2021-01-30,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,131.0
+2021-01-30,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-01-30,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-01-30,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-01-30,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,85.0
+2021-01-30,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,111.0
+2021-01-30,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,121.0
+2021-01-30,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,190.0
+2021-01-31,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,112.0
+2021-01-31,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-01-31,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,61.0
+2021-01-31,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,132.0
+2021-01-31,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,152.0
+2021-01-31,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,73.0
+2021-01-31,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,115.0
+2021-01-31,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-01-31,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,133.0
+2021-02-01,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-02-01,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,115.0
+2021-02-01,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,114.0
+2021-02-01,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,65.0
+2021-02-01,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,164.0
+2021-02-01,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-02-01,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,137.0
+2021-02-01,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-01,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,118.0
+2021-02-02,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-02-02,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-02,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-02-02,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,100.0
+2021-02-02,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,156.0
+2021-02-02,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,113.0
+2021-02-02,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,122.0
+2021-02-02,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,111.0
+2021-02-02,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-02-03,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-02-03,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,127.0
+2021-02-03,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,124.0
+2021-02-03,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,153.0
+2021-02-03,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-03,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,102.0
+2021-02-03,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-03,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,123.0
+2021-02-03,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-02-04,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,98.0
+2021-02-04,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-02-04,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,115.0
+2021-02-04,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-02-04,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-02-04,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,107.0
+2021-02-04,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,108.0
+2021-02-04,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,82.0
+2021-02-04,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,66.0
+2021-02-05,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-02-05,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-02-05,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,107.0
+2021-02-05,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-02-05,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,113.0
+2021-02-05,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-05,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,127.0
+2021-02-05,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-02-05,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-06,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,91.0
+2021-02-06,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,65.0
+2021-02-06,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-06,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-02-06,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,42.0
+2021-02-06,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,133.0
+2021-02-06,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,102.0
+2021-02-06,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,89.0
+2021-02-06,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-02-07,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,71.0
+2021-02-07,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,84.0
+2021-02-07,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,92.0
+2021-02-07,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-07,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-07,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,88.0
+2021-02-07,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-07,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,106.0
+2021-02-07,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,96.0
+2021-02-08,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,113.0
+2021-02-08,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,60.0
+2021-02-08,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,98.0
+2021-02-08,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-08,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,104.0
+2021-02-08,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-02-08,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-08,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,105.0
+2021-02-08,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-02-09,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,91.0
+2021-02-09,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,77.0
+2021-02-09,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-02-09,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-09,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,95.0
+2021-02-09,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-02-09,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,54.0
+2021-02-09,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,98.0
+2021-02-09,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-10,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,103.0
+2021-02-10,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-02-10,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,106.0
+2021-02-10,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-10,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-02-10,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,74.0
+2021-02-10,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-02-10,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-02-10,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,85.0
+2021-02-11,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-02-11,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,64.0
+2021-02-11,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,86.0
+2021-02-11,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,93.0
+2021-02-11,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,79.0
+2021-02-11,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-11,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-02-11,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,99.0
+2021-02-11,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-02-12,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-02-12,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,90.0
+2021-02-12,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-02-12,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,52.0
+2021-02-12,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,71.0
+2021-02-12,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,72.0
+2021-02-12,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,60.0
+2021-02-12,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-02-12,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-02-13,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-02-13,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-02-13,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-02-13,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-02-13,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-13,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,89.0
+2021-02-13,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-02-13,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-02-13,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-02-14,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,74.0
+2021-02-14,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-02-14,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-02-14,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,74.0
+2021-02-14,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-02-14,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,83.0
+2021-02-14,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-02-14,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,65.0
+2021-02-14,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-02-15,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-02-15,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,71.0
+2021-02-15,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,81.0
+2021-02-15,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,76.0
+2021-02-15,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-15,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-15,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,71.0
+2021-02-15,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-02-15,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,91.0
+2021-02-16,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-16,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-02-16,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,78.0
+2021-02-16,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,81.0
+2021-02-16,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-16,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,63.0
+2021-02-16,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,62.0
+2021-02-16,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,69.0
+2021-02-16,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,75.0
+2021-02-17,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-02-17,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-02-17,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-02-17,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-17,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-17,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,66.0
+2021-02-17,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-02-17,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,61.0
+2021-02-17,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,68.0
+2021-02-18,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-18,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-02-18,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-18,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,76.0
+2021-02-18,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,75.0
+2021-02-18,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-18,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,61.0
+2021-02-18,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-18,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-02-19,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-19,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-02-19,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-19,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,59.0
+2021-02-19,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-02-19,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-02-19,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-19,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-19,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-02-20,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,58.0
+2021-02-20,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-20,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,73.0
+2021-02-20,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,44.0
+2021-02-20,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-02-20,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-02-20,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,49.0
+2021-02-20,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-20,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-02-21,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-21,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-21,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,30.0
+2021-02-21,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-02-21,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-02-21,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,57.0
+2021-02-21,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-02-21,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-02-21,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,51.0
+2021-02-22,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-02-22,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-22,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-02-22,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-22,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,60.0
+2021-02-22,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-02-22,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-22,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-02-22,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-23,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-23,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-23,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,41.0
+2021-02-23,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-02-23,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,56.0
+2021-02-23,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-02-23,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,30.0
+2021-02-23,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,55.0
+2021-02-23,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,49.0
+2021-02-24,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-02-24,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-02-24,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,47.0
+2021-02-24,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-24,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-02-24,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-24,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-24,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-24,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-02-25,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-25,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-02-25,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-25,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-02-25,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-02-25,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,53.0
+2021-02-25,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-02-25,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-25,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,50.0
+2021-02-26,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-02-26,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-02-26,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-02-26,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-02-26,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,39.0
+2021-02-26,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,48.0
+2021-02-26,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-02-26,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,32.0
+2021-02-26,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,30.0
+2021-02-27,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-02-27,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,40.0
+2021-02-27,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-02-27,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-02-27,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-02-27,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-02-27,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-02-27,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,37.0
+2021-02-27,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-28,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-02-28,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-02-28,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-02-28,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-02-28,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-02-28,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-02-28,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,36.0
+2021-02-28,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-02-28,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-03-01,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,34.0
+2021-03-01,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-01,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-01,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-01,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-03-01,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,43.0
+2021-03-01,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,33.0
+2021-03-01,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-01,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-02,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-02,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-02,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,31.0
+2021-03-02,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-03-02,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-02,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-03-02,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-02,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-02,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-03,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,28.0
+2021-03-03,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-03,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-03,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-03,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-03-03,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-03,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-03,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-03-03,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-03-04,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-04,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-04,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-04,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-04,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,45.0
+2021-03-04,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-04,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-04,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-03-04,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-05,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-05,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-05,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-05,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,38.0
+2021-03-05,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-05,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-03-05,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-05,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-05,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,35.0
+2021-03-06,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-06,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-03-06,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-06,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-06,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-06,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,25.0
+2021-03-06,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-06,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-06,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-03-07,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,30.0
+2021-03-07,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-03-07,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-07,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-07,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-07,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-07,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-07,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,27.0
+2021-03-07,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-08,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-03-08,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-08,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-08,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-08,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-08,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-08,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,24.0
+2021-03-08,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-08,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-09,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-09,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-03-09,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-09,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-09,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-09,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-09,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-09,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-09,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-10,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-10,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-10,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-10,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-10,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-10,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-10,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-10,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-10,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-11,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-11,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-11,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-11,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-11,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-11,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-11,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-11,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-11,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,26.0
+2021-03-12,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-12,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-12,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-03-12,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-12,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-12,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-12,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-12,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-12,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,18.0
+2021-03-13,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-13,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-13,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-13,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-13,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-13,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-13,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-13,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-13,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-14,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-14,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-14,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,22.0
+2021-03-14,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-14,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,29.0
+2021-03-14,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-14,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-14,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-14,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-15,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-15,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-15,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-15,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,21.0
+2021-03-15,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-15,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,23.0
+2021-03-15,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-15,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-15,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,19.0
+2021-03-16,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-16,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-16,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-16,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-16,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-16,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-16,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-16,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-16,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-17,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-17,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-17,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-17,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-17,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-17,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-17,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-17,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-17,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-18,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-18,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-18,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-18,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-18,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-18,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-18,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-18,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-18,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-19,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-19,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-19,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-19,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-19,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-19,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-19,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-19,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-19,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-20,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-20,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,20.0
+2021-03-20,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-20,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-20,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-20,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-20,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-20,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-20,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-21,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-21,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,16.0
+2021-03-21,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-21,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-21,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-21,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-21,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,17.0
+2021-03-21,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-21,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-22,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-22,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,15.0
+2021-03-22,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-22,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-22,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-22,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-22,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-22,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-22,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-23,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-23,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-23,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-23,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-23,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-23,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-23,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-23,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-23,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-03-24,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-24,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-24,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-24,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-24,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-24,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-24,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-24,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-24,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-25,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-25,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-25,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-25,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-25,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,14.0
+2021-03-25,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-25,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-25,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-25,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-26,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-26,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-26,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-26,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-26,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-26,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-26,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-26,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-26,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-27,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-27,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-27,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-27,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-27,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-27,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-27,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-27,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-27,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-28,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-28,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-03-28,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-28,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-28,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-28,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-28,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-28,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-28,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-03-29,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-29,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-03-29,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-29,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-29,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-29,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-29,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-29,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-29,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-30,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-30,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-30,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-30,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-03-30,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-30,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-30,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-03-30,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-30,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-31,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-03-31,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-31,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-03-31,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-03-31,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-03-31,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-03-31,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-03-31,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-03-31,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-04-01,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,11.0
+2021-04-01,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-01,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-04-01,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,13.0
+2021-04-01,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-01,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-01,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-01,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-01,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-02,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-02,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-02,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-02,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-02,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-02,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-02,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-02,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-02,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-03,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-03,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-03,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-03,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-03,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-03,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-03,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-03,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-03,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-04,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-04,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-04,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-04,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-04,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-04,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-04,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-04,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-04-04,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-05,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-05,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-05,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-05,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-05,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-05,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-05,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-05,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-05,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-06,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-06,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-06,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-06,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-06,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-06,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-06,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-06,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-06,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-07,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-07,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-07,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-07,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-07,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-07,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-07,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-07,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-07,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-04-08,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-08,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-08,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-08,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-08,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-08,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-04-08,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-08,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-08,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-09,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-09,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-09,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-09,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-09,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-09,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-09,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-09,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-09,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-10,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-10,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-10,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-10,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-10,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-10,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-10,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,9.0
+2021-04-10,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-10,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-11,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-11,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-11,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-11,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-11,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-11,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-11,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-11,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-11,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-12,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-12,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-12,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-12,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-12,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-12,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-12,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-12,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-12,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-13,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,10.0
+2021-04-13,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-13,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-13,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-13,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-13,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-13,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-13,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-13,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-14,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-14,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-14,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-14,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-14,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-14,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-14,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-14,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-14,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-15,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-15,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-15,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-15,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-15,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-15,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-15,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-15,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-15,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-16,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-16,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-16,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-16,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-16,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-16,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-16,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-16,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-16,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-17,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-17,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,12.0
+2021-04-17,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-17,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-17,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-17,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-17,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-17,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-17,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-18,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-18,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-18,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-18,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-18,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-18,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-18,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-18,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-18,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-19,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-19,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-19,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-19,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-19,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-19,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-19,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-19,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-19,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-20,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-20,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-20,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-20,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-20,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-20,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-20,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,8.0
+2021-04-20,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-20,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-21,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-21,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-21,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-21,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-21,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-21,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-21,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-21,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-21,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-22,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-22,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-22,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-22,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-22,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-22,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-22,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-22,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-22,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-23,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-23,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,7.0
+2021-04-23,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-23,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-24,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-24,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-24,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-24,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-24,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-24,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-24,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-24,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-24,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-25,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-25,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-25,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-25,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-25,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-25,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-25,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-25,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-25,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-26,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-26,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-26,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-26,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-26,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-26,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-26,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-26,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-26,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-27,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-27,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-27,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-27,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-27,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-27,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-27,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,6.0
+2021-04-27,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-27,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,5.0
+2021-04-28,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-28,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-28,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-28,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-28,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-29,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-29,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-29,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-29,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-29,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-29,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-29,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-29,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-29,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-30,region,E12000007,London,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-30,region,E12000006,East of England,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-30,region,E12000004,East Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-30,region,E12000003,Yorkshire and The Humber,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,2.0
+2021-04-30,region,E12000002,North West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0
+2021-04-30,region,E12000009,South West,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,3.0
+2021-04-30,region,E12000005,West Midlands,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,1.0
+2021-04-30,region,E12000008,South East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,4.0
+2021-04-30,region,E12000001,North East,newDailyNsoDeathsByDeathDate,New daily national statistics office deaths by death date,0.0

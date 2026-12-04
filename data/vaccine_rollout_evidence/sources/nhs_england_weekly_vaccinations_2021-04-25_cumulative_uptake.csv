@@ -1,0 +1,18 @@
+cohort,metric,value,as_of_date,notes
+all doses (1st+2nd),cumulative total administered,39155196,2021-04-25,England; NIMS
+aged 16+,at least one dose,28153756,2021-04-25,61.9% of population aged 16+ (ONS 2019 mid-year)
+aged 16+,both doses,11001440,2021-04-25,24.2% of population aged 16+; 39.1% of those vaccinated
+aged 45+,at least one dose,22644679,2021-04-25,91.5% of population aged 45+
+aged 45-49,at least one dose (proportion),0.700,2021-04-25,Phase 2 cohort; JCVI group 10 start 13 Apr 2021
+aged 80+,second dose among those vaccinated,2471181,2021-04-25,91.6% of those vaccinated with 80+ received 2nd dose
+aged 75-79,second dose among those vaccinated,1782137,2021-04-25,89.8% of those vaccinated
+aged 70-74,second dose among those vaccinated,1967216,2021-04-25,72.8% of those vaccinated
+aged 70+,both doses,6220534,2021-04-25,82.3% of population aged 70+
+older adult care home residents,at least one dose,284115,2021-04-25,94.8% of those eligible (Capacity Tracker, DHSC)
+older adult care home staff,at least one dose,382641,2021-04-25,81.0% of eligible staff
+younger adult care home residents,at least one dose,32152,2021-04-25,89.5% of all residents
+clinically extremely vulnerable (CEV),at least one dose,2084836,2021-04-25,92.6% of CEV population; includes those vaccinated via a higher-priority cohort
+clinically extremely vulnerable (CEV),both doses,1456535,2021-04-25,69.9% of vaccinated CEV
+16-64 at-risk or unpaid carer,at least one dose,6118970,2021-04-25,80.3% of this group; excludes younger-adult-care-home residents
+16-64 at-risk or unpaid carer,both doses,1176259,2021-04-25,19.2% of vaccinated in this group
+females aged 16+,at least one dose (proportion),0.653,2021-04-25,vs 58.2% of males aged 16+

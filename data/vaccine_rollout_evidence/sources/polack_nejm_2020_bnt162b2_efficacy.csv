@@ -1,0 +1,3 @@
+vaccine,dose,endpoint,efficacy_pct,ci_low,ci_high,population,notes
+Pfizer-BioNTech BNT162b2,dose 2 (>=7 days after),symptomatic COVID-19,95.0,90.3,97.6,age 16+; no prior infection evidence,"RCT, 2 doses 21 days apart, 30ug"
+Pfizer-BioNTech BNT162b2,dose 2 (>=7 days after),symptomatic COVID-19,94.6,89.9,97.3,age 16+; with or without prior infection evidence,as above

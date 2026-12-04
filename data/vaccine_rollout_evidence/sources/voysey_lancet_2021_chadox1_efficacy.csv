@@ -1,0 +1,5 @@
+vaccine,dose,endpoint,efficacy_pct,ci_low,ci_high,population,notes
+Oxford-AstraZeneca ChAdOx1,both doses (pooled, all intervals),symptomatic COVID-19,70.4,54.8,80.6,UK+Brazil (single-blind) + South Africa (double-blind) RCTs,pooled interim analysis
+Oxford-AstraZeneca ChAdOx1,dose 1 (from 22 days),symptomatic COVID-19,76.0,,,pooled trials,single-dose protection to ~90 days before 2nd dose
+Oxford-AstraZeneca ChAdOx1,both doses (<6 week interval),symptomatic COVID-19,55.1,,,pooled trials,shorter interval group
+Oxford-AstraZeneca ChAdOx1,both doses (>=12 week interval),symptomatic COVID-19,81.3,,,pooled trials,"longer interval group; basis for the UK's 30 Dec 2020 12-week dosing-interval decision"

@@ -1,6 +1,7 @@
 """Read the person attributes the outcome rates table filters on, off a world.
 
-Shared by scripts/build_seeding_reference.py and
+Shared by scripts/build_seeding_reference.py,
+scripts/build_world_workforce_by_xlgu.py and
 scripts/check_outcome_rates_against_world.py. Kept apart from
 scripts/build_outcome_rates.py on purpose: the outcome rates table must stay a
 pure function of the evidence databank, so nothing that reads a world file may
@@ -88,37 +89,72 @@ def load_xlgu_ancestors(world):
     return ancestor[world["population/geo_unit_ids"][:]], name_of
 
 
-def load_residence_venue_types(world, chunk_rows=8_000_000):
-    """Venue type of each person's residence, i.e. activities.residence.venue_type.
+def load_activity_venue_types(world, activity, chunk_rows=8_000_000):
+    """Venue type of each person's venue for one activity, e.g. residence.
 
-    The engine reads this property off the person's residence activity, so
-    this reads the same thing: the activity map's residence rows, resolved
-    through venues/types. People with no residence come back as NO_RESIDENCE.
+    The engine reads activities.<activity>.venue_type off this, so this reads
+    the same thing: the activity map's rows for that activity, resolved through
+    venues/types. People with no such venue come back as NO_RESIDENCE.
 
     The activity map is ~950M rows and is not held in memory; it is streamed.
     Rows are grouped per person in population order, so a row's owner is
     recovered from activity_offsets and chunk boundaries need no special case.
+    Returns (venue types, venue type names, rows per person for the activity).
     """
     activity_names = decode(
         world["activity_mappings/activity_map/activity_names"][:])
-    residence_activity = activity_names.index("residence")
+    activity_index = activity_names.index(activity)
 
     offsets = world["activity_mappings/activity_map/activity_offsets"][:]
     activity_data = world["activity_mappings/activity_map/activity_data"]
     venue_types = world["venues/types"][:]
 
-    residence_types = np.full(len(offsets), NO_RESIDENCE, dtype=np.uint8)
+    person_venue_types = np.full(len(offsets), NO_RESIDENCE, dtype=np.uint8)
+    rows_per_person = np.zeros(len(offsets), dtype=np.uint8)
     total_rows = activity_data.shape[0]
     for start in range(0, total_rows, chunk_rows):
         stop = min(start + chunk_rows, total_rows)
         chunk = activity_data[start:stop, 1:3]
-        is_residence = chunk[:, 0] == residence_activity
-        if not is_residence.any():
+        is_activity = chunk[:, 0] == activity_index
+        if not is_activity.any():
             continue
-        rows = np.nonzero(is_residence)[0] + start
+        rows = np.nonzero(is_activity)[0] + start
         owners = np.searchsorted(offsets, rows, side="right") - 1
-        residence_types[owners] = venue_types[chunk[is_residence, 1]]
-    return residence_types, decode(world["metadata/registries/venue_types"][:])
+        person_venue_types[owners] = venue_types[chunk[is_activity, 1]]
+        np.add.at(rows_per_person, owners, 1)
+    return (person_venue_types,
+            decode(world["metadata/registries/venue_types"][:]),
+            rows_per_person)
+
+
+def load_residence_venue_types(world, chunk_rows=8_000_000):
+    """Venue type of each person's residence, i.e. activities.residence.venue_type."""
+    residence_types, venue_type_names, _ = load_activity_venue_types(
+        world, "residence", chunk_rows)
+    return residence_types, venue_type_names
+
+
+def load_work_modes(world, chunk_rows=8_000_000):
+    """Each person's properties.work_mode as a code, plus the code -> name list.
+
+    Read in chunks and coded, because the raw column is 65M Python strings.
+    People without a work_mode get the empty string's code.
+    """
+    column = world["population/properties/work_mode"]
+    names = []
+    code_of = {}
+    codes = np.empty(column.shape[0], dtype=np.uint8)
+    for start in range(0, column.shape[0], chunk_rows):
+        chunk = column[start:start + chunk_rows]
+        uniques, inverse = np.unique(chunk, return_inverse=True)
+        mapping = np.empty(len(uniques), dtype=np.uint8)
+        for position, value in enumerate(decode(uniques)):
+            if value not in code_of:
+                code_of[value] = len(names)
+                names.append(value)
+            mapping[position] = code_of[value]
+        codes[start:start + len(chunk)] = mapping[inverse]
+    return codes, names
 
 
 def load_people(world):
