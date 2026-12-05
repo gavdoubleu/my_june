@@ -100,7 +100,8 @@ selector, not a **venue gate**.
 ### Leisure
 
 The activity a person performs at a **pub**, **cinema**, **gym**, **grocery**
-or **care home** — those five, and no others, in the GB world.
+or **care home** — those five, and no others, in the GB world (measured on
+gb_2020, 2026-12-05).
 
 The last is the trap. A leisure trip to a `care_home` is a **visit to a
 resident**, not the resident's own life there, so the venue is simultaneously
@@ -220,18 +221,18 @@ The extract is committed at
 | Shielded Patient List | 4.21% | 52.60% | 43.19% | 52.85% |
 
 The world carries no clinically-extremely-vulnerable flag, so the group is
-approximated from `comorbidities`. Measured prevalences in the GB world
-(10m people, 200 random chunks):
+approximated from `comorbidities`. Measured prevalences in the gb_2020 world,
+over its whole population (2026-12-05):
 
 | | share | people |
 | --- | --- | --- |
-| cancer | 5.497% | 3.57m |
-| immunosuppression | 0.553% | 0.36m |
-| either | 5.998% | 3.90m |
-| any comorbidity | 29.496% | 19.2m |
+| cancer | 5.671% | 3.69m |
+| immunosuppression | 0.560% | 0.36m |
+| either | 6.178% | 4.02m |
+| any comorbidity | 29.957% | 19.5m |
 
 The criterion is **cancer ∪ immunosuppression**, chosen because that union's
-demography matches the list's — 43.30% aged 70+ against 43.19%, 54.33%
+demography matches the list's — 43.78% aged 70+ against 43.19%, 54.39%
 female against 52.85% — not because it names the list's clinical categories.
 It does not: the world's `crd` token covers all chronic respiratory disease
 where the list took only the severe forms, so including it would name a real
@@ -249,7 +250,9 @@ individuals; the shielded population is not.
 Earlier versions of this entry claimed the union was ~2.0% and any-comorbidity
 ~20%; later ones gave 6.199% and 29.956%. All were drawn from the head of a
 geographically ordered world file, which is a regional slice rather than a
-random sample. The figures above replace them.
+random sample. A 10m-person random sample of the deprecated gb_2021 world
+then gave 5.998% and 29.496%. The whole-population gb_2020 figures above
+replace them all.
 
 Distinct from the **over-70s stringency advice** of 16 March, which asked a
 much larger and differently-defined group to be "particularly stringent"
@@ -389,9 +392,9 @@ died in the home rather than in hospital. No general-population rate scaled up
 by age reproduces that ordering, so the two settings need separate rows.
 
 In the GB world file the setting is `activities.residence.venue_type`, and
-care homes are genuine residence venues: 12,585 of them holding 328,062
-residents of median age 85 — 11.6% of the 85-94 population and 13.2% of the
-95+. Rows filtered on it are matched first-to-last, so care home rows must
+care homes are genuine residence venues: 12,585 of them holding 328,040
+residents of median age 85 — 11.6% of the 85-94 population and 13.3% of the
+95+ (gb_2020, counted off `activities.residence.venue_type`). Rows filtered on it are matched first-to-last, so care home rows must
 precede the general rows they would otherwise be shadowed by.
 
 Distinct from the **effective IFR** an [Ignition](#ignition) is sized from —

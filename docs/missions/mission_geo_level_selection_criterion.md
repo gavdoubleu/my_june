@@ -63,7 +63,8 @@ restrictions, local lockdowns, regional shielding) needs the same capability.
 
 ## What the world file already provides
 
-Verified against `world_state_gb_2021.h5`:
+Verified against `world_state_gb_2021.h5`, and re-checked on the run world
+`world_state_gb_2020.h5` (2026-12-05): every figure below is identical there.
 
 - 65,038,316 people.
 - Geography registry `metadata/registries/geo_levels` = `["XLGU", "LGU", "MGU", "SGU"]`.

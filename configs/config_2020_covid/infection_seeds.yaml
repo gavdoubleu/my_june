@@ -109,7 +109,7 @@ infection_seeds:
   # South East. March deaths 596 by occurrence, involving COVID-19.
   # Fitted growth 0.1807/day (doubling 3.84 d, R2 0.93,
   # 21 days fitted). Lag 16 d: fitted deaths on 2020-02-24 are 0.1516/day.
-  # Effective IFR 0.005260 at importation rising to 0.013035 through
+  # Effective IFR 0.005260 at importation rising to 0.013032 through
   # March, 0.005806 on the ignition date itself. Infections present on
   # 2020-02-08, summed day by day over the rising IFR: 162.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -126,7 +126,7 @@ infection_seeds:
   # London. March deaths 1,667 by occurrence, involving COVID-19.
   # Fitted growth 0.2322/day (doubling 2.99 d, R2 0.95,
   # 25 days fitted). Lag 16 d: fitted deaths on 2020-02-25 are 0.1177/day.
-  # Effective IFR 0.003352 at importation rising to 0.007044 through
+  # Effective IFR 0.003351 at importation rising to 0.007047 through
   # March, 0.003632 on the ignition date itself. Infections present on
   # 2020-02-09, summed day by day over the rising IFR: 159.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -143,7 +143,7 @@ infection_seeds:
   # East of England. March deaths 403 by occurrence, involving COVID-19.
   # Fitted growth 0.1864/day (doubling 3.72 d, R2 0.84,
   # 23 days fitted). Lag 16 d: fitted deaths on 2020-02-29 are 0.1667/day.
-  # Effective IFR 0.005311 at importation rising to 0.012585 through
+  # Effective IFR 0.005311 at importation rising to 0.012588 through
   # March, 0.006059 on the ignition date itself. Infections present on
   # 2020-02-13, summed day by day over the rising IFR: 167.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -177,7 +177,7 @@ infection_seeds:
   # West Midlands. March deaths 681 by occurrence, involving COVID-19.
   # Fitted growth 0.2226/day (doubling 3.11 d, R2 0.97,
   # 24 days fitted). Lag 16 d: fitted deaths on 2020-03-01 are 0.1828/day.
-  # Effective IFR 0.005088 at importation rising to 0.012165 through
+  # Effective IFR 0.005088 at importation rising to 0.012164 through
   # March, 0.005871 on the ignition date itself. Infections present on
   # 2020-02-14, summed day by day over the rising IFR: 161.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -194,7 +194,7 @@ infection_seeds:
   # East Midlands. March deaths 245 by occurrence, involving COVID-19.
   # Fitted growth 0.2013/day (doubling 3.44 d, R2 0.92,
   # 19 days fitted). Lag 16 d: fitted deaths on 2020-03-03 are 0.1627/day.
-  # Effective IFR 0.005259 at importation rising to 0.012628 through
+  # Effective IFR 0.005259 at importation rising to 0.012633 through
   # March, 0.006204 on the ignition date itself. Infections present on
   # 2020-02-16, summed day by day over the rising IFR: 150.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -211,8 +211,8 @@ infection_seeds:
   # Scotland. March deaths 297 by occurrence, involving COVID-19.
   # Fitted growth 0.2035/day (doubling 3.41 d, R2 0.94,
   # 19 days fitted). Lag 16 d: fitted deaths on 2020-03-03 are 0.1775/day.
-  # Effective IFR 0.005360 at importation rising to 0.012941 through
-  # March, 0.006333 on the ignition date itself. Infections present on
+  # Effective IFR 0.005361 at importation rising to 0.012935 through
+  # March, 0.006332 on the ignition date itself. Infections present on
   # 2020-02-16, summed day by day over the rising IFR: 158.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
   # cases land on people of that age drawn uniformly at random across the XLGU.
@@ -228,8 +228,8 @@ infection_seeds:
   # South West. March deaths 194 by occurrence, involving COVID-19.
   # Fitted growth 0.1930/day (doubling 3.59 d, R2 0.94,
   # 19 days fitted). Lag 16 d: fitted deaths on 2020-03-04 are 0.1848/day.
-  # Effective IFR 0.005949 at importation rising to 0.014706 through
-  # March, 0.007156 on the ignition date itself. Infections present on
+  # Effective IFR 0.005949 at importation rising to 0.014691 through
+  # March, 0.007154 on the ignition date itself. Infections present on
   # 2020-02-17, summed day by day over the rising IFR: 154.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
   # cases land on people of that age drawn uniformly at random across the XLGU.
@@ -245,8 +245,8 @@ infection_seeds:
   # Wales. March deaths 174 by occurrence, involving COVID-19.
   # Fitted growth 0.1947/day (doubling 3.56 d, R2 0.88,
   # 17 days fitted). Lag 16 d: fitted deaths on 2020-03-04 are 0.1685/day.
-  # Effective IFR 0.005722 at importation rising to 0.013257 through
-  # March, 0.006760 on the ignition date itself. Infections present on
+  # Effective IFR 0.005722 at importation rising to 0.013245 through
+  # March, 0.006759 on the ignition date itself. Infections present on
   # 2020-02-17, summed day by day over the rising IFR: 147.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
   # cases land on people of that age drawn uniformly at random across the XLGU.
@@ -262,7 +262,7 @@ infection_seeds:
   # North East. March deaths 132 by occurrence, involving COVID-19.
   # Fitted growth 0.2051/day (doubling 3.38 d, R2 0.82,
   # 13 days fitted). Lag 16 d: fitted deaths on 2020-03-08 are 0.2079/day.
-  # Effective IFR 0.005504 at importation rising to 0.013913 through
+  # Effective IFR 0.005504 at importation rising to 0.013910 through
   # March, 0.007038 on the ignition date itself. Infections present on
   # 2020-02-21, summed day by day over the rising IFR: 168.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
@@ -279,8 +279,8 @@ infection_seeds:
   # Yorkshire and The Humber. March deaths 203 by occurrence, involving COVID-19.
   # Fitted growth 0.2335/day (doubling 2.97 d, R2 0.87,
   # 17 days fitted). Lag 16 d: fitted deaths on 2020-03-09 are 0.2264/day.
-  # Effective IFR 0.005140 at importation rising to 0.012351 through
-  # March, 0.006547 on the ignition date itself. Infections present on
+  # Effective IFR 0.005139 at importation rising to 0.012357 through
+  # March, 0.006548 on the ignition date itself. Infections present on
   # 2020-02-22, summed day by day over the rising IFR: 174.
   # Count derived; date set by the TUNED 158.3 threshold. Exact: each band's
   # cases land on people of that age drawn uniformly at random across the XLGU.

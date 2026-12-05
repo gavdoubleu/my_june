@@ -35,7 +35,7 @@ import outcome_rates_table
 import world_readout
 
 REPO = Path(__file__).resolve().parent.parent
-DEFAULT_WORLD = "/home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5"
+DEFAULT_WORLD = "/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5"
 RATES_CSV = REPO / "data" / "data" / "infection_outcome_rates_covid19.csv"
 ONS_CSV = (REPO / "data" / "infection_outcome_rates_evidence" / "sources"
            / "ons_mid2020_population_estimates"
@@ -47,11 +47,12 @@ ONS_CSV = (REPO / "data" / "infection_outcome_rates_evidence" / "sources"
 # 17% this world under-represents working-age homes.
 #
 # Counted the way the engine counts, off each person's residence activity.
-# Walking care home venues' subset-0 membership instead gives 328,062, eight
+# Walking care home venues' subset-0 membership instead gives 328,048, eight
 # more; the engine reads activities.residence.venue_type, so the smaller number
-# is the one that decides which rows fire.
-EXPECTED_CARE_HOME_RESIDENTS = 328_054
-EXPECTED_RESIDENTS_UNDER_65 = 10_316
+# is the one that decides which rows fire. Measured on gb_2020 (2026-12-05);
+# gb_2021 held 328,054 and 10,316.
+EXPECTED_CARE_HOME_RESIDENTS = 328_040
+EXPECTED_RESIDENTS_UNDER_65 = 10_302
 
 # The sex shares are a means to an end. What must hold is that the simulated
 # band mean still returns Knock's published IFR, so the tolerance is set on

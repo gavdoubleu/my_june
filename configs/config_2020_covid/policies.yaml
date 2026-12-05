@@ -10,8 +10,7 @@
 # Target world:
 #   /home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5
 #   11 XLGUs (9 English regions + Wales + Scotland). The gb_2021 world is
-#   deprecated; facts below still cited to world_state_gb_2021.h5 (shielding
-#   prevalences, care-home leisure) were measured there and not re-checked.
+#   deprecated; every world measurement below was taken on gb_2020.
 #
 # Run window is set in simulation.yaml: 2020-02-01 to 2020-07-31. Policy dates
 # below are absolute and are resolved against that start date. If the window is
@@ -218,17 +217,17 @@ policies:
       #
       #                          0-18    19-69     70+   female
       #   real Shielded list     4.21%   52.60%  43.19%  52.85%
-      #   cancer + immunosupp.   1.03%   55.67%  43.30%  54.33%
+      #   cancer + immunosupp.   1.01%   55.21%  43.78%  54.39%
       #
       # That match is close on both outcome keys the engine reads. Widening the
       # criterion to name more real list categories makes it WORSE, because the
       # world's tokens are far coarser than the real clinical criteria:
       #
-      #   + crd         8.28%   67.38%  24.34%   <- halves the 70+ share
-      #   + crd + ckd   7.43%   64.06%  28.51%
-      #   + ckd         0.84%   49.65%  49.51%
+      #   + crd         8.14%   67.05%  24.81%   <- halves the 70+ share
+      #   + crd + ckd   7.30%   63.73%  28.97%
+      #   + ckd         0.83%   49.33%  49.83%
       #
-      # `crd` is 13.85% of the population - all chronic respiratory disease,
+      # `crd` is 14.00% of the population - all chronic respiratory disease,
       # where the real list took only severe asthma, severe COPD and cystic
       # fibrosis. Thinned uniformly it selects mild asthmatics as readily as
       # severe COPD patients, and drags the shielded group eleven years
@@ -240,28 +239,27 @@ policies:
       # mid-2020 England population of 56.55m = 3.949%. [ASSUMED] that rate
       # holds GB-wide, consistent with shielding not being nation-scoped here.
       #
-      # Prevalences measured in world_state_gb_2021.h5, 10m people sampled as
-      # 200 random 50k chunks (the file is geo-ordered, so a head slice is a
-      # regional sample, not a random one):
-      #   cancer             5.4966% +- 0.0141
-      #   immunosuppression  0.5530%
-      #   union              5.9982%
+      # Prevalences measured in world_state_gb_2020.h5 over the whole
+      # population, 65,038,316 people (2026-12-05):
+      #   cancer             5.6705%
+      #   immunosuppression  0.5595%
+      #   union              6.1776%
       #
       # Cancer sits first, so first-match-wins gives it everyone with cancer,
       # and leaves immunosuppression-without-cancer to the policy below.
       #
       # Target effective shielders = 0.03949 x 0.85 = 3.357% of population.
-      #   immunosupp.-only contributes  0.5017% x 0.85    = 0.426%
-      #   cancer must supply            3.357% - 0.426%   = 2.930%
-      #   cancer share                                      5.4966%
-      #   rate                          2.930 / 5.4966    = 0.533
+      #   immunosupp.-only contributes  0.5071% x 0.85    = 0.431%
+      #   cancer must supply            3.357% - 0.431%   = 2.926%
+      #   cancer share                                      5.6705%
+      #   rate                          2.926 / 5.6705    = 0.516
       #
       # Age-gating the cancer criterion was rejected as the alternative - it
       # would have excluded young patients on chemotherapy, who were the
       # clinical core of the real list. It is also unnecessary: cancer is
-      # already 44% aged 70+ without any age term.
+      # already 45% aged 70+ without any age term.
       #
-      # KNOWN GAP. The criterion under-represents shielded children, 1.03%
+      # KNOWN GAP. The criterion under-represents shielded children, 1.01%
       # against the real list's 4.21% - roughly 82,000 children GB-wide. Left
       # as is: schools close on 20 Mar, one day before shielding starts, and
       # stay closed at 0.97 then 0.80 through the window, so a shielded child
@@ -269,7 +267,7 @@ policies:
       # lockdown policies already suppress. Small, not zero.
       #
       # If the world's comorbidity prevalences change, redo this arithmetic.
-      compliance_rate: 0.533
+      compliance_rate: 0.516
 
       applies_to:
         - property: "properties.comorbidities"
@@ -294,11 +292,11 @@ policies:
           operator: "contains"
           value: "immunosuppression"
 
-      # NOTE: people with BOTH cancer and immunosuppression (0.0514% of the
-      # population, ~33,000) match both policies. The first match wins, so they
-      # draw against 0.533, not 0.85 - slightly under-shielding a small group
+      # NOTE: people with BOTH cancer and immunosuppression (0.0524% of the
+      # population, ~34,000) match both policies. The first match wins, so they
+      # draw against 0.516, not 0.85 - slightly under-shielding a small group
       # that was certainly on the real list. Left as is: correcting it needs a
-      # third policy, and the gap is now 0.32 rather than the 0.60 it was when
+      # third policy, and the gap is now 0.33 rather than the 0.60 it was when
       # the cancer rate stood at 0.25. The derivation above already routes this
       # group through the cancer policy, so the headcount stays right either
       # way; only its composition shifts.
@@ -307,10 +305,12 @@ policies:
     # CARE-HOME VISITING BAN - 20 Mar 2020 onward
     # =========================================================================
     # `care_home` is a LEISURE venue in this world - it is where care-home
-    # visiting happens. Verified against world_state_gb_2021.h5: the leisure
-    # activity resolves to pub, grocery, gym, care_home and cinema. It carries
-    # no weight in activity_preferences.yaml, which is why it is invisible from
-    # the configs alone and was missed until now.
+    # visiting happens. Verified against world_state_gb_2020.h5 (2026-12-05):
+    # the leisure activity resolves to pub, grocery, gym, care_home and cinema,
+    # and to nothing else; 12,581 of the 12,585 care homes take visitors, over
+    # 1,038,087 visitor rows. It carries no weight in activity_preferences.yaml,
+    # which is why it is invisible from the configs alone and was missed until
+    # now.
     #
     # Without this policy the only thing suppressing care-home visiting is the
     # stay_at_home_* block below, which lifts on 13 May in England - so visitors
@@ -732,7 +732,8 @@ policies:
     # --- School closure, by nation -------------------------------------------
     # Selected by primary-activity venue, not by venue gate (docs/adr/0004).
     # In this world every pupil's and teacher's primary_activity venue is a
-    # classroom; the school venue type exists but is nobody's primary venue.
+    # classroom (11,971,818 people); the school venue type exists but is
+    # nobody's primary venue. Measured on gb_2020, 2026-12-05.
     # Teachers are therefore sent home with their pupils, and only teachers
     # commute. Universities are handled separately below.
     #
@@ -845,8 +846,9 @@ policies:
     # in-person teaching in any nation before the autumn, so this needs no
     # nation scoping and no end date within the window.
     # Students' primary_activity venue is a uni_groups_by_year (the university
-    # type is nobody's primary venue). No student commutes in this world, so
-    # the commute override is inert here, kept for the shape of docs/adr/0004.
+    # type is nobody's primary venue). No student commutes in this world (0 of
+    # 2,362,123 on gb_2020, 2026-12-05), so the commute override is inert here,
+    # kept for the shape of docs/adr/0004.
     - name: "university_closure_uk"
 
       start_date: "2020-03-20"

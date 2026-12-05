@@ -35,7 +35,8 @@ Reading the world file here is allowed.
   - Evidence stage: `build_regional_adherence_evidence.py build` reads only
     committed tables plus its cache. It writes the UK daily furlough table and
     the band × phase derivation table.
-- **World file**: `../../MAY2/MAY/output/2021/world_state_gb_2021.h5`. It is
+- **World file**: `/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5`
+  (gb_2021 was the original target and is deprecated as of 2026-12-04). It is
   read for `work_mode` and the `primary_activity` venue type only.
 - **Derivation table**: one row per band × phase, 12 rows. Columns: band,
   phase, member XLGUs, W_band, F_band, summer factor, N, H, M, unclamped rate,

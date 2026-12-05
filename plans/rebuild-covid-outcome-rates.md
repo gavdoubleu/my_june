@@ -526,6 +526,10 @@ settled:
   reads `activities.residence.venue_type`, and by that route eight fewer
   people are residents. 10,316 of them are under 65 and draw
   general-population rates, which is the plan's known gap measured exactly.
+  Those are gb_2021 figures. On gb_2020, the run world (2026-12-05): 328,040
+  by residence activity, 328,048 by subset-0 membership, 10,302 under 65; the
+  sex shares and band IFR displacements below are unchanged to the printed
+  precision.
 - **The world's sex shares do diverge from ONS**, by up to 0.045 at 90-120 and
   0.021 at 25-29, so the plan's "agree to within rounding" is too strong. What
   matters is the consequence, and it is small: the largest displacement of a
