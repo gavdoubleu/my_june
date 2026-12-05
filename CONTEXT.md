@@ -80,6 +80,8 @@ It suits closing places people visit — pubs, gyms, care-home visits — where
 whoever is inside should be elsewhere. It cannot reach an activity that
 happens somewhere else: a commute occupies a transit venue, never the
 workplace, so a venue gate on the workplace never stops the commute to it.
+A venue gate on `pub` sends home the pub's customers. Its staff are reached
+separately, by a primary-activity-venue selector on `pub`.
 
 _Avoid_: reading "at venue types Z" as "people who work or study at Z" — that
 is a **primary-activity-venue selector**.

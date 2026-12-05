@@ -41,7 +41,7 @@ import world_readout
 from away_from_work_reach import MOVABLE_VENUE_TYPE, PRIMARY_VENUE_SELECTOR
 
 REPO = Path(__file__).resolve().parent.parent
-DEFAULT_WORLD = "/home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5"
+DEFAULT_WORLD = "/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5"
 OUT_PATH = (REPO / "data" / "regional_adherence_evidence" / "sources"
             / "world_workforce_by_xlgu.csv")
 

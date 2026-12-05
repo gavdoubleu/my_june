@@ -47,9 +47,14 @@ cinemas, care-home visits).
 
 - The selector supports only `==` on venue-type names, and criteria are ANDed,
   so "office or company" cannot be written as one Policy. Each venue type that
-  people actually have as their primary venue needs its own Policy. In gb_2020
-  only `office`, `classroom` and `uni_groups_by_year` occur; `company`, `school`
-  and `university` exist as types but are nobody's primary venue.
+  people actually have as their primary venue needs its own Policy. Of the
+  workplace and study types, gb_2020 has only `office`, `classroom` and
+  `uni_groups_by_year` as anyone's primary venue; `company`, `school` and
+  `university` exist as types but are nobody's primary venue. (Amended
+  2026-12-04: in gb_2020 some workers' primary venue is a leisure type:
+  `pub`, `gym`, `cinema` or `grocery`. Pub, gym and cinema staff are sent home
+  by their own per-type Policies, the `*_staff_home_*` Policies in the 2020
+  config.)
 - A selector naming a type that exists but that nobody has as their primary
   venue loads cleanly and reaches no one. `scripts/build_world_workforce_by_xlgu.py`
   fails when a selector value reaches zero people in the run world.

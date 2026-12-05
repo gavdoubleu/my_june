@@ -8,8 +8,10 @@
 # structural decision behind the nation handling is docs/adr/0001.
 #
 # Target world:
-#   /home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5
-#   65,038,316 people; 11 XLGUs (9 English regions + Wales + Scotland).
+#   /home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5
+#   11 XLGUs (9 English regions + Wales + Scotland). The gb_2021 world is
+#   deprecated; facts below still cited to world_state_gb_2021.h5 (shielding
+#   prevalences, care-home leisure) were measured there and not re-checked.
 #
 # Run window is set in simulation.yaml: 2020-02-01 to 2020-07-31. Policy dates
 # below are absolute and are resolved against that start date. If the window is
@@ -90,8 +92,8 @@
 #
 # The engine caps both lists at 128 and throws at load past that, naming the
 # policy that would never fire - so overrunning is loud, not silent. One person
-# may match at most 32 per list. This file uses 3 symptom policies and 33
-# temporal policies; no person matches more than 14 of them. The three
+# may match at most 32 per list. This file uses 3 symptom policies and 41
+# temporal policies; no person matches more than 17 of them. The three
 # stay_at_home_* policies are inert (see their comment) and are the first slots
 # to reclaim.
 # -----------------------------------------------------------------------------
@@ -558,6 +560,175 @@ policies:
           operator: "=="
           value: "Wales"
 
+    # --- Hospitality and entertainment staff, by nation and venue -----------
+    # The closures above stop customers only. People whose job venue is a pub,
+    # gym or cinema would otherwise go to work at a closed venue, and commute
+    # there, every weekday of the lockdown. In reality these were among the
+    # first and most completely shut workplaces, and their staff were
+    # furloughed or laid off. These Policies send them home on the same dates
+    # their venue is closed to customers, using the table above.
+    #
+    # Selected by primary-activity venue, not by venue gate, so that the
+    # commute stops too (docs/adr/0004). The selector compares a single venue
+    # type with ==, so there is one Policy per venue type and closure period.
+    # The only merge is Scottish and Welsh gyms, which share an end date
+    # (31 Jul) because both reopen after the window.
+    #
+    # No work_mode criterion: every worker based at one of these venues is
+    # sent home. Those based at grocery venues keep working, because grocery
+    # stayed open.
+    #
+    # Compliance [LEGAL] 1.0, the same as the customer closures. The premises
+    # were shut by law, and laid-off staff stayed home as well as furloughed
+    # ones. The few staff who stayed on site (takeaway, maintenance) are left
+    # out.
+    #
+    # The away_from_work_* rates below do not count these staff. See CAVEATS
+    # there.
+    # -------------------------------------------------------------------------
+    - name: "pub_staff_home_england"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-04"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "pub"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    - name: "cinema_staff_home_england"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-04"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "cinema"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    - name: "gym_staff_home_england"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-25"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "gym"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["London", "North West", "Yorkshire and The Humber",
+                  "North East", "West Midlands", "East Midlands",
+                  "South West", "East of England", "South East"]
+
+    - name: "pub_staff_home_scotland"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-15"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "pub"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    - name: "cinema_staff_home_scotland"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-15"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "cinema"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Scotland"
+
+    - name: "pub_staff_home_wales"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "pub"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    - name: "cinema_staff_home_wales"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-27"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "cinema"
+        - property: "geo_unit.XLGU"
+          operator: "=="
+          value: "Wales"
+
+    # Scottish (31 Aug) and Welsh (10 Aug) gyms both reopen after the window.
+    - name: "gym_staff_home_scotland_wales"
+
+      start_date: "2020-03-20"
+      end_date: "2020-07-31"
+
+      override_activities: ["primary_activity", "commute"]
+      replacement: "residence"
+      compliance_rate: 1.0  # [LEGAL] premises closed
+
+      applies_to:
+        - property: "activities.primary_activity.venue_type"
+          operator: "=="
+          value: "gym"
+        - property: "geo_unit.XLGU"
+          operator: "in"
+          value: ["Scotland", "Wales"]
+
     # --- School closure, by nation -------------------------------------------
     # Selected by primary-activity venue, not by venue gate (docs/adr/0004).
     # In this world every pupil's and teacher's primary_activity venue is a
@@ -730,20 +901,32 @@ policies:
     # changes, rebuild both tables and copy the rates again.
     #
     # Worked example, south_east spring:
-    #   W 0.4800 + F 0.2862 = 0.7662 of N 4,029,229 = 3,087,195 away
-    #   minus H 264,961 already home = 2,822,234 to move
-    #   / M 2,850,694 = 0.9900
+    #   W 0.4800 + F 0.2862 = 0.7662 of N 4,006,336 = 3,069,703 away
+    #   minus H 262,190 already home = 2,807,513 to move
+    #   / M 2,833,004 = 0.9910
     #
-    # CLAMP. london spring is unclamped 1.1274: London's target exceeds every
+    # CLAMP. london spring is unclamped 1.1339: London's target exceeds every
     # movable worker, so it is set to 1.0 and London under-delivers by about
-    # 376,000 workers (9.4 points of N).
+    # 392,000 workers (9.9 points of N).
     #
     # CAVEATS
-    #   - The venue mix is wrong even where the total is right. 23.8% of GB
-    #     Normal workers are out of reach (21.1% have no primary_activity
-    #     venue; 2.7% are at a care home, classroom or hospital). Furlough and
+    #   - The venue mix is wrong even where the total is right. 23.9% of GB
+    #     Normal workers are out of these Policies' reach: 19.1% have no
+    #     primary_activity venue; 2.7% are at a care home, classroom or
+    #     hospital; 2.0% at a pub, gym, cinema or grocery. Furlough and
     #     homeworking really hit those workers too; here the office workers
     #     make up their share instead.
+    #   - OVERSHOOT from the *_staff_home_* Policies. Pub, gym and cinema
+    #     staff (275,322 Normal workers) are sent home on top of these
+    #     rates, which were derived without them. That
+    #     puts each band above its W + F target by about 0.7-1.2 points of N
+    #     in spring and 0.5-1.2 in summer, where England's and Scotland's
+    #     staff return part-way through the phase. Wales is the largest in both
+    #     phases. Re-deriving would cut each rate by about 0.007-0.018. London
+    #     spring is the exception: it is clamped, so the 33,414 London staff
+    #     shrink its shortfall (about 392,000 to 359,000) instead. Left
+    #     uncorrected by choice (2026-12-04): smaller than the other caveats
+    #     here.
     #   - Spring F is cumulative to 30 Jun, so it overstates the spring
     #     average by about 2 points (UK daily mean 8.37m against 8.86m peak).
     #   - Summer is pooled 4 Jun - 31 Jul. GB homeworking fell from about 42%
@@ -783,7 +966,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      # Clamped from 1.1274; see CLAMP above.
+      # Clamped from 1.1339; see CLAMP above.
       compliance_rate: 1.0000  # [ONS][HMRC] W 0.6100 + F 0.2982
 
       applies_to:
@@ -804,7 +987,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.9900  # [ONS][HMRC] W 0.4800 + F 0.2862
+      compliance_rate: 0.9910  # [ONS][HMRC] W 0.4800 + F 0.2862
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -824,7 +1007,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.8328  # [ONS][HMRC] W 0.3200 + F 0.2955
+      compliance_rate: 0.8329  # [ONS][HMRC] W 0.3200 + F 0.2955
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -844,7 +1027,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.8813  # [ONS][HMRC] W 0.3600 + F 0.2885
+      compliance_rate: 0.8803  # [ONS][HMRC] W 0.3600 + F 0.2885
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -864,7 +1047,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.8963  # [ONS][HMRC] W 0.3900 + F 0.2980
+      compliance_rate: 0.8860  # [ONS][HMRC] W 0.3900 + F 0.2980
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -884,7 +1067,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.8984  # [ONS][HMRC] W 0.3969 + F 0.2999
+      compliance_rate: 0.8987  # [ONS][HMRC] W 0.3969 + F 0.2999
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -905,7 +1088,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.9087  # [ONS][HMRC] W 0.5000 + F 0.2464
+      compliance_rate: 0.9140  # [ONS][HMRC] W 0.5000 + F 0.2464
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -925,7 +1108,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.8021  # [ONS][HMRC] W 0.4300 + F 0.2032
+      compliance_rate: 0.8030  # [ONS][HMRC] W 0.4300 + F 0.2032
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -945,7 +1128,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.6574  # [ONS][HMRC] W 0.3100 + F 0.1865
+      compliance_rate: 0.6575  # [ONS][HMRC] W 0.3100 + F 0.1865
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -965,7 +1148,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.7719  # [ONS][HMRC] W 0.3600 + F 0.2145
+      compliance_rate: 0.7710  # [ONS][HMRC] W 0.3600 + F 0.2145
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -985,7 +1168,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.7319  # [ONS][HMRC] W 0.3600 + F 0.2125
+      compliance_rate: 0.7234  # [ONS][HMRC] W 0.3600 + F 0.2125
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -1005,7 +1188,7 @@ policies:
 
       override_activities: ["primary_activity", "commute"]
       replacement: "residence"
-      compliance_rate: 0.6904  # [ONS][HMRC] W 0.3483 + F 0.2001
+      compliance_rate: 0.6907  # [ONS][HMRC] W 0.3483 + F 0.2001
 
       applies_to:
         - property: "activities.primary_activity.venue_type"
@@ -1102,7 +1285,7 @@ policies:
 # POLICY COUNT
 # =============================================================================
 # Symptom policies:   3 of a maximum 128
-# Temporal policies: 33 of a maximum 128
+# Temporal policies: 41 of a maximum 128
 #
 # Exceeding 128 in either list throws at load naming the first policy that
 # would never take effect. Recount before adding.
