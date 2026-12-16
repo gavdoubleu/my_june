@@ -9,9 +9,12 @@ things are wrong with that.
 
 **Furlough is missing.** By 30 Jun 2020 about 30% of eligible employments in
 every GB area had been furloughed under the Coronavirus Job Retention Scheme.
-The world has no sector or occupation property, so hospitality and retail
-staff go to generic `office` venues. Closing pubs does not send pub staff
-home, and nothing else in the file does either. The ONS homeworking share
+The world has no sector or occupation property, so most hospitality and
+retail staff go to generic `office` venues. Closing pubs does not send pub
+staff home, and nothing else in the file does either. (Amended 2026-12-04:
+written against the now-deprecated gb_2021 world. In gb_2020, 275,322 Normal
+workers are based at a pub, gym or cinema, and the `*_staff_home_*` Policies
+now send them home for as long as their venue is closed.) The ONS homeworking share
 counts the furloughed as not working from home, so the config undercounts
 people away from work in spring by roughly three in ten workers.
 
@@ -169,7 +172,10 @@ over the band's member XLGUs from the GB world file:
 - M: `Normal` workers whose `primary_activity` is at an `office` or `company`.
   The draw also falls on `Normal` workers based in a classroom, care home or
   hospital (2.7% of `Normal` workers) or with no `primary_activity` venue at
-  all (21.1%), but the venue gate excludes them. The old
+  all (21.1%), but the venue gate excludes them. These shares are for the
+  deprecated gb_2021 world. In gb_2020, the world now used: 2.7% at a care
+  home, classroom or hospital, 2.0% at a pub, gym, cinema or grocery, and
+  19.1% with no venue, 23.9% in all. The old
   `wfh_relaxed_england` comment divided by all `Normal` workers instead, and
   its N, H and M were GB totals, not England's.
 
@@ -186,10 +192,14 @@ Rate:
 - r = ((W_band + F_band) × N − H) / M, clamped to [0, 1].
 - Any clamp is recorded in the derivation table and in a YAML comment.
 - Outcome (2026-11-03): London spring gives W + F ≈ 0.91 but r = 1.127
-  unclamped, so it clamps to 1. Moving every office and company `Normal`
-  worker home reaches only (H + M) / N = 0.81 of London's workers, because
-  23.8% of `Normal` workers are outside the venue gate. South East spring is
+  unclamped, so it clamps to 1. Moving every office `Normal` worker home
+  reaches only (H + M) / N = 0.81 of London's workers, because 23.8% of
+  `Normal` workers are outside the Policies' primary-activity-venue selector. South East spring is
   0.99; every other row is below 0.91.
+- Rebuilt on the gb_2020 world (2026-12-05), gb_2021 being deprecated: London
+  spring is 1.134 unclamped, still clamped to 1, with (H + M) / N = 0.81.
+  South East spring is 0.991 and London summer 0.914; every other row is
+  below 0.90. The largest move is Scotland, down about 0.009 in both phases.
 
 **Derived rates live in a committed table, not only in comments.**
 
@@ -258,8 +268,14 @@ East lowest, as in the evidence, with the South East second.
 
 **Which venues empty is wrong, even when the total is right.** Furlough fell
 mostly on hospitality and retail, but those workers sit in generic `office`
-venues in this world. The merged rate puts the right number of people at home
-in each band, drawn uniformly from office and company workers. It cannot say
+venues in this world. The exception is gb_2020's pub, gym and cinema staff,
+whom the `*_staff_home_*` Policies send home on top of these rates. That
+overshoots each band's target by about 1 point of N, and the overshoot is
+recorded in the policies file's CAVEATS rather than derived away. `company`
+venues carry a SIC industry code (section I, accommodation and food, is about
+2.1m office workers), but Policies cannot select on venue properties, so those
+workers are reached only through F. The merged rate puts the right number of people at home
+in each band, drawn uniformly from office workers. It cannot say
 which kinds of workplace emptied.
 
 **Geography matches.** HMRC and ONS both assign people by home address, and so

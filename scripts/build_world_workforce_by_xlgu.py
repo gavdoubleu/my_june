@@ -9,15 +9,20 @@ Per XLGU it counts:
 
   workers                   N: people with a non-empty work_mode
   home_workers              H: work_mode From_Home or Hybrid
-  normal_office_or_company  M: work_mode Normal, primary_activity at an office
-                               or company - what the Policies can move home
+  normal_office             M: work_mode Normal, primary_activity at an office
+                               - what the Policies can move home
   normal_elsewhere          Normal workers whose primary_activity is at any
                             other venue type, or none; out of the Policies' reach
   normal_workers            all Normal workers
 
-A Policy with compliance rate r on Normal office/company workers leaves a
-share (H + r * M) / N of workers at home, which is what the rate derivation
-inverts.
+A Policy with compliance rate r on Normal office workers leaves a share
+(H + r * M) / N of workers at home, which is what the rate derivation inverts.
+The office venue type is MOVABLE_VENUE_TYPE in scripts/away_from_work_reach.py,
+shared with the Policies' selector check.
+
+Also fails if any primary-activity-venue selector in the 2020 policies file
+names a venue type that is nobody's primary venue in this world: such a Policy
+loads cleanly and silently reaches no one (docs/adr/0004).
 
 Writes data/regional_adherence_evidence/sources/world_workforce_by_xlgu.csv.
 
@@ -29,18 +34,30 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import world_readout
+from away_from_work_reach import MOVABLE_VENUE_TYPE, PRIMARY_VENUE_SELECTOR
 
 REPO = Path(__file__).resolve().parent.parent
-DEFAULT_WORLD = "/home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5"
+DEFAULT_WORLD = "/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5"
 OUT_PATH = (REPO / "data" / "regional_adherence_evidence" / "sources"
             / "world_workforce_by_xlgu.csv")
 
 HOME_WORK_MODES = ("From_Home", "Hybrid")
 NORMAL_WORK_MODE = "Normal"
-POLICY_VENUE_TYPES = ("office", "company")
+POLICIES_PATH = REPO / "configs" / "config_2020_covid" / "policies.yaml"
+
+
+def selected_primary_venue_types():
+    """Venue types named by primary-activity-venue selectors in any Policy."""
+    policies = yaml.safe_load(POLICIES_PATH.read_text())["policies"]
+    return sorted({criterion["value"]
+                   for kind in ("symptom_policies", "temporal_policies")
+                   for policy in policies.get(kind) or []
+                   for criterion in policy.get("applies_to", [])
+                   if criterion["property"] == PRIMARY_VENUE_SELECTOR})
 
 
 def count_per_xlgu(positions, mask, xlgu_count):
@@ -67,9 +84,16 @@ def main():
     is_home = np.isin(work_mode_codes,
                       [work_mode_names.index(name) for name in HOME_WORK_MODES])
     is_normal = work_mode_codes == work_mode_names.index(NORMAL_WORK_MODE)
-    at_policy_venue = np.isin(
-        primary_types,
-        [venue_type_names.index(name) for name in POLICY_VENUE_TYPES])
+    has_primary = primary_types != world_readout.NO_RESIDENCE
+    primary_counts = np.bincount(primary_types[has_primary],
+                                 minlength=len(venue_type_names))
+    unreached = [name for name in selected_primary_venue_types()
+                 if name not in venue_type_names
+                 or primary_counts[venue_type_names.index(name)] == 0]
+    if unreached:
+        raise SystemExit(f"selectors in {POLICIES_PATH.relative_to(REPO)} name "
+                         f"venue types nobody has as primary venue: {unreached}")
+    at_policy_venue = primary_types == venue_type_names.index(MOVABLE_VENUE_TYPE)
 
     multiple = int((is_normal & (primary_rows > 1)).sum())
     if multiple:
@@ -90,7 +114,7 @@ def main():
         "workers": count_per_xlgu(positions, has_work_mode, xlgu_count),
         "home_workers": count_per_xlgu(positions, is_home, xlgu_count),
         "normal_workers": count_per_xlgu(positions, is_normal, xlgu_count),
-        "normal_office_or_company": count_per_xlgu(
+        "normal_office": count_per_xlgu(
             positions, is_normal & at_policy_venue, xlgu_count),
         "normal_elsewhere": count_per_xlgu(
             positions, is_normal & ~at_policy_venue, xlgu_count),
@@ -102,7 +126,7 @@ def main():
     elsewhere_types = np.where(elsewhere_types == world_readout.NO_RESIDENCE,
                                len(venue_type_names), elsewhere_types)
     breakdown = np.bincount(elsewhere_types, minlength=len(labels))
-    print("Normal workers outside office/company, by primary venue type:")
+    print(f"Normal workers outside {MOVABLE_VENUE_TYPE}, by primary venue type:")
     for label, count in zip(labels, breakdown):
         if count:
             print(f"  {label:20s} {count:>12,}")

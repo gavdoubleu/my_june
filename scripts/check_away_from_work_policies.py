@@ -13,6 +13,10 @@ Checks:
   - no wfh_lockdown_* or wfh_relaxed_* Policy remains, and wfh_advisory_uk and
     wfh_hybrid_uk are present;
   - every geo_unit.XLGU name in any temporal Policy is in the world;
+  - no temporal Policy overriding primary_activity or commute has a venue
+    gate, and each selects by primary-activity venue instead (docs/adr/0004);
+  - the away_from_work_* and wfh_* selectors name the venue type M counts
+    (scripts/away_from_work_reach.py);
   - the header's temporal Policy counts match the file.
 
 Also prints an upper bound on the temporal Policies one person can match,
@@ -27,6 +31,9 @@ import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from away_from_work_reach import MOVABLE_VENUE_TYPE, PRIMARY_VENUE_SELECTOR
 
 REPOSITORY = Path(__file__).resolve().parent.parent
 POLICIES_PATH = REPOSITORY / "configs/config_2020_covid/policies.yaml"
@@ -47,6 +54,34 @@ def xlgu_values(criterion):
 def geographic_criterion(policy):
     return next((criterion for criterion in policy.get("applies_to", [])
                  if criterion["property"] == "geo_unit.XLGU"), None)
+
+
+def primary_venue_selectors(policy):
+    return [criterion for criterion in policy.get("applies_to", [])
+            if criterion["property"] == PRIMARY_VENUE_SELECTOR]
+
+
+def check_stay_away_shape(policy):
+    """A Policy keeping people from their workplace or school (docs/adr/0004).
+
+    A venue gate tests the venue occupied in the slot, and a commute occupies a
+    transit venue, so a gated commute override never fires. Such Policies must
+    select by primary-activity venue instead. Overrides of everything
+    (shielding, "*") are exempt: they are ungated and select by other means.
+    """
+    activities = policy.get("override_activities", [])
+    if activities == "*" or not {"primary_activity", "commute"} & set(activities):
+        return
+    name = policy["name"]
+    for gate in ("override_venue_types", "exempt_venue_types"):
+        assert gate not in policy, (
+            f"{name}: overrides {activities} behind {gate}; a venue gate never "
+            "reaches a commute - select by primary-activity venue "
+            "(docs/adr/0004)")
+    selectors = primary_venue_selectors(policy)
+    assert len(selectors) == 1 and selectors[0]["operator"] == "==", (
+        f"{name}: needs exactly one {PRIMARY_VENUE_SELECTOR} == <type> "
+        "criterion (docs/adr/0004)")
 
 
 def may_apply_in(policy, xlgu):
@@ -99,6 +134,14 @@ def main():
         assert not covered & members, f"{band}: XLGU in two bands"
         covered |= members
     assert covered == world_xlgus, f"XLGUs in no band: {world_xlgus - covered}"
+
+    for policy in temporal:
+        check_stay_away_shape(policy)
+        if policy["name"].startswith(("away_from_work_", "wfh_")):
+            value = primary_venue_selectors(policy)[0]["value"]
+            assert value == MOVABLE_VENUE_TYPE, (
+                f"{policy['name']}: selects {value!r}, but M counts "
+                f"{MOVABLE_VENUE_TYPE!r} workers")
 
     for policy in temporal:
         criterion = geographic_criterion(policy)

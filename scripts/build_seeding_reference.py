@@ -44,7 +44,7 @@ import outcome_rates_table
 import world_readout
 
 REPO = Path(__file__).resolve().parent.parent
-DEFAULT_WORLD = "/home/gavin/Documents/MAY2/MAY/output/2021/world_state_gb_2021.h5"
+DEFAULT_WORLD = "/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5"
 RATES_CSV = REPO / "data" / "data" / "infection_outcome_rates_covid19.csv"
 OUT_DIR = REPO / "data"
 

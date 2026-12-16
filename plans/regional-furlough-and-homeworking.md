@@ -35,7 +35,8 @@ Reading the world file here is allowed.
   - Evidence stage: `build_regional_adherence_evidence.py build` reads only
     committed tables plus its cache. It writes the UK daily furlough table and
     the band × phase derivation table.
-- **World file**: `../../MAY2/MAY/output/2021/world_state_gb_2021.h5`. It is
+- **World file**: `/home3/klcn31/Work/MAY/my_2020/my_2020/output/gb_2020/world_state_gb_2020.h5`
+  (gb_2021 was the original target and is deprecated as of 2026-12-04). It is
   read for `work_mode` and the `primary_activity` venue type only.
 - **Derivation table**: one row per band × phase, 12 rows. Columns: band,
   phase, member XLGUs, W_band, F_band, summer factor, N, H, M, unclamped rate,
@@ -101,6 +102,10 @@ the result as a CSV that the evidence build reads.
       - Deviation: these are **GB** totals, and the comment's M is all
         `Normal` workers. User chose M = `Normal` at office or company
         (19,553,131 GB) on 2026-11-03.
+      - Superseded 2026-12-04 (docs/adr/0004): M = `Normal` whose
+        `primary_activity` venue is an office, matching the Policies'
+        `primary_activity.venue_type == office` selector. Column renamed
+        `normal_office`. `company` is nobody's primary venue, so no count moves.
 - [x] `Normal` workers outside office and company venues: 2.7% at other venues
       plus 21.1% with no `primary_activity`, 23.8% in all (not ~4%). Recorded
       in the PRD and the README.
