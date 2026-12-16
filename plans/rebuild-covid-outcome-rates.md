@@ -1,13 +1,115 @@
 # Plan: rebuild the covid19 infection outcome rates table
 
 Replaces `data/data/infection_outcome_rates_covid19.csv`, diagnosed as malformed
-in [negative_severe_outcome_rates.md](../docs/negative_severe_outcome_rates.md),
+(see [Why the old table was replaced](#why-the-old-table-was-replaced)),
 from the databank at
 [data/infection_outcome_rates_evidence/](../data/infection_outcome_rates_evidence/).
 Scope settled by grill 2026-08-25. Terms used here are defined in
 [CONTEXT.md](../CONTEXT.md): [Outcome rate](../CONTEXT.md#outcome-rate),
 [Residence setting](../CONTEXT.md#residence-setting),
 [Wave window](../CONTEXT.md#wave-window), [XLGU](../CONTEXT.md#xlgu).
+
+## Why the old table was replaced
+
+The old table had negative values in its `severe` column and rows summing to
+as much as 1.33. This section is the diagnosis of that table, not a
+description of the rebuilt one.
+
+`configs/config_2020_covid/disease.yaml` defines eight trajectories —
+`asymptomatic, mild, severe, hospital, icu, home_ifr, hospital_ifr, icu_ifr` —
+matched 1:1 by the CSV's eight value columns. They are mutually exclusive
+paths (`hospital` is "admitted, recovers on the ward, never ICU, does not
+die"), so each row's eight weights must sum to 1.
+
+### Defect 1, structural: `hospital` held a superset
+
+Two identities held exactly in all 40 old rows:
+
+- `severe = 1 − asymptomatic − mild − hospital − home_ifr`
+- `row sum = 1 + icu + hospital_ifr + icu_ifr`
+
+So the CSV was built to a *five*-way partition
+`{asymptomatic, mild, severe, hospital, home_ifr}`, with `icu`,
+`hospital_ifr`, `icu_ifr` nested *inside* `hospital` (every row had
+`hospital ≥ icu + hospital_ifr + icu_ifr`; 90-94 male: 0.703 vs 0.306). The
+engine reads them as eight siblings, so the subdivisions leak out beside their
+parent and the row sum overshoots by their total. Fixable by rearrangement.
+
+### Defect 2, numerical: columns from incompatible sources
+
+Even un-nested, the four columns the residual subtracts exceed 1 at older
+ages — males:
+
+| age | asym | mild | asym+mild | hospital | home_ifr | sum | severe |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 70-74 | 0.214 | 0.523 | 0.737 | 0.150 | 0.006 | 0.893 | 0.107 |
+| 75-79 | 0.214 | 0.523 | 0.737 | 0.243 | 0.016 | 0.996 | 0.004 |
+| 80-84 | 0.192 | 0.461 | 0.653 | 0.376 | 0.023 | **1.052** | −0.052 |
+| 90-94 | 0.192 | 0.461 | 0.653 | 0.703 | 0.058 | **1.414** | −0.414 |
+
+`asymptomatic + mild` is flat at 0.653 over 80, leaving 0.347 for all severe
+outcomes, while `hospital` alone claims 0.703: the symptom fractions and the
+hospitalisation rate came from different sources and were never reconciled.
+**This is what made `severe` negative, and no rearrangement fixes it** —
+renesting by subtraction gives `severe = severe_old + icu_ifr`, −0.408 instead
+of −0.414 at 90-94.
+
+### Consequence in the engine
+
+The sampler sums the weights, divides through if the sum exceeds 1, and takes
+the first index whose cumulative sum exceeds the draw
+(`JUNE2/src/epidemiology/disease.cpp:423`, `:449`). Nothing clamped
+negatives, so per row:
+
+- every column realised at `nominal / row_sum`, except —
+- a negative `severe` realised at **exactly zero** (the cumulative sum dips,
+  so no draw first-hits it);
+- `hospital` absorbed the deficit: realised `= (hospital + severe) / row_sum`,
+  only because it follows `severe` in `disease.yaml` — reordering the
+  trajectory list changed the results.
+
+90-94 male: hospitalisation simulated at 0.22 against a nominal 0.70, and
+nobody followed the severe-at-home trajectory.
+
+Realised IFR was `(home_ifr + hospital_ifr + icu_ifr) / row_sum`. Realised
+over nominal, males: 0.92 at 70-74, 0.87 at 80-84, 0.82 at 85-89, 0.77 at
+90-94; females similar but shallower; equal below ~55. So the model ran
+10–25% under its own nominal IFR in exactly the bands supplying nearly all
+deaths, and neither figure was a defensible IFR — the nominal columns are only
+one if the table is a partition. No correct number to divide deaths by meant
+no calibration against real death counts.
+
+### What the fix requires
+
+Defect 2 means the table is replaced, not patched: the age-specific
+asymptomatic and mild fractions and the hospitalisation rate must be
+re-sourced together, consistent by construction — hence the two-source
+structure below. Given consistent inputs, defect 1 is arithmetic:
+
+```
+hospital := hospital − icu − hospital_ifr − icu_ifr
+icu      := icu − icu_ifr
+severe   := 1 − asymptomatic − mild − hospital − icu
+                − home_ifr − hospital_ifr − icu_ifr      (residual)
+```
+
+Rows then sum to 1, nothing is negative, the sampler's renormalisation never
+fires, and the fatal columns become the IFR. **This raises the mortality of
+every earlier COVID run.** `DiseaseLoader::validateOutcomeRowSums`
+(`JUNE2/src/loaders/disease_loader.cpp:534`) must throw on bad sums and
+negative rates rather than warn.
+
+Two related findings:
+
+- **No care-home split.** The loader read only `file:` from `disease.yaml`'s
+  `outcome_rates_csv:` block; its `gp`/`ch` populations and care-home rule were
+  inert, so a 90-year-old care-home resident drew the same row as one in a
+  private household. A `filter.activities.residence.venue_type` column fixes
+  this — hence residence setting as a key below.
+- **Vaccine interaction.** `applyVaccineEfficacyShift`
+  (`JUNE2/src/epidemiology/disease.cpp:464`) runs on unclamped weights and
+  moves mass the wrong way when one is negative. Inert for 2020; live for any
+  vaccinated scenario. Not addressed by this plan.
 
 ## Two sources carry the table
 
